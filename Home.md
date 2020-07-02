@@ -4,6 +4,8 @@ Especially useful for airborne data where whole flight recorded as single radarg
 
 Main functions:
 
+- Windows and Mac OS support
+
 - load GPR data in SEG-Y and DZT format
 
 - display tracks on the map
