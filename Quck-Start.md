@@ -34,7 +34,7 @@ Click this button ![](https://user-images.githubusercontent.com/21184180/8637458
 
 8. Click Background removal (button on top) and adjust contrast
 
-https://user-images.githubusercontent.com/21184180/86374952-ccc38e00-bc8d-11ea-9d8c-0233b6a25aab.png
+![](https://user-images.githubusercontent.com/21184180/86374952-ccc38e00-bc8d-11ea-9d8c-0233b6a25aab.png)
 
 9. Using double clicks you can sync positions on the map and in profile
 
