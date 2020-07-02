@@ -22,3 +22,4 @@ Repeat the same sequence to mark all objects of interest by flags:
 
 When you will save files, marks will be saved inside of files and will be visible in geophysical software.
 
+Next how to export marks to KML file - https://github.com/ugcs/UgCS-GeoHammer/wiki/Export-marks-to-KML-file
