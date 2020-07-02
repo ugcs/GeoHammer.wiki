@@ -22,7 +22,7 @@ Main functions:
 
 - [export marks in KML format](https://github.com/ugcs/UgCS-GeoHammer/wiki/Export-marks-to-KML-file)
 
-- generate and export amplitude maps as geotagged GeoTiff images
+- [generate and export amplitude maps as geotagged GeoTiff images](https://github.com/ugcs/UgCS-GeoHammer/wiki/Amplitude-maps)
 
 - data marking to use for neural networks (AI) training
 
