@@ -14,13 +14,13 @@ Main functions:
 
 - display tracks on the map
 
-- split data to separate profiles
+- [split data to separate profiles](https://github.com/ugcs/UgCS-GeoHammer/wiki/Quck-Start)
 
 - simple processing: background removal and contrast (gain) adjustment
 
-- setting marks in the data
+- [setting marks in the data](https://github.com/ugcs/UgCS-GeoHammer/wiki/Setting-marks-in-the-data)
 
-- export marks in KML format
+- [export marks in KML format](https://github.com/ugcs/UgCS-GeoHammer/wiki/Export-marks-to-KML-file)
 
 - generate and export amplitude maps as geotagged GeoTiff images
 
