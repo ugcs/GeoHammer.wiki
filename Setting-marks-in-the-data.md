@@ -1,4 +1,4 @@
-Here we use sample data set with 2 parallel gas pipes - https://files.ugcs.com/s/ntHRkWLjq3ftJyC, folder 2019-07-23-14-00-54-Z-2m-1ms
+Here we use sample dataset with 2 parallel gas pipes - https://files.ugcs.com/s/ntHRkWLjq3ftJyC, folder 2019-07-23-14-00-54-Z-2m-1ms
 
 Drag & drop this folder to GeoHammer window:
 
