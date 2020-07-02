@@ -2,7 +2,7 @@ UgCS GeoHammer is a simple to use tool to quickly assess and pre-process GPR (gr
 
 ![](https://user-images.githubusercontent.com/21184180/86373239-e1068b80-bc8b-11ea-86a1-778fde067590.png)
 
-Especially useful for airborne data where whole flight recorded as single radargram and it has to be splitter to separate profiles corresponding to flight lines.
+Especially useful for airborne data where whole flight recorded as single radargram and it has to be split to separate profiles corresponding to flight lines.
 
 Read Quick Start first - https://github.com/ugcs/UgCS-GeoHammer/wiki/Quck-Start
 
