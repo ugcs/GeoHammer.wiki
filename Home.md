@@ -8,7 +8,7 @@ Main functions:
 
 - Windows and Mac OS support
 
-- load GPR data in SEG-Y and DZT format
+- load GPR data in SEG-Y and [GSSI DZT](https://github.com/ugcs/UgCS-GeoHammer/wiki/GSSI-DZT-format) formats
 
 - display tracks on the map
 
