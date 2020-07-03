@@ -24,5 +24,5 @@ Main functions:
 
 - [generate and export amplitude maps as geotagged GeoTiff images](https://github.com/ugcs/UgCS-GeoHammer/wiki/Amplitude-maps)
 
-- data marking to use for neural networks (AI) training
+- data annotation to use for neural networks (AI) training
 
