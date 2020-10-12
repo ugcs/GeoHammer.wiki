@@ -14,7 +14,7 @@ Main functions:
 
 - display tracks on the map
 
-- [split data to separate profiles](https://github.com/ugcs/UgCS-GeoHammer/wiki/Quick-Start)
+- [split data to separate profiles](https://github.com/ugcs/UgCS-GeoHammer/wiki/Quick-Start) - described in Quick Start
 
 - simple processing: background removal and contrast (gain) adjustment
 
