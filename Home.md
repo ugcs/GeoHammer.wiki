@@ -13,10 +13,10 @@ Main features and functions:
 * display data tracks on the map
 * [split data to separate profiles](https://github.com/ugcs/UgCS-GeoHammer/wiki/Quick-Start) - described in Quick Start
 * most popular processing options covering majority of applications for scenarios like utilities and other man-made objects detection:
-> background removal and contrast (gain) adjustment for GPR data
-> low-pass filtering for CSV data
-> GNSS time-lag compensation (CSV)
-> Data quality check for coverage and altitude range (CSV)
+** background removal and contrast (gain) adjustment for GPR data
+** low-pass filtering for CSV data
+** GNSS time-lag compensation (CSV)
+** Data quality check for coverage and altitude range (CSV)
 * [setting marks in the data](https://github.com/ugcs/UgCS-GeoHammer/wiki/Setting-marks-in-the-data)
 * [export marks in KML format](https://github.com/ugcs/UgCS-GeoHammer/wiki/Export-marks-to-KML-file)
 * [generate and export amplitude maps as geotagged GeoTiff images](https://github.com/ugcs/UgCS-GeoHammer/wiki/Amplitude-maps)
