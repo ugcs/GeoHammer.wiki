@@ -1,6 +1,6 @@
-UgCS GeoHammer is a simple to use tool to quickly assess and pre-process GPR (ground penetrating radar) data.
+SPH Engineering's GeoHammer is a simple to use tool to quickly assess and process GPR (ground penetrating radar) and CSV data from various sensors (magnetometers, metal detectors, gamma-radiation spectrometers, etc.).
 
-![](https://user-images.githubusercontent.com/21184180/86373239-e1068b80-bc8b-11ea-86a1-778fde067590.png)
+![image](https://github.com/user-attachments/assets/96a53f46-122d-4658-9cd4-3e09cea89767)
 
 Especially useful for airborne data where whole flight recorded as single radargram and it has to be split to separate profiles corresponding to flight lines.
 
