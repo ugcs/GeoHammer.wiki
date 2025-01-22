@@ -6,23 +6,17 @@ Especially useful for airborne data where whole flight recorded as single radarg
 
 Read Quick Start first - https://github.com/ugcs/UgCS-GeoHammer/wiki/Quick-Start
 
-Main functions:
+Main features and functions:
 
-- Windows and Mac OS support
-
-- load GPR data in SEG-Y and [GSSI DZT](https://github.com/ugcs/UgCS-GeoHammer/wiki/GSSI-DZT-format) formats
-
-- display tracks on the map
-
-- [split data to separate profiles](https://github.com/ugcs/UgCS-GeoHammer/wiki/Quick-Start) - described in Quick Start
-
-- simple processing: background removal and contrast (gain) adjustment
-
-- [setting marks in the data](https://github.com/ugcs/UgCS-GeoHammer/wiki/Setting-marks-in-the-data)
-
-- [export marks in KML format](https://github.com/ugcs/UgCS-GeoHammer/wiki/Export-marks-to-KML-file)
-
-- [generate and export amplitude maps as geotagged GeoTiff images](https://github.com/ugcs/UgCS-GeoHammer/wiki/Amplitude-maps)
-
-- data annotation to use for neural networks (AI) training
-
+* Windows and Mac OS support
+* import of GPR data in SEG-Y and [GSSI DZT](https://github.com/ugcs/UgCS-GeoHammer/wiki/GSSI-DZT-format) formats
+* display data tracks on the map
+* [split data to separate profiles](https://github.com/ugcs/UgCS-GeoHammer/wiki/Quick-Start) - described in Quick Start
+* most popular processing options covering majority of applications for scenarios like utilities and other man-made objects detection:
+> background removal and contrast (gain) adjustment for GPR data
+> low-pass filtering for CSV data
+> GNSS time-lag compensation (CSV)
+> Data quality check for coverage and altitude range (CSV)
+* [setting marks in the data](https://github.com/ugcs/UgCS-GeoHammer/wiki/Setting-marks-in-the-data)
+* [export marks in KML format](https://github.com/ugcs/UgCS-GeoHammer/wiki/Export-marks-to-KML-file)
+* [generate and export amplitude maps as geotagged GeoTiff images](https://github.com/ugcs/UgCS-GeoHammer/wiki/Amplitude-maps)
