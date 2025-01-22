@@ -13,7 +13,7 @@ Main features and functions:
 * display data tracks on the map
 * [split data to separate profiles](https://github.com/ugcs/UgCS-GeoHammer/wiki/Quick-Start) - described in Quick Start
 * most popular processing options covering majority of applications for scenarios like utilities and other man-made objects detection:
-+* background removal and contrast (gain) adjustment for GPR data
+    * background removal and contrast (gain) adjustment for GPR data
 * low-pass filtering for CSV data
 * GNSS time-lag compensation (CSV)
 * Data quality check for coverage and altitude range (CSV)
