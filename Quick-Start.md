@@ -1,4 +1,11 @@
 Idea is to simplify pre-processing of large amounts of GPR data and allow survey results assessment by not geophysicists in the field. It will never be a replacement for full-blown geophysical packages like Oasis Montaj, Prism2.7, Geolitix etc.
+
+<br>
+
+If creating a GPR amplitude maps is required [click here](https://github.com/ugcs/UgCS-GeoHammer/wiki/GPR-amplitude-maps).
+
+<br>
+
 That being said, let's start!
 
 ***
@@ -127,3 +134,9 @@ _**Note, that this option is only available for licensed software!**_
 </div>
 
 10. For finalising the project, click **"Save"** to save new separate profiles to the same folder(s) as original file(s), or **"Save To"** to save them to a new folder. When you save the files, flags will be saved as marks in _.sgy_ files, additional markup will be saved in separate files.
+
+<br>
+
+
+***
+
