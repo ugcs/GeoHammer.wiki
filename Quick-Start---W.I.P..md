@@ -1,4 +1,5 @@
-
+Idea is to simplify pre-processing of large amounts of GPR data and allow survey results assessment by not geophysicists in the field. It will never be a replacement for full-blown geophysical packages like Oasis Montaj, Prism2.7, Geolitix etc.
+That being said, let's start!
 
 ***
 
@@ -43,15 +44,15 @@ You will see the track on the map, profile in the center and processing menu on 
 
 <br>
 
-5. Click **"Select area"** button and select area of interest using the selection tool.
+5. Click **"Select area"** button and select area of interest using the selection tool and then click on the "**Apply crop**" to get individual profiles.
 
 <div align="center">
 
-![image](https://github.com/user-attachments/assets/183481e3-4ad5-4f52-ad4d-4838164f7ba3)
+![5](https://github.com/user-attachments/assets/d768b00a-c7a6-4f68-8aec-8b0f325d216b)
 
 </div>
 
-6. Click on the "**Apply crop**" to get individual profiles.
+
 
 <div align="center">
 
@@ -61,36 +62,68 @@ You will see the track on the map, profile in the center and processing menu on 
 
 
 * You will see that your one continuous profile was split to multiple separate profiles.
-* Let's remove one of the transversely laid out profiles to have the profiles facing only one direction.
+* Let's remove one of the transversely laid out flight lines to have the profiles facing only one direction.
 
-7. Double left-click on the profile that needs to be removed to highlight it, press "**Fit current line to window**", click red **X** mark to delete the profile and click **Ok** to confirm.
+6. Double left-click on the profile that needs to be removed to highlight it, press "**Fit current line to window**", click red **X** mark to delete the profile and click **Ok** to confirm.
 
-![image](https://github.com/user-attachments/assets/8a9f72fe-2e74-40a6-a384-03950e8077de)
+<div align="center">
 
-* Now we can start to do the data processing.
+![7](https://github.com/user-attachments/assets/59f6480b-3475-44a9-a12c-d6b418a62219)
+
+</div>
+
+* We have succesfully imported and edited our GPR profiles
+
+<div align="center">
+
+![image](https://github.com/user-attachments/assets/588d7819-09cf-4872-b9ab-18ed1d15dec3)
+
+</div>
+
+<div align="center">
 
 <br>
 <br>
+
+**Now we can start to do the data processing.**
+
+</div>
+
 <br>
 <br>
-<br>
 
+7. Click **"Remove background"** (button on top-right) and adjust contrast slider till you get good reflections in the profile.
 
+<div align="center">
 
-![](https://user-images.githubusercontent.com/21184180/86374758-98e86880-bc8d-11ea-8b63-d413a7df77a7.png)
+![image](https://github.com/user-attachments/assets/bf1693b9-644e-44d1-8b8e-c06f56b360e4)
 
-7. Click Background removal (button on top) and adjust contrast
+</div>
 
-![](https://user-images.githubusercontent.com/21184180/86374952-ccc38e00-bc8d-11ea-9d8c-0233b6a25aab.png)
+* You should see something like this. (Note, that radarogramms will differ in looks due to geology, flight altitude, settings in GPR etc.)
 
-8. Using double clicks you can sync positions on the map and in profile
+<div align="center">
 
-![](https://user-images.githubusercontent.com/21184180/86375257-1ad89180-bc8e-11ea-8d6f-f9cbca7266e5.png)
+![image](https://github.com/user-attachments/assets/d40e9f9e-9b43-4643-be79-b365c833ccf3)
 
-and insert marks where you want using the button ![](https://user-images.githubusercontent.com/21184180/86375344-38a5f680-bc8e-11ea-808d-0c1efb50739f.png)
+</div>
 
-9. Click **Save** to save new separate profiles to the same folder(s) as original file(s), or **Save To** to save them to a new folder.
+8. We can also mark location of identified pipes or other structures. Double-click on the point of interest to create a waypoint and click on **"Create mark"** ![image](https://github.com/user-attachments/assets/54f487ce-ae75-4424-b059-16a9c11fccac).
 
-When you save the files, flags will be saved as marks in sgy files, additional markup will be saved in separate files
+<div align="center">
 
-Idea is to simplify pre-processing of large amounts of GPR data and allow survey results assessment by not geophysicists in the field. It will never be a replacement for full-blown geophysical packages like Radan, Prism2, etc.
+![image](https://github.com/user-attachments/assets/a01641e2-04e7-4dbc-8827-8fa6171b4fdb)
+
+</div>
+
+9. After we have marked our locations, we can use **"Export marks to KML"** and we can then upload them to any platform that supports _.kml_ files, for example, Google Earth: <br>
+
+_**Note, that this option is only available for licensed software!**_
+
+<div align="center">
+
+![image](https://github.com/user-attachments/assets/320a577d-aedd-4eb1-a7fc-685aff4faaf4)
+
+</div>
+
+10. For finalising the project, click **"Save"** to save new separate profiles to the same folder(s) as original file(s), or **"Save To"** to save them to a new folder. When you save the files, flags will be saved as marks in _.sgy_ files, additional markup will be saved in separate files.
