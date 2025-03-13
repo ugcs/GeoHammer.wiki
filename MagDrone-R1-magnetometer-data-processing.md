@@ -26,7 +26,7 @@ Data was gathered using a [MagDrone R1](https://shop.sphengineering.com/products
 ![image](https://github.com/user-attachments/assets/80386f03-c575-46dd-a31a-d38b22a89c42)
 
 4. Before applying the filters, we can grid the raw data to check if the data was recording correctly and we aren't missing any lines.
-* First, we need to enter _cell size_ for our grid. Choosing a number too little will take a lot of time as it needs to generate very small cells, therefore, depending on the survey size and type it's advisable to start with _cell size_ 1/4th of the profile length and gradually decreasing it. Lower cell size gives higher resolution but take more computing power. For our data set we chose the _cell size_ 0.05.
+* First, we need to enter _cell size_ for our grid. Choosing a number too little will take a lot of time as it needs to generate very small cells, therefore, depending on the survey size and type it's advisable to start with _cell size_ 1/4th of the spacing between lines and gradually decreasing it. Lower cell size gives higher resolution but take more computing power. For our data set we chose the _cell size_ 0.05.
 * Second, we need to enter _blanking distance_. _Blanking distance_ should be sufficient enough to cover areas between flight paths to make up for no-data zones. As our flights had 0.5 meter spacing between lines, we can enter 0.5 for complete blanking for our grid and click **"Apply"**.
 
 ![image](https://github.com/user-attachments/assets/2469e436-c41e-4338-9627-105e89af2612)
