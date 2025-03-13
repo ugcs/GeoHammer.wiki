@@ -7,7 +7,7 @@ Whether you’re new to geophysical surveys or looking for a more efficient way 
 <br>
 <br>
 Data used in this tutorial can be downloaded [here](https://app.dronegis.sphengineering.com/api/v1/shared_urls/656c9c959a6dff6e20f7de42).<br>
-Data was gathered using a [MagDrone R1](https://shop.sphengineering.com/products/sensys-magdrone-r1) magnetometer over the [SENSYS - Magnetometers & Survey Solutions](https://www.linkedin.com/company/sensysmagnetometer/) test range.
+Data was gathered using a [MagDrone R1](https://shop.sphengineering.com/products/sensys-magdrone-r1) magnetometer over the [SENSYS - Magnetometers & Survey Solutions](https://sensysmagnetometer.com/) test range.
 <br>
 <br>
 ***
