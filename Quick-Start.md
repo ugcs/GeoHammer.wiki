@@ -1,4 +1,4 @@
-Idea is to simplify pre-processing of large amounts of GPR data and allow survey results assessment by not geophysicists in the field. It will never be a replacement for full-blown geophysical packages like Oasis Montaj, Prism2.7, Geolitix etc.
+Idea is to simplify processing of large amounts of GPR or CSV data and allow survey results assessment by not geophysicists in the field. It will never be a replacement for full-blown geophysical packages like Oasis Montaj, Prism2, Geolitix etc.
 
 <br>
 
