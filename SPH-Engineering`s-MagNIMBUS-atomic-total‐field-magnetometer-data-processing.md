@@ -41,8 +41,8 @@ Comprehensive analysis of this survey "Ground versus UAV-based single-sensor mag
 ![image](https://github.com/user-attachments/assets/8a22114d-2582-46f3-933b-b367cb0a10b6)
 
 4. Before applying the filters, we can grid the raw data to check if the data was recording correctly and we aren't missing any lines.
-* First, we need to enter _cell size_ for our grid. Choosing a number too little will take a lot of time as it needs to generate very small cells, therefore, depending on the survey size and type it's advisable to start with _cell size_ 1/4th of the spacing between lines and gradually decreasing it. Lower cell size gives higher resolution but take more computing power. For our data set we chose the _cell size_ 0.05.
-* Second, we need to enter _blanking distance_. _Blanking distance_ should be sufficient enough to cover areas between flight paths to make up for no-data zones. As our flights had 0.5 meter spacing between lines, we can enter 0.5 for complete blanking for our grid and click **"Apply"**.
+* First, we need to enter _cell size_ for our grid. Choosing a number too little will take a lot of time as it needs to generate very small cells, therefore, depending on the survey size and type it's advisable to start with _cell size_ 1/4th of the spacing between lines and gradually decreasing it. Lower cell size gives higher resolution but take more computing power. For our data set we chose the _cell size_ 0.1.
+* Second, we need to enter _blanking distance_. _Blanking distance_ should be sufficient enough to cover areas between flight paths to make up for no-data zones. As our flights had 1.0 meter spacing between lines, we can enter 1 for complete blanking for our grid and click **"Apply"**.
 
 ![image](https://github.com/user-attachments/assets/b6217ff0-729b-4b0a-8331-93b28e6d5bea)
 <br>
