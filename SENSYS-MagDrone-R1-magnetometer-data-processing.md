@@ -1,9 +1,9 @@
 
 ![image](https://github.com/user-attachments/assets/05a60473-933d-4321-8633-232e74d58ac3)
 
-Processing magnetic survey data might seem overwhelming at first, but with tools like UgCS GeoHammer, it becomes a much simpler task, even for beginners. In this article, we’ll walk you through the step-by-step process of handling airborne magnetic data, starting from importing your data to processing it and generating detailed maps.<br>
+Processing magnetic survey data might seem overwhelming at first, but with tools like GeoHammer, it becomes a much simpler task, even for beginners. In this article, we’ll walk you through the step-by-step process of handling airborne magnetic data, starting from importing your data to processing it and generating detailed maps.<br>
 <br>
-Whether you’re new to geophysical surveys or looking for a more efficient way to manage your data, UgCS GeoHammer provides an intuitive platform to streamline the entire process. By following this guide, you’ll learn how to quickly transform raw magnetic data into meaningful results with ease.
+Whether you’re new to geophysical surveys or looking for a more efficient way to manage your data, GeoHammer provides an intuitive platform to streamline the entire process. By following this guide, you’ll learn how to quickly transform raw magnetic data into meaningful results with ease.
 <br>
 <br>
 Data used in this tutorial can be downloaded [here](https://app.dronegis.sphengineering.com/api/v1/shared_urls/656c9c959a6dff6e20f7de42).<br>
@@ -63,7 +63,7 @@ Data was gathered using a [MagDrone R1](https://shop.sphengineering.com/products
 
 ![image](https://github.com/user-attachments/assets/c7329a20-2b1c-4191-9861-7b9aaddb77ef)
 
-10. Next step is to pick anomalies that are potentional targets considerable for further investigation. First find an anomaly that has strong enough signal to be worth checking out, double left-click on the center of an anomaly to set point and choose **"Create mark"** ![image](https://github.com/user-attachments/assets/b0efed22-5b12-4bb0-bcf9-fafc30626778) in the toolbar. Do this to all identifiable anomalies.
+10. Next step is to pick anomalies that are protentional targets considerable for further investigation. First find an anomaly that has strong enough signal to be worth checking out, double left-click on the center of an anomaly to set point and choose **"Create mark"** ![image](https://github.com/user-attachments/assets/b0efed22-5b12-4bb0-bcf9-fafc30626778) in the toolbar. Do this to all identifiable anomalies.
 After all the anomalies have been picked, it should look like this:
 
 ![image](https://github.com/user-attachments/assets/8b4bb99b-e474-4f5e-9143-e71476cac6a8)
@@ -72,13 +72,13 @@ After all the anomalies have been picked, it should look like this:
 
 ![image](https://github.com/user-attachments/assets/980cbd75-58e2-4b03-af37-6ba9ffc42cf0)
 
-11. After you have picked all the neccessary anomalies, you can export them as an _.kml_ file if you need to upload them to any GIS software or look at them through Google Maps or Earth, or you can export the map as a georefferenced _.geotiff_ image.
+11. After you have picked all the necessary anomalies, you can export them as an _.kml_ file if you need to upload them to any GIS software or look at them through Google Maps or Earth, or you can export the map as a georeferenced _.geotiff_ image.
 
 _**Note, that this option is only available for licensed software!**_
 
 ![image](https://github.com/user-attachments/assets/0fd26b06-eb75-4024-a343-fcfd28f775e9)
 
-12. As a last step, you can do **“Quality control”** to check whether the data acquistion has been done without any high margin errors for flight path. By knowing the distance between lines of each flight and the flight altitude _(AGL)_ we can look for discrepancies between flight lines and their error amplitude as tolerance.
+12. As a last step, you can do **“Quality control”** to check whether the data acquisition has been done without any high margin errors for flight path. By knowing the distance between lines of each flight and the flight altitude _(AGL)_ we can look for discrepancies between flight lines and their error amplitude as tolerance.
 
 ![image](https://github.com/user-attachments/assets/695de2ca-840d-4efc-bed6-52d9540b9328)
 
