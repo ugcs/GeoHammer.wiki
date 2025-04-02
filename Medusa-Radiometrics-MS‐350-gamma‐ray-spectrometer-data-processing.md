@@ -44,3 +44,10 @@ Note, that soil radionuclides ${\color{red}K-40}$, ${\color{red}U-238}$, ${\colo
 | <a href="url"><img src="https://github.com/user-attachments/assets/57e227c8-5f2c-449f-b338-092ca4f1b00c" height="600" width="1100" ></a> |
 
 </div>
+
+4. After choosing your required map, you can export it as .tiff file that you can upload to any CAD/GIS software.<br>
+_**Note, that this option is only available for licensed software!**_
+
+![image](https://github.com/user-attachments/assets/cb016f3c-ab48-4396-82ee-1c770151b778)
+
+![image](https://github.com/user-attachments/assets/8e4ec34b-0b7a-451e-9cab-fb45c1ec00f5)
