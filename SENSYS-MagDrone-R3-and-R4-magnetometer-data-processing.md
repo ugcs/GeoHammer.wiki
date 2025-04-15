@@ -42,42 +42,20 @@ Data was gathered using a [MagDrone R3](https://shop.sphengineering.com/products
 
 ***
 
-1. Before we can do the data processing similar to [R1](https://github.com/ugcs/GeoHammer/wiki/SENSYS-MagDrone-R1-magnetometer-data-processing) and [MagNIMBUS](https://github.com/ugcs/GeoHammer/wiki/SPH-Engineering%60s-MagNIMBUS-atomic-total%E2%80%90field-magnetometer-data-processing) we need to check our template and add a new paragraph for our Rolling Median filter to work.
 
-1.1. Open Your GeoHammer folder/templates/_30-MagDrone-ASC.yaml_ with any text editor, preferably Notepad++.
-
-![image](https://github.com/user-attachments/assets/33b48f6c-6061-43d2-9718-fc19ea82d41a)
-
-1.2. At the very end, add folowing lines:
-
-<div align="center">
-
-      - header: "Total field anomaly [nT] anomaly"
-        semantic: "Total field anomaly [nT]_anomaly"
-        units: "nT"
-
-</div>
- 
-It should look like this:
-
-![image](https://github.com/user-attachments/assets/44352be3-a6c9-489a-af2b-6cc347bada74)
-
-Save the file and close it. Now we`re ready to do the processing!
-
-
-2. Use the “Open files” toolbar button or drag and drop the required file for processing.
+1. Use the “Open files” toolbar button or drag and drop the required file for processing.
 
 ![image](https://github.com/user-attachments/assets/ad137f1b-f142-4fd8-8422-1d337e7a58b5)
 
-3. Use the “Select Area” button to choose desired survey area and click “Apply Crop”.
+2. Use the “Select Area” button to choose desired survey area and click “Apply Crop”.
 
 ![image](https://github.com/user-attachments/assets/fc387fbf-2103-4360-9d3e-1179c5173172)
 
-4. Choose “Total field anomaly [nT]” in data processing zone for further data processing.
+3. Choose “Total field anomaly [nT]” in data processing zone for further data processing.
 
 ![image](https://github.com/user-attachments/assets/1b2d50be-cd48-451b-9796-9bf9bac2ddd0)
 
-5. Before applying the filters, we can grid the raw data to check if the data was recording correctly and we aren't missing any lines.
+4. Before applying the filters, we can grid the raw data to check if the data was recording correctly and we aren't missing any lines.
 
 * First, we need to enter cell size for our grid. Choosing a number too little will take a lot of time as it needs to generate very small cells, therefore, depending on the survey size and type it's advisable to start with cell size 1/4th of the spacing between lines and gradually decreasing it. Lower cell size gives higher resolution but take more computing power. For our data set we chose the cell size 0.1.<br>
 * Second, we need to enter blanking distance. Blanking distance should be sufficient enough to cover areas between flight paths to make up for no-data zones. As our flights had less than 1.0 meter spacing between lines, we can enter 1 for complete blanking for our grid and click "Apply".
@@ -86,11 +64,11 @@ Save the file and close it. Now we`re ready to do the processing!
 | ----- | -----|
 | ![image](https://github.com/user-attachments/assets/f549e5ad-b899-469c-a07a-03882702bfe5) | ![image](https://github.com/user-attachments/assets/3766a715-33a3-4c5c-aff1-80164e066fdf) |
 
-6. Let's apply Low-Pass filter. For our dataset we will apply 100 fiducials of cut-off wavelength and click **“Apply"**.
+5. Let's apply Low-Pass filter. For our dataset we will apply 100 fiducials of cut-off wavelength and click **“Apply"**.
 
 ![image](https://github.com/user-attachments/assets/de4c49e1-a9bb-4b64-b2ee-89d17685748a)
 
-7. Next step is to perform **GNSS time-lag correction**. In our case, the time-lag isn't as pronounced after checking the gridded data, but if we test by adding small values, we can see that after applying Time-Lag Correction of just 15 fiducials, anomalies look a bit better than previously:
+6. Next step is to perform **GNSS time-lag correction**. In our case, the time-lag isn't as pronounced after checking the gridded data, but if we test by adding small values, we can see that after applying Time-Lag Correction of just 15 fiducials, anomalies look a bit better than previously:
 
 <div align="center">
 
@@ -100,7 +78,7 @@ Save the file and close it. Now we`re ready to do the processing!
 
 </div>
 
-8. After applying  **Time-lag correction**, next step is to apply **Running median filter**. Using this filter will give us the amplitude of local magnetic anomalies relative to median value. We'll enter a window size of 1250 as we`re interested in smaller anomalies found in the survey area.
+7. After applying  **Time-lag correction**, next step is to apply **Running median filter**. Using this filter will give us the amplitude of local magnetic anomalies relative to median value. We'll enter a window size of 1250 as we`re interested in smaller anomalies found in the survey area.
 * _Note, that applying smaller window will also make noise more prominent._
 
 After applying our Running Median filter, we need to change our data view to **"Total field anomaly [nT]_anomaly"** as this will be our final result. Click on it and apply Gridding once again with the same parameters.
