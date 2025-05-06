@@ -20,7 +20,7 @@ Main features and functions:
     * running median filtering to highlight anomalies in the data
 * [setting marks in the data](https://github.com/ugcs/UgCS-GeoHammer/wiki/Setting-marks-in-the-data)
 * [export marks in KML format](https://github.com/ugcs/UgCS-GeoHammer/wiki/Export-marks-to-KML-file)
-* [generate and export amplitude maps as geotagged GeoTiff images for GPR data](https://github.com/ugcs/UgCS-GeoHammer/wiki/Amplitude-maps)
+* [generate and export amplitude maps as geotagged GeoTiff images for GPR data](https://github.com/ugcs/GeoHammer/wiki/GPR-amplitude-maps)
 * data gridding and export as GeoTiff images for CSV data
 * customizable templates for CSV data import, out of the box GeoHammer has import templates for following data formats:
     * SPH Engineering's SkyHub data log (position.csv file)
