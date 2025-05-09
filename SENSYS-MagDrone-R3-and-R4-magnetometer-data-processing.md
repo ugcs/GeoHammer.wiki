@@ -51,9 +51,9 @@ Data was gathered using a [MagDrone R3](https://shop.sphengineering.com/products
 
 ![image](https://github.com/user-attachments/assets/fc387fbf-2103-4360-9d3e-1179c5173172)
 
-3. Choose “Total field anomaly [nT]” in data processing zone for further data processing.
+3. Choose “TMI” in data processing zone for further data processing.
 
-![image](https://github.com/user-attachments/assets/1b2d50be-cd48-451b-9796-9bf9bac2ddd0)
+![image](https://github.com/user-attachments/assets/eced445d-baaa-46af-86c4-69eec4177eac)
 
 4. Before applying the filters, we can grid the raw data to check if the data was recording correctly and we aren't missing any lines.
 
@@ -81,9 +81,9 @@ Data was gathered using a [MagDrone R3](https://shop.sphengineering.com/products
 7. After applying  **Time-lag correction**, next step is to apply **Running median filter**. Using this filter will give us the amplitude of local magnetic anomalies relative to median value. We'll enter a window size of 1250 as we`re interested in smaller anomalies found in the survey area.
 * _Note, that applying smaller window will also make noise more prominent._
 
-After applying our Running Median filter, we need to change our data view to **"Total field anomaly [nT]_anomaly"** as this will be our final result. Click on it and apply Gridding once again with the same parameters.
+After applying our Running Median filter, we need to change our data view to **"TMI_anomaly"** as this will be our final result. Click on it and apply Gridding once again with the same parameters.
 
-![image](https://github.com/user-attachments/assets/81c3e9fa-05bf-4a5e-bcfd-8856aaee0b25)
+![image](https://github.com/user-attachments/assets/bb42a96d-600a-44d8-9db6-f424fabf20d6)
 
 We have completed SENSYS MagDrone R3 data processing.
 
