@@ -1,6 +1,6 @@
 SPH Engineering's GeoHammer is a simple to use tool to quickly assess and process GPR (ground penetrating radar) and CSV data from various sensors (magnetometers, metal detectors, gamma-radiation spectrometers, etc.).
 
-![image](https://github.com/user-attachments/assets/21d97f0a-fd23-4458-8fde-7bdc1c95fc4b)
+![Screenshot 2025-05-22 102101](https://github.com/user-attachments/assets/cf5f828d-2a77-492d-9028-76b8b90efd16)
 
 Particularly useful as a data processing tool in the field, the interface is optimized for maximum simplicity and ease of use.
 
