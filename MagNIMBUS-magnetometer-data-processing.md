@@ -1,4 +1,4 @@
-| <a href="url"><img src="https://github.com/user-attachments/assets/ed440f0a-d06c-4637-b00a-18a77aba176a" height="500" width="500" ></a> | <a href="url"><img src="https://github.com/user-attachments/assets/4b20799e-ac43-4a0e-bf00-ee99bafde9cf" height="500"  ></a>  |
+|<a href="url"><img src="https://github.com/user-attachments/assets/ed440f0a-d06c-4637-b00a-18a77aba176a" height="500" width="500" ></a> | <a href="url"><img src="https://github.com/user-attachments/assets/4b20799e-ac43-4a0e-bf00-ee99bafde9cf" height="500"  ></a>  |
 | ------------- | ------------- |
 
 <br>
@@ -8,22 +8,7 @@ Whether you’re new to geophysical surveys or looking for a more efficient way 
 
 Data used in this tutorial can be downloaded [here](https://app.dronegis.sphengineering.com/project/6613ceea57b2fd651d231068/dataSet/6613ceea57b2fd651d231069/map?shared_url=6639999857b2fd651d310eba).
 <br>
-Data was gathered using a [MagNIMBUS atomic total-field magnetometer](https://shop.sphengineering.com/products/magnimbus-magnetometer) over the SPH Engineering's test range with buried pipes and barrels.
-Comprehensive analysis of this survey "Ground versus UAV-based single-sensor magnetometer comparison" can be read [here](https://www.sphengineering.com/news/ground-versus-uav-based-single-sensor-magnetometer-comparison).
-<br>
-<br>
-
-<div align="center">
-
-| Flight parameters:  | Hardware: |
-| ------------- | ------------- |
-| Flight altitude 1.5 m from altimeter  | MagNIMBUS  |
-| Flight altitude 0.5 m from the sensor  | DJI M350 RTK drone  |
-| Flight velocity: 4 m/s | SkyHub onboard computer with TTF system and RTK GPS |
-
-</div>
-
-
+Data was gathered using a [MagNIMBUS atomic total-field magnetometer](https://shop.sphengineering.com/products/magnimbus-magnetometer) over the SPH Engineering's test range with buried pipes and barrels. Comprehensive analysis of this survey "Ground versus UAV-based single-sensor magnetometer comparison" can be read [here](https://www.sphengineering.com/news/ground-versus-uav-based-single-sensor-magnetometer-comparison).
 <br>
 
 ***
