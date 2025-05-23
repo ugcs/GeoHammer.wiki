@@ -1,7 +1,5 @@
-|<a href="url"><img src="https://github.com/user-attachments/assets/ed440f0a-d06c-4637-b00a-18a77aba176a" height="500" width="500" ></a> 
-|
-<img src="https://github.com/user-attachments/assets/d24b2164-9980-4315-aaf8-067bc4ae72be" height="500" width="500" > |
-| ------------- | ------------- |
+| <a href="url"><img src="https://github.com/user-attachments/assets/ed440f0a-d06c-4637-b00a-18a77aba176a" height="500" width="500" ></a> | <a href="url"><img src="https://github.com/user-attachments/assets/d24b2164-9980-4315-aaf8-067bc4ae72be" height="500" width="500" ></a> |
+| ----- | ----- |
 
 <br>
 Processing magnetic survey data might seem overwhelming at first, but with tools like UgCS GeoHammer, it becomes a much simpler task, even for beginners. In this article, we’ll walk you through the step-by-step process of handling airborne magnetic data, starting from importing your data to processing it and generating detailed maps. Whether you’re new to geophysical surveys or looking for a more efficient way to manage your data, UgCS GeoHammer provides an intuitive platform to streamline the entire process. By following this guide, you’ll learn how to quickly transform raw magnetic data into meaningful results with ease. 
