@@ -15,11 +15,9 @@ That being said, let's start!
 
 1. Extract files to any folder.
 
-2. Ensure that you have Java 8 installed on your computer - or download and install java from [**this**](https://www.oracle.com/java/technologies/javase-jre8-downloads.html) page.
+2. Start app using **geohammer.exe** or **start.cmd** (on Windows) or **start.sh** (on Mac or Linux).
 
-3. Start app using **geohammer.exe** or **start.cmd** (on Windows) or **start.sh** (on Mac or Linux).
-
-4. Click on "**Open files**" or drag and drop **.sgy** or **.csv** files (even folders) to the application window.
+3. Click on "**Open files**" or drag and drop **.sgy** or **.csv** files (even folders) to the application window.
 
 * Sample files are available [**here**](https://files.ugcs.com/s/5GgBDRg8TH6kd7a) (GPR and Magnetometer), [**here**](https://files.ugcs.com/s/pjwttKyrP3E2Xed) (GPR) or [**here**](https://app.dronegis.sphengineering.com/api/v1/shared_urls/656c9c959a6dff6e20f7de42) (Magnetometer).
 
@@ -51,7 +49,7 @@ You will see the track on the map, profile in the center and processing menu on 
 
 <br>
 
-5. Click **"Select area"** button and select area of interest using the selection tool and then click on the "**Apply crop**" to get individual profiles.
+4. Click **"Select area"** button and select area of interest using the selection tool and then click on the "**Apply crop**" to get individual profiles.
 
 <div align="center">
 
@@ -71,7 +69,7 @@ You will see the track on the map, profile in the center and processing menu on 
 * You will see that your one continuous profile was split to multiple separate profiles.
 * Let's remove one of the transversely laid out flight lines to have the profiles facing only one direction.
 
-6. Double left-click on the profile that needs to be removed to highlight it, press "**Fit current line to window**", click red **X** mark to delete the profile and click **Ok** to confirm.
+5. Double left-click on the profile that needs to be removed to highlight it, press "**Fit current line to window**", click red **X** mark to delete the profile and click **Ok** to confirm.
 
 <div align="center">
 
@@ -99,7 +97,7 @@ You will see the track on the map, profile in the center and processing menu on 
 <br>
 <br>
 
-7. Click **"Remove background"** (button on top-right) and adjust contrast slider till you get good reflections in the profile.
+6. Click **"Remove background"** (button on top-right) and adjust contrast slider till you get good reflections in the profile.
 
 <div align="center">
 
@@ -115,7 +113,7 @@ You will see the track on the map, profile in the center and processing menu on 
 
 </div>
 
-8. We can also mark location of identified pipes or other structures. Double-click on the point of interest to create a waypoint and click on **"Create mark"** ![image](https://github.com/user-attachments/assets/54f487ce-ae75-4424-b059-16a9c11fccac).
+7. We can also mark location of identified pipes or other structures. Double-click on the point of interest to create a waypoint and click on **"Create mark"** ![image](https://github.com/user-attachments/assets/54f487ce-ae75-4424-b059-16a9c11fccac).
 
 <div align="center">
 
@@ -123,7 +121,7 @@ You will see the track on the map, profile in the center and processing menu on 
 
 </div>
 
-9. After we have marked our locations, we can use **"Export marks to KML"** and we can then upload them to any platform that supports _.kml_ files, for example, Google Earth: <br>
+8. After we have marked our locations, we can use **"Export marks to KML"** and we can then upload them to any platform that supports _.kml_ files, for example, Google Earth: <br>
 
 _**Note, that this option is only available for licensed software!**_
 
@@ -133,10 +131,9 @@ _**Note, that this option is only available for licensed software!**_
 
 </div>
 
-10. For finalising the project, click **"Save"** to save new separate profiles to the same folder(s) as original file(s), or **"Save To"** to save them to a new folder. When you save the files, flags will be saved as marks in _.sgy_ files, additional markup will be saved in separate files.
+9. For finalising the project, click **"Save"** to save new separate profiles to the same folder(s) as original file(s), or **"Save To"** to save them to a new folder. When you save the files, flags will be saved as marks in _.sgy_ files, additional markup will be saved in separate files.
 
 <br>
 
 
 ***
-
