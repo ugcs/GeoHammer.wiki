@@ -22,7 +22,7 @@ Main features and functions:
 * [export marks in KML format](https://github.com/ugcs/UgCS-GeoHammer/wiki/Export-marks-to-KML-file)
 * [generate and export amplitude maps as geotagged GeoTiff images for GPR data](https://github.com/ugcs/GeoHammer/wiki/GPR-amplitude-maps)
 * data gridding and export as GeoTiff images for CSV data
-* customizable templates for CSV data import, out of the box GeoHammer has import templates for following data formats:
+* customizable templates for CSV data import, out of the box GeoHammer has import templates for following data formats/sensors:
     * SPH Engineering's SkyHub data log (position.csv file)
     * SPH Engineering MagNIMBUS magnetometer
     * SENSYS MagDrone R4, R3, R1 data files (ASC format)
@@ -30,5 +30,7 @@ Main features and functions:
     * Medusa MS series gamma ray spectrometers CSV files
     * Geometrics MagArrow 
     * GEM Systems GSMP-25/35
+    * Marine Magnetics SeaSpy
+    * SMAGALL HSF-113
 
 
