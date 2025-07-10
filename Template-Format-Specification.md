@@ -111,7 +111,7 @@ date:
   
 time:
   header: 'Time'  
-  format: 'H:mm:ss.fff'          # Java DateTimeFormatter pattern
+  format: 'HH:mm:ss.fff'          # Java DateTimeFormatter pattern
   type: UTC                      # Optional: UTC or GPST
 ```
 
