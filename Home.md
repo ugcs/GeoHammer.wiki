@@ -32,5 +32,7 @@ Main features and functions:
     * GEM Systems GSMP-25/35
     * Marine Magnetics SeaSpy
     * SMAGALL HSF-113
+    * Geodevice AerialSmartMag
+
 
 
