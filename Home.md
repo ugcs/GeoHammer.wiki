@@ -6,6 +6,8 @@ Particularly useful as a data processing tool in the field, the interface is opt
 
 Read Quick Start first - https://github.com/ugcs/UgCS-GeoHammer/wiki/Quick-Start
 
+A commercial license can be purchased from the SPH Engineering online shop - https://shop.sphengineering.com/products/geohammer-pro
+
 Main features and functions:
 
 * Windows and Mac OS support
