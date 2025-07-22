@@ -2,7 +2,7 @@ When you [finished marking objects of interest in profiles](https://github.com/u
 
 1. Click ![](https://user-images.githubusercontent.com/21184180/86380666-08ae2180-bc95-11ea-93dc-22b6cb54e44c.png) above map window, select folder and enter a file name and click **Save**.
 
-<a href="url"><img src="https://github.com/user-attachments/assets/8a28f0d6-5077-40c5-b04e-593a7726f2de" height="600" width="900" ></a>
+<img width="1179" height="736" alt="image" src="https://github.com/user-attachments/assets/5959c0c5-e774-45a5-9459-01c82dafd2db" />
 
 A .kml file with marks and their coordinates will be created. You can open .kml files in many GIS software applications, below are a few samples:
 
