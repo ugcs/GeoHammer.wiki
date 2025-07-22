@@ -5,39 +5,9 @@ The [SENSYS MagDrone R3](https://shop.sphengineering.com/products/sensys-magdron
 The [MagDrone R4](https://shop.sphengineering.com/products/sensys-magdrone-r4) is an ultra light weight magnetometer with 5 triaxial Fluxgates to be attached to any UAV capable to carry 2 kg of payload.
 In opposite to the [MagDrone R3](https://shop.sphengineering.com/products/sensys-magdrone-r3), the [MagDrone R4](https://shop.sphengineering.com/products/sensys-magdrone-r4) is used for high resolution mapping in order to detect small and compact objects as well as structures in the ground, such as UXO or archaeological features.
 
-| [MagDrone R3](https://shop.sphengineering.com/products/sensys-magdrone-r3) **Detection Capabilities:** | [MagDrone R4](https://shop.sphengineering.com/products/sensys-magdrone-r4) **Recommended applications:** |
-| --------- | --------- |
-| * Small objects like F1 hand grenades (up to 0.5 m away) | * Searching for UXO (unexploded ordnance) |
-| * Large UXOs like aerial bombs (detectable from several meters) | * Archaeology |
-| **Typical Applications:** | * Surveying for any metal objects weighing a few hundred grams or heavier lying underground |
-| * UXO detection in inaccessible, flooded, or mined areas |  |
-| * Survey and surveillance missions |  |
-| * Mine exploration |  |
-| * Tracking and monitoring at flexible altitudes |  |
-
 
 Data used in this tutorial can be downloaded here: [R3](https://app.dronegis.sphengineering.com/project/656b852d9a6dff6e20f7bd0d/dataSet/66827c1b6c8575625b552ff3/map?shared_url=66827f466c8575625b553cc3) and [R4](https://app.dronegis.sphengineering.com/project/656b852d9a6dff6e20f7bd0d/dataSet/6655766490bdd1186b05bd91/map). <br>
 Data was gathered using a [MagDrone R3](https://shop.sphengineering.com/products/sensys-magdrone-r3?_pos=2&_sid=dea39dbae&_ss=r) and [MagDrone R4](https://shop.sphengineering.com/products/sensys-magdrone-r4) magnetometer over the [SENSYS - Magnetometers & Survey Solutions](https://sensysmagnetometer.com/) test range.
-
-
-
-<div align="center">
-
-| Flight parameters:  | Hardware: |
-| ------------- | ------------- |
-| Flight altitude 1.0 m from altimeter  | SENSYS MagDrone R3 magnetometer  |
-| Flight altitude 0.55 m from the sensor  | DJI M300 RTK drone  |
-| Flight velocity: 3 m/s | SkyHub onboard computer with TTF system |
-
-<br>
-
-| Flight parameters:  | Hardware: |
-| ------------- | ------------- |
-| Flight altitude 1.0 m from altimeter  | SENSYS MagDrone R4 magnetometer  |
-| Flight altitude 0.4 m from the sensor  | DJI M300 RTK drone  |
-| Flight velocity: 3 m/s | SkyHub onboard computer with TTF system |
-
-</div>
 
 
 ***
@@ -59,10 +29,11 @@ Data was gathered using a [MagDrone R3](https://shop.sphengineering.com/products
 
 * First, we need to enter cell size for our grid. Choosing a number too little will take a lot of time as it needs to generate very small cells, therefore, depending on the survey size and type it's advisable to start with cell size 1/4th of the spacing between lines and gradually decreasing it. Lower cell size gives higher resolution but take more computing power. For our data set we chose the cell size 0.1.<br>
 * Second, we need to enter blanking distance. Blanking distance should be sufficient enough to cover areas between flight paths to make up for no-data zones. As our flights had less than 1.0 meter spacing between lines, we can enter 1 for complete blanking for our grid and click "Apply".
+* For better visual interpretation we can enable **hill-shading** and **smoothing** and set dedicated **range** as well.
 
 | Gridded map | Parameters used in gridding |
 | ----- | -----|
-| ![image](https://github.com/user-attachments/assets/f549e5ad-b899-469c-a07a-03882702bfe5) | ![image](https://github.com/user-attachments/assets/3766a715-33a3-4c5c-aff1-80164e066fdf) |
+| <img width="1001" height="173" alt="image" src="https://github.com/user-attachments/assets/330edd54-0acd-4e2f-9290-3085c93c3324" /> | <img width="345" height="290" alt="image" src="https://github.com/user-attachments/assets/c82f6889-9e84-42d5-bf5f-4003036776fa" /> |
 
 5. Let's apply Low-Pass filter. For our dataset we will apply 100 fiducials of cut-off wavelength and click **“Apply"**.
 
@@ -74,7 +45,7 @@ Data was gathered using a [MagDrone R3](https://shop.sphengineering.com/products
 
 | No GNSS Time-lag correction | GNSS Time-lag correction of 15 fiducials |
 | ----- | ----- |
-| ![image](https://github.com/user-attachments/assets/0696f777-ba92-459d-bbdf-bc8eec768c86) | ![image](https://github.com/user-attachments/assets/a5b5f1e2-958d-4ca0-afc7-4bc6d8877fc1) |
+| <img width="428" height="299" alt="image" src="https://github.com/user-attachments/assets/ee7634b4-08b6-4af7-8799-94cdd541d4fc" />| <img width="456" height="298" alt="image" src="https://github.com/user-attachments/assets/009ea161-2a00-42b2-b3e1-8209ca801f74" /> |
 
 </div>
 
@@ -87,11 +58,11 @@ After applying our Running Median filter, we need to change our data view to **"
 
 We have completed SENSYS MagDrone R3 data processing.
 
-![image](https://github.com/user-attachments/assets/109abedd-fcf7-4f7d-b17c-868ade7f651b)
+<img width="1059" height="197" alt="image" src="https://github.com/user-attachments/assets/08311a89-aa22-473f-aa74-d7c4994e1ebb" />
 
-For comparison, we'll also process SENSYS MagDrone R4 data. By following the same steps as previously, we'll produce anomaly map from SENSYS MagDrone R4 magnetometer data:
+For comparison, we'll also process SENSYS MagDrone R4 data. By following the same steps as previously, we'll produce residual anomaly map from SENSYS MagDrone R4 magnetometer data (without flight path lines):
 
-![image](https://github.com/user-attachments/assets/c867545b-aebc-42d9-aff3-8bbf56135bbf)
+<img width="1026" height="186" alt="image" src="https://github.com/user-attachments/assets/5d4277a5-ef31-43d7-bc6d-01e03c4d8b72" />
 
 If we need to place marks or export map as .tiff file, you can read about more [here](https://github.com/ugcs/GeoHammer/wiki/Setting-marks-in-the-data). <br>
 
