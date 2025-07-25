@@ -44,6 +44,7 @@ data-mapping:
     - header: 'MagField'
       semantic: 'TMI'
       units: 'nT'
+      decimals: 3
 ```
 
 ### Header Section
@@ -111,7 +112,7 @@ date:
   
 time:
   header: 'Time'  
-  format: 'HH:mm:ss.fff'          # Java DateTimeFormatter pattern
+  format: 'HH:mm:ss.fff'         # Java DateTimeFormatter pattern
   type: UTC                      # Optional: UTC or GPST
 ```
 
@@ -121,7 +122,7 @@ Combined date-time column:
 date-time:
   header: 'DateTime'
   format: 'yyyy-MM-dd[ ]HH:mm:ss[.fff]'  # Brackets indicate optional parts
-  type: UTC                               # Optional: UTC or GPST
+  type: UTC                              # Optional: UTC or GPST
 ```
 
 Timestamp column:
@@ -142,6 +143,17 @@ date:
     - 'yyyyMMdd'
 ```
 
+#### SGY Traces Section (`sgy-traces`)
+
+Elevation profile for SGY files can be loaded from the external positional files. Use `sgy-traces` section to let GeoHammer know how to map data from the positional file to SGY traces. Columns listed in `sgy-traces` should also be added to a `data-values` section.
+
+```yaml
+sgy-traces:
+  - header: "ECHO:Trace Hi"     # Column header with the SGY trace index
+  - header: "ECHO:Trace Lo"     # Another column where the trace index can be stored
+  - header: "GPR:Trace"
+```
+
 #### Data Values Section (`data-values`)
 
 ```yaml
@@ -149,6 +161,7 @@ data-values:
   - header: 'MagField'           # Column header
     semantic: 'TMI'              # Data type identifier
     units: 'nT'                  # Units for display
+    decimals: 3                  # Decimal places to display (default 2)
   - header: 'Altitude'
     semantic: 'Altitude'
     units: "m"
