@@ -10,7 +10,7 @@ A commercial license can be purchased from the SPH Engineering online shop - htt
 
 Main features and functions:
 
-* Windows and Mac OS support
+* Windows and Mac OS (Apple Silicon) support
 * import of GPR data in SEG-Y and [GSSI DZT](https://github.com/ugcs/UgCS-GeoHammer/wiki/GSSI-DZT-format) formats
 * display data tracks on the map
 * [split data to separate lines](https://github.com/ugcs/UgCS-GeoHammer/wiki/Quick-Start) - described in Quick Start
