@@ -4,7 +4,7 @@
 
 Marking anomalies manually can be time-consuming, especially in the field when fast processing is required. With GeoHammer, you can automatically detect and mark anomalies in your magnetic datasets quickly and accurately. Marks can also be exported as _.kml_ files for use in GIS applications or to be viewed in Google Maps, Google Earth or directly in UGcS.
 
-_Note:_ To use the available scripts in GeoHammeer, you must first install Python along with the libraries "**NumPy, Pandas, and SciPy**".
+_Note:_ To use the available scripts in GeoHammer, you must first install [Python](https://www.python.org/downloads/) along with the libraries "**Numpy, Pandas, and Scipy**".
 <br>
 You can purchase GeoHammer Pro [here](https://shop.sphengineering.com/products/geohammer-pro).
 
@@ -13,7 +13,7 @@ Data used in this tutorial:
 
 Downlaod **2023-07-06 MagNIMBUS single-sensor.zip** and select **2023-07-06-12-38-33-quspin.csv**.
 
-_Always make a backup file, before doing any processing!_
+_Always make a backup file, before doing any data processing!_
 ***
 
 First, we need to do the standard procedure of processing our data.
@@ -29,7 +29,6 @@ First, we need to do the standard procedure of processing our data.
 3. Choose 'TMI' for further data processing
 
 <img width="341" height="319" alt="image" src="https://github.com/user-attachments/assets/9530ed5a-fff0-4566-bb97-b2b214fcf743" />
-
 
 4. Apply 'Low-pass filter' of 100 fiducials.
 
@@ -51,7 +50,7 @@ First, we need to do the standard procedure of processing our data.
 
 <img width="164" height="71" alt="image" src="https://github.com/user-attachments/assets/7d17b5ec-fb1f-45b0-86f5-9cb08fbbf4c7" />
 
-9. On the lower part of processing tab, choose Scripts and select **'uxo_anomaly_marker.py'**
+9. On the lower part of processing tab, choose 'Scripts' and select **'uxo_anomaly_marker.py'**
 
 <img width="232" height="226" alt="image" src="https://github.com/user-attachments/assets/106586c6-0665-4ad0-8752-725a2ea9cf87" />
 
