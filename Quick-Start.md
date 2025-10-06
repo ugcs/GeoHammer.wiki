@@ -15,9 +15,9 @@ That being said, let's start!
 
 1. Extract files to any folder.
 
-2. Start app using **geohammer.exe** or **start.cmd** (on Windows) or **start.sh** (on Mac or Linux).
+2. Start app using **geohammer.exe** (on Windows) or **start.sh** (on Mac or Linux).
 
-3. Click on "**Open files**" or drag and drop **.sgy** or **.csv** files (even folders) to the application window.
+3. Click on "**Open files**" or drag and drop '**.sgy**', '**.csv**' or '**.asc**' files (even folders) to the application window.
 
 * Sample files are available [**here**](https://files.ugcs.com/s/5GgBDRg8TH6kd7a) (GPR and Magnetometer), [**here**](https://files.ugcs.com/s/pjwttKyrP3E2Xed) (GPR) or [**here**](https://app.dronegis.sphengineering.com/api/v1/shared_urls/656c9c959a6dff6e20f7de42) (Magnetometer).
 
@@ -25,25 +25,31 @@ That being said, let's start!
 
 You will see the track on the map, profile in the center and processing menu on the right side.
 
-![1](https://github.com/user-attachments/assets/b53aab3d-a367-4ebe-850e-1fab836a8044)
+<img width="1595" height="700" alt="image" src="https://github.com/user-attachments/assets/c5a3da6a-d0b0-435c-93eb-321c2d52b4d5" />
+
 <br>
 
 <div align="center">
 
+<br>
+
 | **Survey area tools**  | **Profile editing, saving and marking tools** |
 | :------------- | :------------- |
-| 1. Select Area | 9. Open files |
-| 2. Apply Crop | 10. Save |
-| 3. Undo Crop | 11. Save to.. |
-| 4. Export map to GeoTIFF image _(only with licensed software)_ | 12. Create mark |
-| 5. Export marks to KML _(only with licensed software)_ |  13. Delete selected element |
-| 6. Enable/disable background map layer | 14. Delete all additional elements |
-| 7. Toggle amplitude map layer | 15. Fit previous line to window |
-| 8. Toggle GPS track layer | 16. Fit current line to window |
-| | 17. Fit next line to window |
-| | 18. Zoom in |
-| | 19. Zoom out |
-| | 20. Fit current chart to window |
+| 1. Select Area | 10. Open files..  |
+| 2. Apply Crop | 11. Save |
+| 3. Split the line | 12. Save to.. |
+| 4. Undo | 13. Save all |
+| 5. Measure distance | 14. Create mark |
+| 6. Export As.. | 15. Delete selected element |
+| 7. Enable/disable background map layer | 16. Delete all additional elements |
+| 8. Toggle amplitude map layer | 17. Fit previous line to window |
+| 9. Toggle GPS track layer | 18. Fit current line to window |
+|  | 19. Fit next line to window |
+|  | 20. Zoom in |
+|  | 21. Zoom out |
+|  | 22. Fit current chart to window |
+|  | 23. Crop samples |
+
 
 </div>
 
@@ -53,35 +59,43 @@ You will see the track on the map, profile in the center and processing menu on 
 
 <div align="center">
 
-![5](https://github.com/user-attachments/assets/d768b00a-c7a6-4f68-8aec-8b0f325d216b)
+<img width="697" height="628" alt="image" src="https://github.com/user-attachments/assets/49552521-5674-4f9a-a9c9-b3ad3bdd9422" />
 
-</div>
-
-
-
-<div align="center">
-
-![image](https://github.com/user-attachments/assets/1f18c168-adc8-49dd-a671-5228d8f5ae9b)
 
 </div>
 
 
 * You will see that your one continuous profile was split to multiple separate profiles.
-* Let's remove one of the transversely laid out flight lines to have the profiles facing only one direction.
-
-5. Double left-click on the profile that needs to be removed to highlight it, press "**Fit current line to window**", click red **X** mark to delete the profile and click **Ok** to confirm.
 
 <div align="center">
 
-![7](https://github.com/user-attachments/assets/59f6480b-3475-44a9-a12c-d6b418a62219)
+<img width="554" height="573" alt="image" src="https://github.com/user-attachments/assets/a8c0d314-a718-47c9-a18f-0fbbd649cb65" />
 
 </div>
 
-* We have succesfully imported and edited our GPR profiles
+* Let's remove the transversely laid out flight line to have the profiles facing only one direction.
+
+5. Using arrows for 'Fit the previous line' or 'Fit the next line' <img width="121" height="38" alt="image" src="https://github.com/user-attachments/assets/f1911fa8-5676-478e-b95b-e6a16d045d8d" /> locate the transversely laid out profile. It will be highlighted yellow in the map on the left side.
 
 <div align="center">
 
-![image](https://github.com/user-attachments/assets/588d7819-09cf-4872-b9ab-18ed1d15dec3)
+<img width="519" height="579" alt="image" src="https://github.com/user-attachments/assets/b0eaac2a-cab6-483b-a768-c1381c2ef416" />
+
+</div>
+
+6. Press the red '**X**' in the profile left upper side to remove it.
+
+<div align="center">
+
+<img width="929" height="338" alt="image" src="https://github.com/user-attachments/assets/18a9a92b-21e3-410c-b2c8-6235e8ae78ee" />
+
+</div>
+
+* We now have succesfully imported and edited our GPR profiles.
+
+<div align="center">
+
+<img width="529" height="571" alt="image" src="https://github.com/user-attachments/assets/78758ee4-5b0d-4f77-b809-4b58d971a36b" />
 
 </div>
 
@@ -101,11 +115,11 @@ You will see the track on the map, profile in the center and processing menu on 
 
 <div align="center">
 
-![image](https://github.com/user-attachments/assets/bf1693b9-644e-44d1-8b8e-c06f56b360e4)
+<img width="355" height="270" alt="image" src="https://github.com/user-attachments/assets/1002cccd-b975-4f96-a668-86dd5aa5bfa4" />
 
 </div>
 
-* You should see something like this. (Note, that radarogramms will differ in looks due to geology, flight altitude, settings in GPR etc.)
+* You should see something like this. (Note, that radargramms will differ in looks due to geology, flight altitude, settings in GPR etc.)
 
 <div align="center">
 
@@ -113,15 +127,19 @@ You will see the track on the map, profile in the center and processing menu on 
 
 </div>
 
-7. We can also mark location of identified pipes or other structures. Double-click on the point of interest to create a waypoint and click on **"Create mark"** ![image](https://github.com/user-attachments/assets/54f487ce-ae75-4424-b059-16a9c11fccac).
+7. Now because the penetration depth of our GPR didn`t exceed 125 ns, we can cut all the unnecessary data so that vertical scale increases and we can more easily see hyperbolas. By moving up and down the blue triangles, we can adjust the part, that will remain after cutting has been applied.
+
+<img width="1723" height="886" alt="image" src="https://github.com/user-attachments/assets/45378f7f-fb2b-4da1-9e2f-0e542bb09183" />
+
+8. After resizing our profiles, we can  mark locations of burried objects or other structures. Double-click on the point of interest to create a waypoint and click on **"Create mark"** ![image](https://github.com/user-attachments/assets/54f487ce-ae75-4424-b059-16a9c11fccac).
 
 <div align="center">
 
-![image](https://github.com/user-attachments/assets/a01641e2-04e7-4dbc-8827-8fa6171b4fdb)
+<img width="1403" height="764" alt="image" src="https://github.com/user-attachments/assets/8dcae124-08f4-4252-8917-49cce120be3d" />
 
 </div>
 
-8. After we have marked our locations, we can use **"Export marks to KML"** and we can then upload them to any platform that supports _.kml_ files, for example, Google Earth: <br>
+8. After we have marked our locations, we can click on **"Export"**, select 'KML marks' to export and save them. After that has been done we can upload them to any platform that supports _.kml_ files, for example, Google Earth: <br>
 
 _**Note, that this option is only available for licensed software!**_
 
