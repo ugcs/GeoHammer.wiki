@@ -19,13 +19,19 @@ More detailed report about the Medusa MS-350 gamma-ray spectrometrer can be foun
 
 1. Use the **“Open files”** toolbar button or Drag & Drop the required file for processing.
 
-![image](https://github.com/user-attachments/assets/d48755b4-4d75-42d5-82fd-596ba4510e75)
+<img width="701" height="359" alt="image" src="https://github.com/user-attachments/assets/60af931a-adb9-4b31-a788-9a293e386c0d" />
 
 2. Use the **“Select Area”** button to choose desired survey area and click **“Apply Crop”**.
 
-![image](https://github.com/user-attachments/assets/10fa7ef2-8a4f-49c1-b9a8-c0dd48066648)
+<img width="611" height="614" alt="image" src="https://github.com/user-attachments/assets/324e0992-ddd1-4e8b-aef0-f898a136ca30" />
 
-3. We won't be doing LP-filter for these datasets so the next step is to choose what kind of data do we want to see. By using central option menu for choosing different data, we can select our required radionuclides for gridding but if we don't need to know a specific isotope we can use **'Total'**. For gridding choose settings appropriate to your survey area - start with _cell size_ 1/4th of the spacing between lines and gradually decreasing it, in our case we'll do Cell size 0.1 and Blanking distance 2.5 to cover our survey area.
+3. We won't be doing LP-filter for these datasets so the next step is to choose what kind of data do we want to see. By using central option menu for choosing different data, we can select our required radionuclides for gridding but if we don't need to know a specific isotope we can use **'Total'**. For gridding choose settings appropriate to your survey area - start with _cell size_ 1/4th of the spacing between lines and gradually decreasing it, in our case we'll do Cell size 0.1 and Blanking distance 2.5 to cover our survey area. For better visual demonstration, let`s enable hill-shading and smoothing options.
+
+<div align="center">
+
+<img width="347" height="279" alt="image" src="https://github.com/user-attachments/assets/012fcf8d-e515-4782-aae1-9fef27a57ca9" />
+
+<div/>
 
 Note, that soil radionuclides ${\color{red}K-40}$, ${\color{red}U-238}$, ${\color{red}Th-232}$, and ${\color{red}Cs-137}$ are shown in **_Bq/kg_**, where as **'Total'** shows **_ppm_** _(parts per million)_.
 
@@ -33,21 +39,27 @@ Note, that soil radionuclides ${\color{red}K-40}$, ${\color{red}U-238}$, ${\colo
 
 | ${\color{green}Total}$ |
 | ------------- |
-| <a href="url"><img src="https://github.com/user-attachments/assets/b556e70f-6258-4120-9418-0ab868fe63bb" height="600" width="1100" ></a> |
+| <a href="url"><img src="https://github.com/user-attachments/assets/ef8da6e0-1ce3-451d-9310-c339f2843604" height="400" width="900" ></a> |
 | ${\color{red}Th-232}$ |
-| <a href="url"><img src="https://github.com/user-attachments/assets/6f847681-3515-4ffd-84ab-93bd545a3c60" height="600" width="1100" ></a> |
+| <a href="url"><img src="https://github.com/user-attachments/assets/83f37de7-522e-4813-9318-f9e2c2819266" height="400" width="900" ></a> |
 | ${\color{red}Cs-137}$ |
-| <a href="url"><img src="https://github.com/user-attachments/assets/874853e4-62e3-493e-a0a6-2745c818a162" height="600" width="1100" ></a> |
+| <a href="url"><img src="https://github.com/user-attachments/assets/b275569b-2e4c-43f1-b1d9-eb792e18c16c" height="400" width="900" ></a> |
 | ${\color{red}K-40}$ |
-| <a href="url"><img src="https://github.com/user-attachments/assets/d94fdb95-c673-419b-b40d-4368703a0009" height="600" width="1100" ></a> |
+| <a href="url"><img src="https://github.com/user-attachments/assets/ba2f5aa5-4cc5-40cc-94b6-1735c327918c" height="400" width="900" ></a> |
 | ${\color{red}U-238}$ |
-| <a href="url"><img src="https://github.com/user-attachments/assets/57e227c8-5f2c-449f-b338-092ca4f1b00c" height="600" width="1100" ></a> |
+| <a href="url"><img src="https://github.com/user-attachments/assets/d5785ad1-eec1-4348-b5e6-f96f3b4fbc31" height="400" width="900" ></a> |
 
-</div>
+<div align="center">
 
 4. After choosing your required map, you can export it as .tiff file that you can upload to any CAD/GIS software.<br>
 _**Note, that this option is only available for licensed software!**_
 
-![image](https://github.com/user-attachments/assets/cb016f3c-ab48-4396-82ee-1c770151b778)
+<div/>
+
+<img width="430" height="166" alt="image" src="https://github.com/user-attachments/assets/1697e95a-0d4b-4f07-a5ea-70aa6a42944c" />
+
+<div/>
+<br>
+<br>
 
 ![image](https://github.com/user-attachments/assets/8e4ec34b-0b7a-451e-9cab-fb45c1ec00f5)
