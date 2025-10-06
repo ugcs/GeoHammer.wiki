@@ -19,11 +19,11 @@ Data was gathered using a [MagDrone R3](https://shop.sphengineering.com/products
 
 2. Use the “Select Area” button to choose desired survey area and click “Apply Crop”.
 
-![image](https://github.com/user-attachments/assets/fc387fbf-2103-4360-9d3e-1179c5173172)
+<img width="696" height="276" alt="image" src="https://github.com/user-attachments/assets/69d0a4b9-f242-4b7e-84e9-6eefec154171" />
 
 3. Choose “TMI” in data processing zone for further data processing.
 
-![image](https://github.com/user-attachments/assets/eced445d-baaa-46af-86c4-69eec4177eac)
+<img width="235" height="319" alt="image" src="https://github.com/user-attachments/assets/ee8056a1-24db-4644-b2dd-c4dda485fadd" />
 
 4. Before applying the filters, we can grid the raw data to check if the data was recording correctly and we aren't missing any lines.
 
@@ -31,9 +31,9 @@ Data was gathered using a [MagDrone R3](https://shop.sphengineering.com/products
 * Second, we need to enter blanking distance. Blanking distance should be sufficient enough to cover areas between flight paths to make up for no-data zones. As our flights had less than 1.0 meter spacing between lines, we can enter 1 for complete blanking for our grid and click "Apply".
 * For better visual interpretation we can enable **hill-shading** and **smoothing** and set dedicated **range** as well.
 
-| Gridded map | Parameters used in gridding |
+| Gridded map with GPS track layer enabled | Parameters used in gridding |
 | ----- | -----|
-| <img width="1001" height="173" alt="image" src="https://github.com/user-attachments/assets/330edd54-0acd-4e2f-9290-3085c93c3324" /> | <img width="345" height="290" alt="image" src="https://github.com/user-attachments/assets/c82f6889-9e84-42d5-bf5f-4003036776fa" /> |
+| <img width="941" height="183" alt="image" src="https://github.com/user-attachments/assets/b61d4126-7ae1-4ca9-a5d7-02904c838929" /> | <img width="347" height="287" alt="image" src="https://github.com/user-attachments/assets/599c0f2e-fffd-496e-9e79-8ea01ba08a1c" /> |
 
 5. Let's apply Low-Pass filter. For our dataset we will apply 100 fiducials of cut-off wavelength and click **“Apply"**.
 
@@ -45,24 +45,24 @@ Data was gathered using a [MagDrone R3](https://shop.sphengineering.com/products
 
 | No GNSS Time-lag correction | GNSS Time-lag correction of 15 fiducials |
 | ----- | ----- |
-| <img width="428" height="299" alt="image" src="https://github.com/user-attachments/assets/ee7634b4-08b6-4af7-8799-94cdd541d4fc" />| <img width="456" height="298" alt="image" src="https://github.com/user-attachments/assets/009ea161-2a00-42b2-b3e1-8209ca801f74" /> |
+| <img width="258" height="274" alt="image" src="https://github.com/user-attachments/assets/86453ce2-1b22-47bc-b9ae-fdd18747722b" /> | <img width="266" height="277" alt="image" src="https://github.com/user-attachments/assets/fb201907-4bdb-49c9-a692-c56832c50ec3" /> |
 
 </div>
 
 7. After applying  **Time-lag correction**, next step is to apply **Running median filter**. Using this filter will give us the amplitude of local magnetic anomalies relative to median value. We'll enter a window size of 1250 as we`re interested in smaller anomalies found in the survey area.
 * _Note, that applying smaller window will also make noise more prominent._
 
-After applying our Running Median filter, we need to change our data view to **"TMI_anomaly"** as this will be our final result. Click on it and apply Gridding once again with the same parameters.
+After applying our Running Median filter, we need to change our data view to **"TMI_anomaly"** as this will be our final result. Click on it and apply Gridding once again.
 
-![image](https://github.com/user-attachments/assets/bb42a96d-600a-44d8-9db6-f424fabf20d6)
+<img width="217" height="236" alt="image" src="https://github.com/user-attachments/assets/df69ad63-621b-464a-bae3-57de8a45622a" />
 
 We have completed SENSYS MagDrone R3 data processing.
 
-<img width="1059" height="197" alt="image" src="https://github.com/user-attachments/assets/08311a89-aa22-473f-aa74-d7c4994e1ebb" />
+<img width="1000" height="200" alt="image" src="https://github.com/user-attachments/assets/525b2a05-e431-4441-9685-6832ae99b0c7" />
 
 For comparison, we'll also process SENSYS MagDrone R4 data. By following the same steps as previously, we'll produce residual anomaly map from SENSYS MagDrone R4 magnetometer data (without flight path lines):
 
-<img width="1026" height="186" alt="image" src="https://github.com/user-attachments/assets/5d4277a5-ef31-43d7-bc6d-01e03c4d8b72" />
+<img width="1000" height="200" alt="image" src="https://github.com/user-attachments/assets/4c2b7bb9-dbad-49bc-a689-9e48aa1c131e" />
 
 If we need to place marks or export map as .tiff file, you can read about more [here](https://github.com/ugcs/GeoHammer/wiki/Setting-marks-in-the-data). <br>
 
