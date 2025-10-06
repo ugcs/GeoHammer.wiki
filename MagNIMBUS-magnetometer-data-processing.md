@@ -1,4 +1,4 @@
-| <img src="https://github.com/user-attachments/assets/ed440f0a-d06c-4637-b00a-18a77aba176a" height="500" width="500" > | <img src="https://github.com/user-attachments/assets/d24b2164-9980-4315-aaf8-067bc4ae72be" height="500" width="500" > |
+| <img src="https://github.com/user-attachments/assets/ed440f0a-d06c-4637-b00a-18a77aba176a" height="500" width="500" > | <img width="590" height="517" alt="image" src="https://github.com/user-attachments/assets/03e5a712-2898-4b3b-a51e-058fab1718af" /> |
 | ----- | ----- |
 
 <br>
@@ -16,20 +16,20 @@ Data used in this tutorial can be downloaded [here](https://app.dronegis.sphengi
 
 2. Use the **“Select Area”** button to choose desired survey area and click **“Apply Crop”**.
 
-![image](https://github.com/user-attachments/assets/9621236a-61a3-4bc8-ba19-d82cd60a5998)
+<img width="746" height="766" alt="image" src="https://github.com/user-attachments/assets/fb1efec7-d2df-422b-94cd-a23e6d3be59b" />
 
 3. Choose **“TMI”** in data processing zone for further data processing.
 
-![image](https://github.com/user-attachments/assets/8a22114d-2582-46f3-933b-b367cb0a10b6)
+<img width="345" height="300" alt="image" src="https://github.com/user-attachments/assets/4a282942-5dc4-4ca1-ad78-6c6ebbe8806f" />
 
 4. Before applying the filters, we can grid the raw data to check if the data was recording correctly and we aren't missing any lines.
 * First, we need to enter _cell size_ for our grid. Choosing a number too little will take a lot of time as it needs to generate very small cells, therefore, depending on the survey size and type it's advisable to start with _cell size_ 1/4th of the spacing between lines and gradually decreasing it. Lower cell size gives higher resolution but take more computing power. For our data set we chose the _cell size_ 0.1.
 * Second, we need to enter _blanking distance_. _Blanking distance_ should be sufficient enough to cover areas between flight paths to make up for no-data zones. As our flights had 1.0 meter spacing between lines, we can enter 1 for complete blanking for our grid and click **"Apply"**.
 
-![image](https://github.com/user-attachments/assets/b6217ff0-729b-4b0a-8331-93b28e6d5bea)
+<img width="1890" height="750" alt="image" src="https://github.com/user-attachments/assets/b0b82f50-48dd-47ed-9677-f1cf84e176df" />
 <br>
 <br>
-By gridding it now, we can make assumptions, of what filter values we should apply to our dataset, such as lag-correction.
+By gridding it now, we can make assumptions, of what filter values we should apply to our dataset, such as Low-pass filter or lag-correction.
 
 5. First step for processing is to apply **Low-pass filter**. For our dataset we will apply 50 fiducials of cut-off wavelength and click **“Apply"**.
 
@@ -37,13 +37,13 @@ By gridding it now, we can make assumptions, of what filter values we should app
 
 * When **Low-pass filter** is applied, you can look at the filtered data for each profile with use of the tools from toolbar:
 
-![image](https://github.com/user-attachments/assets/96a05336-e632-414c-977d-9a039d96f089)
+<img width="1073" height="733" alt="image" src="https://github.com/user-attachments/assets/2c218263-91ec-459a-8d7f-f4e68e9714d8" />
 
 * Dashed lines means the raw, unedited data and straight line represents the **Low-pass filtered** data. _Note, that the picture has big vertical scale exaggeration._
 <br>
 <br>
 
-6. Next step is to perform **GNSS time-lag correction**. After applying different values, conclusion was made, that value of -14 worked the best.
+6. Next step is to perform **GNSS time-lag correction**. After applying different values, conclusion was made, that value of -14 fiducials worked the best.
 <br>
 
 ![image](https://github.com/user-attachments/assets/b3f6b314-a0e1-47a1-a570-cb40a969406c)
@@ -68,17 +68,16 @@ After applying GNSS time-lag correction, we can compare our grid with and withou
 
 8. Now that we have created residual anomaly data, we need to grid it. Choose the TMI_anomaly field in the slider menu and apply **Gridding** with previous conditions. Now that we only have residual anomalies, we can change the Range slider option in **Gridding settings**, to choose high, low or all available values.
 
-![image](https://github.com/user-attachments/assets/0b03bbd2-ee75-435a-9587-76fadde900ac)
+<img width="499" height="288" alt="image" src="https://github.com/user-attachments/assets/6cbc2200-488f-4345-971e-4e87853e8cf6" />
 
 9. If everything is done correctly, you should get the final Residual Anomaly map. For better visual presentation, you can disable flight path by selecting **GPS track layer** ![image](https://github.com/user-attachments/assets/c39bc90e-826c-44c1-b22c-9199bf5077a7). 
 
-![image](https://github.com/user-attachments/assets/44e4e0e1-1c0d-4dd6-b0b3-9caeddd567aa)
+<img width="919" height="908" alt="image" src="https://github.com/user-attachments/assets/ede876a4-5288-47e8-bbb2-d648428e8800" />
 
-
-10. Next step is to pick anomalies that are potentional targets considerable for further investigation. First find an anomaly that has strong enough signal to be worth checking out, double left-click on the center of an anomaly to set point and choose **"Create mark"** ![image](https://github.com/user-attachments/assets/b0efed22-5b12-4bb0-bcf9-fafc30626778) in the toolbar. Do this to all identifiable anomalies. By using the slider option for Gridding, we can get even better Residual Anomaly map for further data visualization.
+10. Next step is to pick anomalies that are potential targets considerable for further investigation. First find an anomaly that has strong enough signal to be worth checking out, double left-click on the center of an anomaly to set point and choose **"Create mark"** ![image](https://github.com/user-attachments/assets/b0efed22-5b12-4bb0-bcf9-fafc30626778) in the toolbar. Do this to all identifiable anomalies. By enabling 'Analytic signal' in gridding menu, setting marks become much easier.
 After all the anomalies have been picked, it should look like this:
 
-![image](https://github.com/user-attachments/assets/6e044bba-9bb4-485b-b219-35f432b8e66c)
+<img width="887" height="896" alt="image" src="https://github.com/user-attachments/assets/933021ae-e65b-4f7c-a952-4aaa09b441b7" />
 
 * Another way to pick anomalies is by using the center graph and individually looking through each line, where same principle can be applied:
 
@@ -88,7 +87,7 @@ After all the anomalies have been picked, it should look like this:
 
 _**Note, that this option is only available for licensed software!**_
 
-![421281853-0fd26b06-eb75-4024-a343-fcfd28f775e9](https://github.com/user-attachments/assets/f49e16d4-7431-4b5b-bb91-5ef432691057)
+<img width="432" height="167" alt="image" src="https://github.com/user-attachments/assets/a90e9e89-e5f7-4caf-b47b-8f6b66d6bee4" />
 
 12. As a last step, you can do **“Quality control”** to check whether the data acquistion has been done without any high margin errors for flight path. By knowing the distance between lines of each flight and the flight altitude _(AGL)_ we can look for discrepancies between flight lines and their error amplitude as tolerance.
 
@@ -96,4 +95,4 @@ _**Note, that this option is only available for licensed software!**_
 
 * Just by checking out a smaller portion of survey area, we can clearly see that the flight path has almost at all times been within error margin. Red line shows the area where tolerance was not met.
 
-![image](https://github.com/user-attachments/assets/12555b9e-8e0c-4103-93a3-b44f6dbc0edc)
+<img width="647" height="385" alt="image" src="https://github.com/user-attachments/assets/99cce28d-1a58-4157-b314-51e319769b11" />
