@@ -73,4 +73,4 @@ First, we need to do the standard procedure of processing our data.
 <img width="1210" height="521" alt="image" src="https://github.com/user-attachments/assets/72fe0654-777d-49bf-9e4d-353b82147171" />
 
 
-For further use of marks please follow link [here](https://github.com/ugcs/GeoHammer/wiki/Export-marks-to-KML-file).
+For further use of marks please follow link [here](https://github.com/ugcs/GeoHammer/wiki/Export-marks-to-.KML-file).
