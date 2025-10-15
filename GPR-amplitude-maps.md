@@ -14,23 +14,28 @@ Download and extract 2020-06-03-05-49-37-gpr - processed.zip file.
 
 1. Use the **“Open files”** toolbar button or Drag & Drop the required file for processing to UgCS Geohammer window.
 
-![](https://github.com/user-attachments/assets/992ecb71-2632-401c-ab27-e8d7f6281c98)
-
+<img width="1269" height="958" alt="image" src="https://github.com/user-attachments/assets/01f834f4-ab7b-47c2-828c-07e5d8b45446" />
 
 2. Make sure you have enabled amplitude map layer ![image](https://github.com/user-attachments/assets/b7bdf6c4-1830-4aca-a47c-4f782b2c8e43) and have switched on Autogain function. We can also adjust Contrast slider for better visual presentation.
 
-| ![image](https://github.com/user-attachments/assets/1d478a88-fc31-499f-acd5-2332da697d1c) | ![image](https://github.com/user-attachments/assets/aebc037f-cfe1-4857-885d-f5bbd7ed2e9d) |
+| <img width="429" height="92" alt="image" src="https://github.com/user-attachments/assets/6ca951e3-327e-4b93-8a49-e984de9467f1" /> | <img width="342" height="414" alt="image" src="https://github.com/user-attachments/assets/da10dd00-256e-43a6-8c71-02926be4e6d1" /> |
 | ------------- | ------------- |
 
 3. In central area use ![](https://user-images.githubusercontent.com/21184180/86386341-45c8e280-bc9a-11ea-8ad7-293b0dc7ecb3.png) and ![](https://user-images.githubusercontent.com/21184180/86386430-6abd5580-bc9a-11ea-9261-0bae80f6bb35.png) sliders to place the upper dotted line above anomalies of interest, the lower line below anomalies. You will see amplitude map with your objects:
 
-![image](https://github.com/user-attachments/assets/df9ed321-fb37-4e42-adf4-3db858e4ff2e)
+<img width="2188" height="350" alt="image" src="https://github.com/user-attachments/assets/8dfd1bde-a92f-41e5-a2cb-b66f4d2d9a52" />
 
 4. If you need to make amplitude map layer points bigger, you can adjust the slider on the right side by the GPR processing menu:
 
-![image](https://github.com/user-attachments/assets/cc4540e8-d39d-43b5-a6f7-715364430f2d)
+<img width="351" height="268" alt="image" src="https://github.com/user-attachments/assets/ad2db278-1df6-411f-94be-3e0ce76895cd" />
 
-5. When we have found our area of interest, we can export our amplitude map as a .geotiff file. Click ![](https://user-images.githubusercontent.com/21184180/86387047-47df7100-bc9b-11ea-933b-5d44755d9e03.png), select folder and file name, and click **Save**.
+5. When we have found our area of interest, we can export our amplitude map as a .geotiff file. Click 'Export', select data type, choose folder and file name, and click **Save**.
+
+<div align="center">
+
+<img width="145" height="115" alt="image" src="https://github.com/user-attachments/assets/7c34dd30-3e2d-4f5b-8006-5c78d81b2557" />
+
+</div>
 
 You will have GeoTiff file with your amplitude map. Coordinates are in WGS 84, Web Mercator (EPSG:3857) projection.<br>
 Now you can import this file to any GIS/CAD software:
