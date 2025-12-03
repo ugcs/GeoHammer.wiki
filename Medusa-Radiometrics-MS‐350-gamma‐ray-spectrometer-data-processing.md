@@ -23,7 +23,7 @@ More detailed report about the Medusa MS-350 gamma-ray spectrometrer can be foun
 
 2. Use the **“Select Area”** button to choose desired survey area and click **“Apply Crop”**.
 
-<img width="611" height="614" alt="image" src="https://github.com/user-attachments/assets/324e0992-ddd1-4e8b-aef0-f898a136ca30" />
+<img width="611" height="614" alt="image" src="https://github.com/user-attachments/assets/63136dd5-d771-45cf-a5c6-90ac540225f7" />"
 
 3. We won't be doing LP-filter for these datasets so the next step is to choose what kind of data do we want to see. By using central option menu for choosing different data, we can select our required radionuclides for gridding but if we don't need to know a specific isotope we can use **'Total'**. For gridding choose settings appropriate to your survey area - start with _cell size_ 1/4th of the spacing between lines and gradually decreasing it, in our case we'll do Cell size 0.1 and Blanking distance 2.5 to cover our survey area. For better visual demonstration, let`s enable hill-shading and smoothing options.
 
@@ -56,7 +56,7 @@ _**Note, that this option is only available for licensed software!**_
 
 <div/>
 
-<img width="430" height="166" alt="image" src="https://github.com/user-attachments/assets/1697e95a-0d4b-4f07-a5ea-70aa6a42944c" />
+<img width="478" height="178" alt="image" src="https://github.com/user-attachments/assets/50c9b047-70f3-49f5-9b9a-b7c8d167eea7" />
 
 <div/>
 <br>
