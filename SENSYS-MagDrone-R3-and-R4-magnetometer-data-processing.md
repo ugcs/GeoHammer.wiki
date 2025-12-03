@@ -15,15 +15,15 @@ Data was gathered using a [MagDrone R3](https://shop.sphengineering.com/products
 
 1. Use the “Open files” toolbar button or drag and drop the required file for processing.
 
-![image](https://github.com/user-attachments/assets/ad137f1b-f142-4fd8-8422-1d337e7a58b5)
+<img width="1274" height="788" alt="image" src="https://github.com/user-attachments/assets/22e60bc2-b2c3-4ba5-a43a-cae1e49b793d" />
 
 2. Use the “Select Area” button to choose desired survey area and click “Apply Crop”.
 
-<img width="696" height="276" alt="image" src="https://github.com/user-attachments/assets/69d0a4b9-f242-4b7e-84e9-6eefec154171" />
+<img width="998" height="326" alt="image" src="https://github.com/user-attachments/assets/1ec55bee-0587-498a-8765-7eba259aafc4" />
 
-3. Choose “TMI” in data processing zone for further data processing.
+3. Choose “Total field anomaly [nT]” in data processing zone for further data processing.
 
-<img width="235" height="319" alt="image" src="https://github.com/user-attachments/assets/ee8056a1-24db-4644-b2dd-c4dda485fadd" />
+<img width="344" height="215" alt="image" src="https://github.com/user-attachments/assets/0ecbe637-2539-486c-9aab-63110a84faf3" />
 
 4. Before applying the filters, we can grid the raw data to check if the data was recording correctly and we aren't missing any lines.
 
@@ -52,9 +52,9 @@ Data was gathered using a [MagDrone R3](https://shop.sphengineering.com/products
 7. After applying  **Time-lag correction**, next step is to apply **Running median filter**. Using this filter will give us the amplitude of local magnetic anomalies relative to median value. We'll enter a window size of 1250 as we`re interested in smaller anomalies found in the survey area.
 * _Note, that applying smaller window will also make noise more prominent._
 
-After applying our Running Median filter, we need to change our data view to **"TMI_anomaly"** as this will be our final result. Click on it and apply Gridding once again.
+After applying our Running Median filter, we need to change our data view to **"Total field anomaly [nT]_LPF_LAG_RM"** as this will be our final result. Click on it and apply Gridding once again.
 
-<img width="217" height="236" alt="image" src="https://github.com/user-attachments/assets/df69ad63-621b-464a-bae3-57de8a45622a" />
+<img width="349" height="286" alt="image" src="https://github.com/user-attachments/assets/2eb378c0-c402-4465-a2ea-71ef00b5d31f" />
 
 We have completed SENSYS MagDrone R3 data processing.
 
