@@ -1,13 +1,12 @@
 When you [finished marking objects of interest in profiles](https://github.com/ugcs/UgCS-GeoHammer/wiki/Setting-marks-in-the-data) you may decide to export them to use in CAD/mapping software.
 
-1. Click on <img width="74" height="30" alt="image" src="https://github.com/user-attachments/assets/1c0459e8-0ee4-49ab-a3e2-cd9a3c4975b0" />
- above map window and select 'KML marks'.
+1. Click on <img width="74" height="30" alt="image" src="https://github.com/user-attachments/assets/1c0459e8-0ee4-49ab-a3e2-cd9a3c4975b0" /> above map window and select 'KML marks'.
 
-<img width="491" height="175" alt="image" src="https://github.com/user-attachments/assets/ff01399f-b920-435b-8428-83c71d44d070" />
+<img width="537" height="159" alt="image" src="https://github.com/user-attachments/assets/ca7e0eac-3ea2-4545-8ce0-4b07b2d5f3e2" />
 
 2. Select folder where you want to save your mark file and rename it.
 
-<img width="703" height="409" alt="image" src="https://github.com/user-attachments/assets/c137a475-a0e5-494e-af74-0e7ed67e6491" />
+<img width="1274" height="788" alt="image" src="https://github.com/user-attachments/assets/a22a21d4-18db-436b-90b9-89f5bd613a35" />
 
 A .kml file with marks and their coordinates will be created. You can open .kml files in many GIS software applications, below are a few samples:
 
