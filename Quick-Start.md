@@ -25,7 +25,7 @@ That being said, let's start!
 
 You will see the track on the map, profile in the center and processing menu on the right side.
 
-<img width="1595" height="700" alt="image" src="https://github.com/user-attachments/assets/c5a3da6a-d0b0-435c-93eb-321c2d52b4d5" />
+<img width="1595" height="650" alt="image" src="https://github.com/user-attachments/assets/ac2c5dee-7233-45c0-adc0-c71af3280cc3" />
 
 <br>
 
@@ -35,20 +35,21 @@ You will see the track on the map, profile in the center and processing menu on 
 
 | **Survey area tools**  | **Profile editing, saving and marking tools** |
 | :------------- | :------------- |
-| 1. Select Area | 10. Open files..  |
-| 2. Apply Crop | 11. Save |
-| 3. Split the line | 12. Save to.. |
-| 4. Undo | 13. Save all |
-| 5. Measure distance | 14. Create mark |
-| 6. Export As.. | 15. Delete selected element |
-| 7. Enable/disable background map layer | 16. Delete all additional elements |
-| 8. Toggle amplitude map layer | 17. Fit previous line to window |
-| 9. Toggle GPS track layer | 18. Fit current line to window |
-|  | 19. Fit next line to window |
-|  | 20. Zoom in |
-|  | 21. Zoom out |
-|  | 22. Fit current chart to window |
-|  | 23. Crop samples |
+| 1. Settings | 11. Open files..   |
+| 2. Select Area | 12. Save |
+| 3. Apply Crop | 13. Save to.. |
+| 4. Split the line | 14. Save all |
+| 5. Undo | 15. Close all |
+| 6. Measure distance | 16. Create mark |
+| 7. Export As.. | 17. Delete selected element |
+| 8. Enable/disable background map layer | 18. Delete all additional elements |
+| 9. Toggle amplitude map layer | 19. Fit previous line to window |
+| 10. Toggle GPS track layer | 20. Fit current line to window |
+|  | 21. Fit next line to window |
+|  | 22. Zoom in |
+|  | 23. Zoom out |
+|  | 24. Fit current chart to window |
+|  | 25. Crop samples |
 
 
 </div>
@@ -59,27 +60,25 @@ You will see the track on the map, profile in the center and processing menu on 
 
 <div align="center">
 
-<img width="697" height="628" alt="image" src="https://github.com/user-attachments/assets/49552521-5674-4f9a-a9c9-b3ad3bdd9422" />
-
+<img width="561" height="581" alt="image" src="https://github.com/user-attachments/assets/d2d8d656-c0b5-4310-b677-64e429873d7f" />
 
 </div>
-
 
 * You will see that your one continuous profile was split to multiple separate profiles.
 
 <div align="center">
 
-<img width="554" height="573" alt="image" src="https://github.com/user-attachments/assets/a8c0d314-a718-47c9-a18f-0fbbd649cb65" />
+<img width="563" height="714" alt="image" src="https://github.com/user-attachments/assets/84e7ff7b-e871-43f2-989f-e02bc0af48f2" />
 
 </div>
 
-* Let's remove the transversely laid out flight line to have the profiles facing only one direction.
+* Let's remove the small leftover trace from one of the profiles at the bottom:
 
 5. Using arrows for 'Fit the previous line' or 'Fit the next line' <img width="121" height="38" alt="image" src="https://github.com/user-attachments/assets/f1911fa8-5676-478e-b95b-e6a16d045d8d" /> locate the transversely laid out profile. It will be highlighted yellow in the map on the left side.
 
 <div align="center">
 
-<img width="519" height="579" alt="image" src="https://github.com/user-attachments/assets/b0eaac2a-cab6-483b-a768-c1381c2ef416" />
+<img width="557" height="690" alt="image" src="https://github.com/user-attachments/assets/438ee807-8163-475b-b386-5e09449609b1" />
 
 </div>
 
@@ -87,7 +86,7 @@ You will see the track on the map, profile in the center and processing menu on 
 
 <div align="center">
 
-<img width="929" height="338" alt="image" src="https://github.com/user-attachments/assets/18a9a92b-21e3-410c-b2c8-6235e8ae78ee" />
+<img width="729" height="442" alt="image" src="https://github.com/user-attachments/assets/5a859870-2424-41af-831a-bef8af79335b" />
 
 </div>
 
@@ -95,7 +94,7 @@ You will see the track on the map, profile in the center and processing menu on 
 
 <div align="center">
 
-<img width="529" height="571" alt="image" src="https://github.com/user-attachments/assets/78758ee4-5b0d-4f77-b809-4b58d971a36b" />
+<img width="564" height="663" alt="image" src="https://github.com/user-attachments/assets/82426ce5-7df2-45c8-a493-37e6234f33f5" />
 
 </div>
 
@@ -129,13 +128,13 @@ You will see the track on the map, profile in the center and processing menu on 
 
 7. Now because the penetration depth of our GPR didn`t exceed 125 ns, we can cut all the unnecessary data so that vertical scale increases and we can more easily see hyperbolas. By moving up and down the blue triangles, we can adjust the part, that will remain after cutting has been applied.
 
-<img width="1723" height="886" alt="image" src="https://github.com/user-attachments/assets/45378f7f-fb2b-4da1-9e2f-0e542bb09183" />
+<img width="1720" height="885" alt="image" src="https://github.com/user-attachments/assets/d6b028ae-6bf3-41d4-b7c0-5baa753b8fa9" />
 
 8. After resizing our profiles, we can  mark locations of burried objects or other structures. Double-click on the point of interest to create a waypoint and click on **"Create mark"** ![image](https://github.com/user-attachments/assets/54f487ce-ae75-4424-b059-16a9c11fccac).
 
 <div align="center">
 
-<img width="1403" height="764" alt="image" src="https://github.com/user-attachments/assets/8dcae124-08f4-4252-8917-49cce120be3d" />
+<img width="1404" height="764" alt="image" src="https://github.com/user-attachments/assets/01120ed2-91fa-4085-b54a-85da895c5ccb" />
 
 </div>
 
