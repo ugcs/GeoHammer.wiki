@@ -14,16 +14,16 @@ Download and extract 2020-06-03-05-49-37-gpr - processed.zip file.
 
 1. Use the **“Open files”** toolbar button or Drag & Drop the required file for processing to UgCS Geohammer window.
 
-<img width="1269" height="958" alt="image" src="https://github.com/user-attachments/assets/01f834f4-ab7b-47c2-828c-07e5d8b45446" />
+<img width="1275" height="939" alt="image" src="https://github.com/user-attachments/assets/ecde8a2d-4c4f-448f-b2af-5a26e05c96ae" />
 
 2. Make sure you have enabled amplitude map layer ![image](https://github.com/user-attachments/assets/b7bdf6c4-1830-4aca-a47c-4f782b2c8e43) and have switched on Autogain function. We can also adjust Contrast slider for better visual presentation.
 
-| <img width="429" height="92" alt="image" src="https://github.com/user-attachments/assets/6ca951e3-327e-4b93-8a49-e984de9467f1" /> | <img width="342" height="414" alt="image" src="https://github.com/user-attachments/assets/da10dd00-256e-43a6-8c71-02926be4e6d1" /> |
+| <img width="490" height="87" alt="image" src="https://github.com/user-attachments/assets/e2ccca28-599f-415b-ab09-0033ea463730" /> | <img width="320" height="398" alt="image" src="https://github.com/user-attachments/assets/838d8da0-44ea-4ec4-834d-3111d97191f4" /> |
 | ------------- | ------------- |
 
 3. In central area use ![](https://user-images.githubusercontent.com/21184180/86386341-45c8e280-bc9a-11ea-8ad7-293b0dc7ecb3.png) and ![](https://user-images.githubusercontent.com/21184180/86386430-6abd5580-bc9a-11ea-9261-0bae80f6bb35.png) sliders to place the upper dotted line above anomalies of interest, the lower line below anomalies. You will see amplitude map with your objects:
 
-<img width="2188" height="350" alt="image" src="https://github.com/user-attachments/assets/8dfd1bde-a92f-41e5-a2cb-b66f4d2d9a52" />
+<img width="2474" height="450" alt="image" src="https://github.com/user-attachments/assets/ec1b356c-a9a8-4888-b909-b003fdc2a513" />
 
 4. If you need to make amplitude map layer points bigger, you can adjust the slider on the right side by the GPR processing menu:
 
