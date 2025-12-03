@@ -13,15 +13,15 @@ Data was gathered using a [MagDrone R1](https://shop.sphengineering.com/products
 
 1. Use the **“Open files”** toolbar button or drag and drop the required file for processing.
 
-<img width="683" height="256" alt="image" src="https://github.com/user-attachments/assets/cbd301a0-5495-4179-b8be-c62e56f9680a" />
+<img width="1278" height="388" alt="image" src="https://github.com/user-attachments/assets/d98fceca-839e-4049-bf84-0aec0d4ce5d2" />
 
 2. Use the **“Select Area”** button to choose desired survey area and click **“Apply Crop”**.
 
-<img width="855" height="304" alt="image" src="https://github.com/user-attachments/assets/93972d42-7ed3-42f7-8227-a08bf359af7b" />
+<img width="840" height="278" alt="image" src="https://github.com/user-attachments/assets/77510c0c-a9e2-4203-a2c3-0118178d9423" />
 
 3. Choose **“TMI”** in data processing zone for further data processing.
 
-<img width="283" height="330" alt="image" src="https://github.com/user-attachments/assets/19f681c7-15bc-40fa-93d4-32ad61acccec" />
+<img width="313" height="189" alt="image" src="https://github.com/user-attachments/assets/e425b2c7-a09a-4c93-8e4e-8c537ea0ab3b" />
 
 4. Before applying the filters, we can grid the raw data to check if the data was recording correctly and we aren't missing any lines.
 * First, we need to enter _cell size_ for our grid. Choosing a number too little will take a lot of time as it needs to generate very small cells, therefore, depending on the survey size and type it's advisable to start with _cell size_ 1/4th of the spacing between lines and gradually decreasing it. Lower cell size gives higher resolution but take more computing power. For our data set we chose the _cell size_ 0.05.
@@ -35,7 +35,7 @@ Data was gathered using a [MagDrone R1](https://shop.sphengineering.com/products
 
 * When **Low-pass filter** is applied, you can look at the filtered data for each profile with use of the tools from toolbar:
 
-<img width="1356" height="485" alt="image" src="https://github.com/user-attachments/assets/107fa0c9-f63c-42cc-b2d0-405faeaff81d" />
+<img width="1414" height="512" alt="image" src="https://github.com/user-attachments/assets/939b070f-ee7d-4fb0-8f1d-b9b6ab322345" />
 
 * Dashed lines means the raw, unedited data and straight line represents the **Low-pass filtered** data.
 
@@ -48,9 +48,9 @@ Data was gathered using a [MagDrone R1](https://shop.sphengineering.com/products
 
 ![image](https://github.com/user-attachments/assets/61fbb122-1bde-4d49-9776-a4fc675ce83e)
 
-8. Now that we have created residual anomaly data, we need to grid it. Choose the TMI_anomaly field in the slider menu and apply **Gridding** with previous conditions. Now that we only have residual anomalies, we can change the Range slider option in **Gridding settings**, to choose high, low or all available values.
+8. Now that we have created residual anomaly data, we need to grid it. Choose the TMI_LPF_RM field in the slider menu and apply **Gridding** with previous conditions. Now that we only have residual anomalies, we can change the Range slider option in **Gridding settings**, to choose high, low or all available values.
 
-<img width="499" height="286" alt="image" src="https://github.com/user-attachments/assets/e2226c6a-da22-45c7-a177-7220f312567f" />
+<img width="313" height="672" alt="image" src="https://github.com/user-attachments/assets/3d4770aa-e14f-4215-8d09-0ed997ae8979" />
 
 9. If everything is done correctly, you should get the final Residual Anomaly map. For better visual presentation, you can disable flight path by selecting **GPS track layer** ![image](https://github.com/user-attachments/assets/c39bc90e-826c-44c1-b22c-9199bf5077a7) and enabling both hill-shading and Smoothing in gridding area.
 
@@ -71,7 +71,7 @@ For more thorough manual mark setting tutorial click [here](https://github.com/u
 
 _**Note, that this option is only available for licensed software!**_
 
-<img width="429" height="170" alt="image" src="https://github.com/user-attachments/assets/1e1c76f1-e7a6-485a-8186-63e59214b231" />
+<img width="405" height="152" alt="image" src="https://github.com/user-attachments/assets/5230bc49-6827-4178-997d-a74edb96fda8" />
 
 12. As a last step, you can do **“Quality control”** to check whether the data acquisition has been done without any high margin errors for flight path. By knowing the distance between lines of each flight and the flight altitude _(AGL)_ we can look for discrepancies between flight lines and their error amplitude as tolerance.
 
