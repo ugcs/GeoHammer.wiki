@@ -20,15 +20,15 @@ First, we need to do the standard procedure of processing our data.
 
 1. Use the “Open files” toolbar button or drag & drop the required file for processing.
 
-<img width="1248" height="735" alt="image" src="https://github.com/user-attachments/assets/218cad7f-2d2e-4840-91b8-02adfe7ab0b4" />
+<img width="831" height="366" alt="image" src="https://github.com/user-attachments/assets/dcd4aa2a-e506-4db2-aadb-0f03e689d94c" />
 
 2. Use the “Select Area” button to choose desired survey area and click “Apply Crop”.
 
-<img width="652" height="324" alt="image" src="https://github.com/user-attachments/assets/a62dfea1-6853-4227-a0af-3a21b7cfcc63" />
+<img width="536" height="273" alt="image" src="https://github.com/user-attachments/assets/9f0f1b39-6e30-4524-bfba-15886e7647cb" />
 
 3. Choose 'TMI' for further data processing
 
-<img width="341" height="319" alt="image" src="https://github.com/user-attachments/assets/9530ed5a-fff0-4566-bb97-b2b214fcf743" />
+<img width="159" height="279" alt="image" src="https://github.com/user-attachments/assets/07823fc4-afc5-4614-b58c-d87f8e59dc69" />
 
 4. Apply 'Low-pass filter' of 100 fiducials.
 
@@ -42,9 +42,9 @@ First, we need to do the standard procedure of processing our data.
 
 <img width="223" height="102" alt="image" src="https://github.com/user-attachments/assets/e7023309-8e9b-4d08-aa3e-32c5d2a3e293" />
 
-7. Next we need to choose 'TMI_anomaly' in our data processing tab.
+7. Next we need to choose 'TMI_LPF_LAG_RM' in our data processing tab.
 
-<img width="138" height="278" alt="image" src="https://github.com/user-attachments/assets/d15eee89-3225-4d2b-81ce-a0f2e37273ac" />
+<img width="159" height="280" alt="image" src="https://github.com/user-attachments/assets/2e477122-75b5-46e8-8fb2-4bf049de63d8" />
 
 8. Before we can use our script for automatic target picking, we need to save our file.
 
@@ -58,7 +58,7 @@ First, we need to do the standard procedure of processing our data.
 
 <img width="1155" height="694" alt="image" src="https://github.com/user-attachments/assets/172d0dd8-9976-4692-86c4-c2e80848cfca" />
 
-11. In script parameters window, we need to choose what values will we use for our data. In our dataset, we want to get marks of anomalies, that are at least 50 nT, with minimum distance of 1 meter between them and window size of at least 800 measurements (to check measurements of your data, click on middle ruler, to switch between m/km/mi/ft/time/measurements). As we don`t want any other marks on our map, we can check 'Override existing marks' field. When done, click on 'Apply'.
+11. In script parameters window, we need to choose what values will we use for our data. First step is to set the column name accordingly to our newly acquired LP-filtered, Time-lag corrected data - "TMI_LPF_LAG_RM". In our dataset, we want to get marks of anomalies, that are at least 50 nT, with minimum distance of 1 meter between them and window size of at least 800 measurements (to check measurements of your data, click on middle ruler, to switch between m/km/mi/ft/time/measurements). As we don`t want any other marks on our map, we can check 'Override existing marks' field. When done, click on 'Apply'.
 
 <img width="281" height="309" alt="image" src="https://github.com/user-attachments/assets/453570d7-2c9a-4d70-96a5-c07c8b626bfa" />
 
@@ -70,7 +70,6 @@ First, we need to do the standard procedure of processing our data.
 
 13. Now that we have our anomalies marked, we can also export them.
 
-<img width="1210" height="521" alt="image" src="https://github.com/user-attachments/assets/72fe0654-777d-49bf-9e4d-353b82147171" />
-
+<img width="594" height="279" alt="image" src="https://github.com/user-attachments/assets/c4e19932-ba5f-48e4-a3f6-05cda0c4fd1b" />
 
 For further use of marks please follow link [here](https://github.com/ugcs/GeoHammer/wiki/Export-marks-to-.KML-file).
