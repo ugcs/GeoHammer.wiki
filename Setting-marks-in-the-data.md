@@ -16,21 +16,21 @@ In this tutorial, we use sample dataset with 2 parallel gas pipes - [download he
 
 1. Use the **“Open files”** toolbar button or Drag & Drop the required file for processing in GeoHammer window:
 
-<img width="1192" height="720" alt="image" src="https://github.com/user-attachments/assets/37ba7df8-6822-4021-8ee9-96a72baa684d" />
+<img width="1275" height="798" alt="image" src="https://github.com/user-attachments/assets/e80cfaf6-135c-4213-b0d1-675c45efdca2" />
 
 2. We need to select our survey area, where separate profiles will be made. Use the **“Select Area”** button to choose desired survey area and click **“Apply Crop”**. Disabling "Amplitude map layer"  <img width="35" height="33" alt="image" src="https://github.com/user-attachments/assets/0ffcb041-2328-4fd7-9413-2d8f63356dbf" /> and removing all the existing marks ![image](https://github.com/user-attachments/assets/b8c1bb23-e558-41bd-b50a-f1e5324549e7) can make the task easier.
 
-<img width="609" height="714" alt="image" src="https://github.com/user-attachments/assets/aff9ea7f-8a4c-478b-a4b0-579765213fff" />
+<img width="535" height="640" alt="image" src="https://github.com/user-attachments/assets/1315fdb4-cf7f-4909-a80a-5db6dd251b3a" />
 
 3. Click ![image](https://github.com/user-attachments/assets/8a3e20fa-716f-40bc-8bde-ed1f542442e1) to fit the single profile to the window. For navigation between profiles, you can use buttons with arrows ![image](https://github.com/user-attachments/assets/12886de4-0dda-41d7-905c-69fc82076ce9) and ![image](https://github.com/user-attachments/assets/75f1e628-cf27-45df-a44d-f16cebd5c6c0).
 
-<img width="1123" height="570" alt="image" src="https://github.com/user-attachments/assets/da88e798-58eb-4042-95af-5c9ac3a02540" />
+<img width="1145" height="790" alt="image" src="https://github.com/user-attachments/assets/6b20edce-86d7-4bc5-bf78-1c15df608478" />
 
 4. Let`s adjust gain to our profiles, so we could better see the underlying layers and hyperbolas. In top right corner use the Contrast slider to adjust gain. We can also use function "Remove background" to enhance the visibility of targets and improve data interpretation by reducing unwanted noise and reflections.
 
 <div align="center">
 
-<img width="330" height="164" alt="image" src="https://github.com/user-attachments/assets/8a526358-7cd2-4b3f-b0ba-bc32f7c20539" />
+<img width="351" height="129" alt="image" src="https://github.com/user-attachments/assets/293aceed-1da3-452c-89be-b8268b57c5e4" />
 
 | **Without background removal** | **With background removal** |
 | ------------- | ------------- |
@@ -43,7 +43,7 @@ In this tutorial, we use sample dataset with 2 parallel gas pipes - [download he
 
 <div align="center">
 
-![image](https://github.com/user-attachments/assets/615ea54a-5567-4279-a543-6d14ac546441) ![image](https://github.com/user-attachments/assets/8467ea9a-260b-4062-b550-755d4ba11173) 
+<img width="600" height="763" alt="image" src="https://github.com/user-attachments/assets/c8640efa-3995-4a51-bb6a-be9ba9a32c10" />
 
 </div>
 
@@ -58,7 +58,7 @@ In this tutorial, we use sample dataset with 2 parallel gas pipes - [download he
 <br>
 <br>
 
-<img width="490" height="529" alt="image" src="https://github.com/user-attachments/assets/5259e753-bd75-455a-b156-cfa8e7057f1c" />
+<img width="534" height="659" alt="image" src="https://github.com/user-attachments/assets/b88bb1f8-8131-4608-ab45-4840597eaa37" />
 
 After you have found all of the objects, you can save .sgy file and marks will be saved with it. 
 
