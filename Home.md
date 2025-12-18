@@ -12,6 +12,7 @@ Main features and functions:
 
 * Windows and Mac OS (Apple Silicon) support
 * import of GPR data in SEG-Y and [GSSI DZT](https://github.com/ugcs/UgCS-GeoHammer/wiki/GSSI-DZT-format) formats
+* import of Cerulean Sonar SVLOG files recorded for [Cerulean Surveyor 240-16 MBES](https://shop.sphengineering.com/products/echonimbus-mbes) and and [Cerulean OmniScan 450](https://shop.sphengineering.com/products/echonimbus-sss)
 * display data tracks on the map
 * [split data to separate lines](https://github.com/ugcs/UgCS-GeoHammer/wiki/Quick-Start) - described in Quick Start
 * most popular processing options covering majority of applications for scenarios like utilities and other man-made objects detection:
@@ -26,15 +27,16 @@ Main features and functions:
 * data gridding and export as GeoTiff images for CSV data
 * customizable templates for CSV data import, out of the box GeoHammer has import templates for following data formats/sensors:
     * SPH Engineering [SkyHub](https://shop.sphengineering.com/products/skyhub) data log (position.csv file)
-    * SPH Engineering MagNIMBUS magnetometer
-    * SENSYS MagDrone R4, R3, R1 data files (ASC format)
-    * SENSYS MagDrone R1 raw data files
-    * Medusa MS series gamma ray spectrometers CSV files
+    * SPH Engineering [MagNIMBUS](https://shop.sphengineering.com/products/magnimbus-magnetometer) magnetometer
+    * SENSYS MagDrone [R4](https://shop.sphengineering.com/products/sensys-magdrone-r4), [R3](https://shop.sphengineering.com/products/sensys-magdrone-r3), [R1](https://shop.sphengineering.com/products/sensys-magdrone-r1) data files (ASC format)
+    * SENSYS MagDrone [R1](https://shop.sphengineering.com/products/sensys-magdrone-r1) raw data files
+    * [Medusa MS](https://shop.sphengineering.com/collections/gamma-ray-spectrometers) series gamma ray spectrometers CSV files
     * Geometrics MagArrow 
     * GEM Systems GSMP-25/35
     * Marine Magnetics SeaSpy
     * SMAGALL HSF-113
     * Geodevice AeroSmartMag
+    * POS (position solution) files
 
 
 
