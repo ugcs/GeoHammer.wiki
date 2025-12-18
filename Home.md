@@ -12,7 +12,7 @@ Main features and functions:
 
 * Windows and Mac OS (Apple Silicon) support
 * import of GPR data in SEG-Y and [GSSI DZT](https://github.com/ugcs/UgCS-GeoHammer/wiki/GSSI-DZT-format) formats
-* import of Cerulean Sonar SVLOG files recorded for [Cerulean Surveyor 240-16 MBES](https://shop.sphengineering.com/products/echonimbus-mbes) and and [Cerulean OmniScan 450](https://shop.sphengineering.com/products/echonimbus-sss)
+* import of Cerulean Sonar SVLOG files recorded for [Cerulean Surveyor 240-16 MBES](https://shop.sphengineering.com/products/echonimbus-mbes) and [Cerulean OmniScan 450](https://shop.sphengineering.com/products/echonimbus-sss)
 * display data tracks on the map
 * [split data to separate lines](https://github.com/ugcs/UgCS-GeoHammer/wiki/Quick-Start) - described in Quick Start
 * most popular processing options covering majority of applications for scenarios like utilities and other man-made objects detection:
