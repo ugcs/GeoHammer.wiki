@@ -25,7 +25,7 @@ Main features and functions:
 * [generate and export amplitude maps as geotagged GeoTiff images for GPR data](https://github.com/ugcs/GeoHammer/wiki/GPR-amplitude-maps)
 * data gridding and export as GeoTiff images for CSV data
 * customizable templates for CSV data import, out of the box GeoHammer has import templates for following data formats/sensors:
-    * SPH Engineering SkyHub data log (position.csv file)
+    * SPH Engineering [SkyHub](https://shop.sphengineering.com/products/skyhub) data log (position.csv file)
     * SPH Engineering MagNIMBUS magnetometer
     * SENSYS MagDrone R4, R3, R1 data files (ASC format)
     * SENSYS MagDrone R1 raw data files
