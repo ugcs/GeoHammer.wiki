@@ -19,7 +19,7 @@
 - [[Export marks to .KML file]]
 
 ## GeoTagger
-- [[Geotagging Magnetic data]]
+- [[The use of Geotagging function]]
 
 ## Using Python Scripts in GeoHammer
 - [[Automated Magnetic Anomaly Marking]]
