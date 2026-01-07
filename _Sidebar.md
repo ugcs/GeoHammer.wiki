@@ -23,6 +23,7 @@
 
 ## Using Python Scripts in GeoHammer
 - [[Automated Magnetic Anomaly Marking]]
+- [[Gradient Calculation]]
 
 ## GeoHammer Data Handling and Templates
 - [[Template Format Specification]]
