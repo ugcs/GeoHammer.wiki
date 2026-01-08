@@ -57,7 +57,7 @@ Now go back to processing area and you will find a new column, called 'Gradient'
 
 <img width="342" height="310" alt="image" src="https://github.com/user-attachments/assets/41387725-7c83-412e-b302-6d9826024396" />
  <br>
-<img width="978" height="851" alt="image" src="https://github.com/user-attachments/assets/5ccb46ce-45a7-4c5f-9ca7-4af9e7601020" />
+<img alt="image" src="https://github.com/user-attachments/assets/5ccb46ce-45a7-4c5f-9ca7-4af9e7601020" />
 
 <br>
 <br>
