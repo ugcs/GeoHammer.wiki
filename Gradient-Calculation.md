@@ -32,11 +32,11 @@ Data was gathered using a [MagNIMBUS atomic total-field magnetometer](https://sh
 
 2. Use the “Select Area” button to choose desired survey area and click “Apply Crop”.
 
-<img width="840" height="756" alt="image" src="https://github.com/user-attachments/assets/ce627ca4-bbe0-41bc-bc26-b118ec4ef2dc" />
+<img alt="image" src="https://github.com/user-attachments/assets/ce627ca4-bbe0-41bc-bc26-b118ec4ef2dc" />
 
 3. In the data processing zone, you can select between the TMI (lower sensor) or TMI_S (upper sensor). First we will select TMI and apply Low-Pass filter of 50 fiducials. After you have applied the LP-filter to TMI, do the same process with TMI_S.
 
-<img width="1289" height="840" alt="image" src="https://github.com/user-attachments/assets/5319c53d-5770-4b31-b412-35014fbcf98a" />
+<img alt="image" src="https://github.com/user-attachments/assets/5319c53d-5770-4b31-b412-35014fbcf98a" />
 
 4. After both of the sensors have been filtered, you will end up with two more data columns - TMI_LPF and TMI_S_LPF.
 
