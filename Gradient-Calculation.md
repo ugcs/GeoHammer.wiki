@@ -4,7 +4,7 @@
 
 MagNIMBUS is a lightweight magnetometer system designed for flexible deployment across a range of survey conditions. Depending on operational needs and processing requirements, it can be configured either as a gradiometer or as a single-sensor unit with a foldable mount.
 
-When using gradiometer configuration, this setup streamlines data processing and eliminates the need for a magnetometer base station. In addition, gradiometric measurements enable magnetic surveys in close proximity to external electromagnetic field sources (e.g., power lines), where single-sensor measurements may be more susceptible to interference.
+When using gradiometer configuration, this setup streamlines data processing and eliminates the need for a magnetometer base station (when searching for man-made objects). In addition, gradiometric measurements enable magnetic surveys in close proximity to external electromagnetic field sources (e.g., power lines), where single-sensor measurements may be more susceptible to interference.
 
 Currently, MagNIMBUS is the only lightweight magnetometer system on the market that supports a gradiometer configuration. As a result, it offers a distinct operational advantage by both simplifying processing workflows and enabling reliable surveying in environments influenced by external electromagnetic noise.
 <br>
