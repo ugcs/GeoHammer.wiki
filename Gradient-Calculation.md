@@ -28,7 +28,7 @@ Data was gathered using a [MagNIMBUS atomic total-field magnetometer](https://sh
 
 1. Use the “Open files” toolbar button or drag and drop the required file for processing.
 
-<img width="1219" height="729" alt="image" src="https://github.com/user-attachments/assets/1ccaa4bd-e7e4-4ec3-baf3-096333bcdbd3" />
+<img alt="image" src="https://github.com/user-attachments/assets/1ccaa4bd-e7e4-4ec3-baf3-096333bcdbd3" />
 
 2. Use the “Select Area” button to choose desired survey area and click “Apply Crop”.
 
