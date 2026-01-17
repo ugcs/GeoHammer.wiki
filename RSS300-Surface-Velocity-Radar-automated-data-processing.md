@@ -46,7 +46,7 @@ Let's acquire some data!
 
 1. Use the “Open files” toolbar button or drag and drop the required file for processing.
 
-<img width="1436" height="650" alt="image" src="https://github.com/user-attachments/assets/bc7cd621-69a1-42ff-acc2-61b4731d4fdf" />
+<img width="1436" height="600" alt="image" src="https://github.com/user-attachments/assets/bc7cd621-69a1-42ff-acc2-61b4731d4fdf" />
 
 2. Usually at the second step, we do area cropping, but we don`t need to do anything else here to limit the flight path. Open up the 'Scripts' part and choose 'RSS data processing'. A small checkbox and text box will be shown:
 * If the checkbox is left unchecked, the script will not save the processed velocity data, but will open it up on the screen.
@@ -54,7 +54,7 @@ Let's acquire some data!
 
 For now, let`s leave it unchecked as we just need to see the data and click apply.
 
-<img width="1274" height="621" alt="image" src="https://github.com/user-attachments/assets/b174b2e8-6621-4b04-8b22-4a98006d2945" />
+<img width="1274" height="560" alt="image" src="https://github.com/user-attachments/assets/b174b2e8-6621-4b04-8b22-4a98006d2945" />
 
 <br>
 <br>
