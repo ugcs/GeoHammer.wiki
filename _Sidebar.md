@@ -24,6 +24,7 @@
 ## Using Python Scripts in GeoHammer
 - [[Automated Magnetic Anomaly Marking]]
 - [[Gradient Calculation]]
+- [[RSS300 Surface Velocity Radar automated data processing]]
 
 ## GeoHammer Data Handling and Templates
 - [[Template Format Specification]]
