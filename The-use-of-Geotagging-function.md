@@ -26,7 +26,7 @@ Previously, UGcS-Geotagger was distributed as a standalone application; it has n
 
 <br>
 
-In this tutorial we'll use data MagArrow Mk2 magnetometer data, that can be downloaded [here](https://app.dronegis.sphengineering.com/project/65e10a3bd1d52f0c525f3b1c/dataSet/65e10a3bd1d52f0c525f3b29/map). <br>
+In this tutorial we'll use data MagArrow Mk2 magnetometer data, that can be downloaded [here](https://app.dronegis.sphengineering.com/api/v1/shared_urls/664c51dc90bdd1186b026fe1). <br>
 Data was gathered using a [Geometrics MagArrow Mk2 magnetometer](https://shop.sphengineering.com/products/geometrics-magarrow) over the SPH Engineering's test range with buried pipes and barrels.<br>
 Comprehensive analysis of this survey **"UAV-based magnetometer comparison: utilities detection test"** can be read [here](https://www.sphengineering.com/news/uav-based-magnetometer-comparison-utility-test).
 <br>
