@@ -61,6 +61,3 @@ When the Geotagging function has been completed, we can open the newly-acquired,
 For comparison, we'll show an unmodified flight, where the RTK wasn`t properly working and the newly made file, with precise coordinates.
 
 <img width="1000" height="750" alt="image" src="https://github.com/user-attachments/assets/4405f972-daa0-4d48-b791-074f29937451" />
-
-<br>
-Note, that small upper flight part where only blue line is visible is due to the RTK system starting to work properly (hence, overlapping the red line), as the surveyer had to change drone batteries to fully complete all the intended flight task.
