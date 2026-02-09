@@ -55,12 +55,12 @@ As we are doing all the filtering in GeoHammer, we'll leave decimation (samples/
 If there are multiple position and data files, you can set the specific folder and Geotagging function will automatically link them, for example, if you have two folders, one with position files, other with data files. In this window, you can also look at the start/end time so that you can be sure, the correct files have been chosen. <br>
 When you have imported your data and position file, click on blue **Process** button at the bottom of the window.
 
-<img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/f3a1af61-f4c3-46c3-8e50-0629a6e8da63" />
+<img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/85a96c69-1a9c-462b-9b98-5091f397d8c7" />
 
 When the Geotagging function has been completed, we can open the newly-acquired, GNSS precise data file in Geohammer and do the rest of processing.
 For comparison, we'll show an unmodified flight, where the RTK wasn`t properly working and the newly made file, with precise coordinates.
 
-<img width="1000" height="750" alt="image" src="https://github.com/user-attachments/assets/988dac87-dc4c-41f8-a1d2-1973537d6933" />
+<img width="1000" height="750" alt="image" src="https://github.com/user-attachments/assets/4405f972-daa0-4d48-b791-074f29937451" />
 
 <br>
 Note, that small upper flight part where only blue line is visible is due to the RTK system starting to work properly (hence, overlapping the red line), as the surveyer had to change drone batteries to fully complete all the intended flight task.
