@@ -6,9 +6,9 @@ Templates must be placed in the `templates/` directory relative to the GeoHammer
 
 ## Template Selection
 
-Templates apply to files with extensions `.csv`, `.asc` and `.txt`, having comma-separated or fixed-width data columns.
+Templates apply to any file that is not handled by a dedicated loader. Files with extensions `.sgy`, `.dzt`, `.kml`, `.svlog`, and `.constpoints` are processed by their own loaders. All other files (e.g. `.csv`, `.asc`, `.txt`, `.pos`) fall through to template-based parsing.
 
-When opening a CSV file, GeoHammer:
+When opening such a file, GeoHammer:
 1. Reads the first 50 lines of the file
 2. Tests each template's `match-regex` against this content
 3. Uses the first matching template for parsing
@@ -17,7 +17,6 @@ When opening a CSV file, GeoHammer:
 
 ```yaml
 name: 'Template Display Name'
-code: 'template-code'
 file-type: CSV
 match-regex: >-
   ^.*Latitude,Longitude,Date,Time,MagField.*
@@ -52,9 +51,12 @@ data-mapping:
 | Field | Required | Description |
 |-------|----------|-------------|
 | `name` | Yes | Template display name |
-| `code` | Yes | Unique identifier for the template |
 | `file-type` | Yes | File type: `CSV`, `ColumnsFixedWidth`, or `Segy` |
 | `match-regex` | Yes | Multi-line regex to identify compatible files |
+| `read-only` | No | `true` to prevent writing/modifying the parsed file (default: `false`) |
+| `reorder-by-time` | No | `true` to sort parsed records by datetime (default: `false`) |
+| `positional` | No | `true` to indicate that position data can come from a source (default: `false`) |
+| `gps-time` | No | `true` to apply leap second correction to GPS time (default: `false`) |
 
 ### File Format Section (`file-format`)
 
@@ -64,6 +66,7 @@ data-mapping:
 |-------|----------|-------------|
 | `has-header` | Yes | `true` if file contains column headers |
 | `separator` | Yes | Column separator: `','`, `'\t'`, `';'`, etc. |
+| `repeatable-separator` | No | `true` to treat multiple consecutive separators as one (default: `false`) |
 | `comment-prefix` | Yes | Comment line prefix: `'#'`, `'%'`, `'//'` |
 | `decimal-separator` | Yes | Decimal separator: `'.'` or `','` |
 
@@ -87,16 +90,13 @@ latitude:
 
 longitude:
   header: 'Lon'        # Column header name
-  # OR  
+  # OR
   index: 1             # Column index
 ```
 
 #### Optional Position Fields
 
 ```yaml
-altitude:
-  header: 'Alt'        # Altitude/elevation column
-  
 trace-number:
   header: 'Trace'      # Trace number
 ```
@@ -109,11 +109,10 @@ Separate date and time columns:
 date:
   header: 'Date'
   format: 'yyyy/MM/dd'           # Java DateTimeFormatter pattern
-  
+
 time:
-  header: 'Time'  
+  header: 'Time'
   format: 'HH:mm:ss.fff'         # Java DateTimeFormatter pattern
-  type: UTC                      # Optional: UTC or GPST
 ```
 
 Combined date-time column:
@@ -122,7 +121,6 @@ Combined date-time column:
 date-time:
   header: 'DateTime'
   format: 'yyyy-MM-dd[ ]HH:mm:ss[.fff]'  # Brackets indicate optional parts
-  type: UTC                              # Optional: UTC or GPST
 ```
 
 Timestamp column:
@@ -162,6 +160,7 @@ data-values:
     semantic: 'TMI'              # Data type identifier
     units: 'nT'                  # Units for display
     decimals: 3                  # Decimal places to display (default 2)
+    read-only: true              # Prevent editing this column (default false)
   - header: 'Altitude'
     semantic: 'Altitude'
     units: "m"
@@ -169,11 +168,10 @@ data-values:
 
 **Common Semantic Types:**
 - `TMI` - Total Magnetic Intensity
-- `TMI_anomaly` - Magnetic anomaly
-- `Bx`, `By`, `Bz` - Magnetic field components
 - `Altitude` - Height above sea level
 - `Altitude AGL` - Height above ground level
 - `Line` - Survey line identifier
+- `Mark` - Mark indicator (auto-added if not present)
 
 ## Date-Time Format Patterns
 
