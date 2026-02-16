@@ -82,7 +82,7 @@ In our case, the data was recorded at four separate spots, so we will obtain a s
 
 Next, we place multiple marks on each of those zones and save the file.
 
-<img width="1800" height="450" alt="image" src="https://github.com/user-attachments/assets/c2c1442e-a1d2-4ef9-ba56-3eebd6b87955" />
+<img width="1800" height="400" alt="image" src="https://github.com/user-attachments/assets/c2c1442e-a1d2-4ef9-ba56-3eebd6b87955" />
 
 Now we can open our new .sgy file that we just made run the RSS script and get the results.
 
