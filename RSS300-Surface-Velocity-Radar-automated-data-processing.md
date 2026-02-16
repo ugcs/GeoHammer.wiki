@@ -67,3 +67,23 @@ After all the necessary dependencies are automatically installed and the script 
 <img width="937" height="641" alt="image" src="https://github.com/user-attachments/assets/e1863e64-df92-4b83-b409-abc4be5a674e" />
 
 </div>
+
+<br>
+
+If the source SEG-Y (.sgy) file contains no marks, the processing script cannot calculate surface velocity because it relies on those marks to segment the data. This most often happens when the RSS300 is used manually in small or narrow/shallow rivers, where recording marks isn’t necessary, or when the .sgy has been edited/re-saved/converted and the original mark information was removed or shifted.
+
+The workaround is to open the .sgy in GeoHammer, add the required marks manually at the appropriate positions (based on your workflow or field notes), save the file, then close and reload it in GeoHammer to ensure the marks are properly written. After reloading, run the processing script again on the updated file.
+
+In our case, the data was recorded at four separate spots, so we will obtain a set of results for each location. First, we will trim the flight to keep only the sections where surface velocity was actually recorded.
+
+
+| <img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/4fcf8b05-dcff-4866-b239-0682fae0a0bc" /> | <img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/3803002a-b627-4cb6-ae41-8565725c0408" /> |
+| ------------- | ------------- |
+
+Next, we place multiple marks on each of those zones and save the file.
+
+<img width="1800" height="450" alt="image" src="https://github.com/user-attachments/assets/c2c1442e-a1d2-4ef9-ba56-3eebd6b87955" />
+
+Now we can open our new .sgy file that we just made run the RSS script and get the results.
+
+<img width="929" height="352" alt="image" src="https://github.com/user-attachments/assets/5d428891-5f12-4447-ad21-21922aaa2962" />
