@@ -3,7 +3,7 @@
 - [[Quick Start]]
 
 ## Gamma-ray Spectrometer Data Processing
-- [[Medusa Radiometrics MS‐350 gamma‐ray spectrometer data processing]]
+- [[Medusa Radiometrics MS gamma‐ray spectrometer data processing]]
   
 ## Magnetometer Data Processing
 - [[MagNIMBUS magnetometer data processing]]
