@@ -25,6 +25,7 @@
 - [[Automated Magnetic Anomaly Marking]]
 - [[Gradient Calculation]]
 - [[RSS300 Surface Velocity Radar automated data processing]]
+- [[MagNIMBUS Gradiometer Distance Depth Weight Estimation Script]]
 
 ## GeoHammer Data Handling and Templates
 - [[Template Format Specification]]
