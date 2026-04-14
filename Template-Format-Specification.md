@@ -24,7 +24,12 @@ file-format:
   has-header: true
   comment-prefix: '#'
   decimal-separator: '.'
+  # Value separators can be specified as a single separator field
+  # or list of possible variants. At least one of two is required
   separator: ','
+  separators: 
+   - ';'
+   - '\t'
 data-mapping:
   # Position fields (required)
   latitude:
@@ -65,7 +70,8 @@ data-mapping:
 | Field | Required | Description |
 |-------|----------|-------------|
 | `has-header` | Yes | `true` if file contains column headers |
-| `separator` | Yes | Column separator: `','`, `'\t'`, `';'`, etc. |
+| `separator` | No* | Column separator: `','`, `'\t'`, `';'`, etc. * Required if `separators` is empty |
+| `separators` | No* | Column separator variants. Same as separator but a list of acceptable separator values. * Required if `separator` is empty |
 | `repeatable-separator` | No | `true` to treat multiple consecutive separators as one (default: `false`) |
 | `comment-prefix` | Yes | Comment line prefix: `'#'`, `'%'`, `'//'` |
 | `decimal-separator` | Yes | Decimal separator: `'.'` or `','` |
