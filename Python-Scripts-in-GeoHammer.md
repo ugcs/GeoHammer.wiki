@@ -13,7 +13,7 @@ Scripts live in the `scripts` folder next to the GeoHammer executable. Each scri
 3. In the right-hand processing panel switch to the _"Scripts"_ tab.
 4. Pick a script from the _"Select script"_ drop-down.
 
-<!-- <img alt="image" src="REPLACE_WITH_SCRIPTS_DROPDOWN_SCREENSHOT" /> -->
+<img width="352" height="612" alt="Screenshot 2026-04-21 at 11 17 26" src="https://github.com/user-attachments/assets/547044e4-a5cb-4f03-af60-5c29479e4203" />
 
 5. Fill in the parameters shown below the drop-down. Required fields are marked with a `*` next to their label, and the last values you used are pre-filled automatically.
 6. Click _"Apply"_ to run the script on the selected file, or _"Apply to All"_ to run it on every loaded file of the same sensor type.
