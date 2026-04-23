@@ -21,7 +21,8 @@
 ## GeoTagger
 - [[The use of Geotagging function]]
 
-## [[Python Scripts in GeoHammer]]
+## Python Scripts in GeoHammer
+- [[Getting Started with Python Scripts]]
 - [[Automated Magnetic Anomaly Marking]]
 - [[Gradient Calculation]]
 - [[RSS300 Surface Velocity Radar automated data processing]]
