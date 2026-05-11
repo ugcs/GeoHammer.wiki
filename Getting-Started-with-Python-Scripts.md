@@ -31,10 +31,11 @@ _Always save your file before running a script that adds new columns, so you can
 Each script defines its own parameters, but the fields always come from a short list of types:
 
 - **Text fields** — for names and free text.
-- **Numeric fields** — for whole numbers or decimals (e.g. a threshold in nT).
+- **Numeric fields** — for whole numbers or decimals (e.g. a threshold in nT). May enforce a `min`/`max` range — values outside the range are rejected when _"Apply"_ is pressed.
 - **Check boxes** — for on/off options such as _"Override existing marks"_.
 - **Folder pickers** — open a folder dialog with the _"Select"_ button. When left empty, most scripts save their output next to the input file.
 - **Column selectors** — drop-downs populated with the columns currently available in the opened CSV. They refresh automatically when you filter or process the data, so new columns like `TMI_LPF` appear as soon as they are created.
+- **Enum drop-downs** — a fixed list of allowed string options defined in the script's metadata. The first option is selected by default; on subsequent runs the previously chosen value is restored.
 
 <br>
 
@@ -44,7 +45,9 @@ Each script defines its own parameters, but the fields always come from a short 
 
 The _Scripts_ drop-down is filtered by the current file's **template**. Each script declares the templates (MagNIMBUS, MagDrone R1/R3/R4, Medusa, SEG-Y, …) it was designed for, and only scripts that match the opened file appear in the list.
 
-If a script you expect to see is missing, open a file of the template it was made for, or add the template to the script's `.json` file. If the drop-down is empty, it usually means the current file has no template associated with it — see [Template Format Specification](https://github.com/ugcs/GeoHammer/wiki/Template-Format-Specification) for how templates are assigned.
+A script can also declare the special wildcard `"csv"` in its `templates` array. Scripts marked this way show up for **any CSV file**, regardless of its specific template name — useful for generic tools like decimation or column arithmetic. The wildcard can be combined with specific template names (for example `["csv", "MagNIMBUS"]`) to cover both the generic CSV case and any non-CSV templates the script also supports.
+
+If a script you expect to see is missing, open a file of the template it was made for, or add the template (or `"csv"`) to the script's `.json` file. If the drop-down is empty, it usually means the current file has no template associated with it — see [Template Format Specification](https://github.com/ugcs/GeoHammer/wiki/Template-Format-Specification) for how templates are assigned.
 
 <br>
 
@@ -108,6 +111,8 @@ A custom script can be added to GeoHammer without rebuilding the application.
    parser.add_argument("file_path")
    parser.add_argument("--column", required=True)
    parser.add_argument("--threshold", type=float, required=True)
+   parser.add_argument("--window", type=int, required=True)
+   parser.add_argument("--algorithm", required=True)
    parser.add_argument("--clear-marks", action="store_true")
    args = parser.parse_args()
 
@@ -138,6 +143,23 @@ A custom script can be added to GeoHammer without rebuilding the application.
          "required": true
        },
        {
+         "name": "window",
+         "display_name": "Window size",
+         "type": "INTEGER",
+         "default_value": 10,
+         "min": 2,
+         "max": 500,
+         "required": true
+       },
+       {
+         "name": "algorithm",
+         "display_name": "Algorithm",
+         "type": "ENUM",
+         "enum_values": ["MEDIAN", "MEAN", "INTERPOLATED"],
+         "default_value": "MEDIAN",
+         "required": true
+       },
+       {
          "name": "clear-marks",
          "display_name": "Override existing marks",
          "type": "BOOLEAN",
@@ -145,7 +167,7 @@ A custom script can be added to GeoHammer without rebuilding the application.
          "required": false
        }
      ],
-     "templates": ["MagNIMBUS"]
+     "templates": ["csv", "MagNIMBUS"]
    }
    ```
 
@@ -156,7 +178,7 @@ A custom script can be added to GeoHammer without rebuilding the application.
    | `filename` | string | yes | Name of the `.py` file in the same `scripts/` folder. Must match exactly, including the extension. |
    | `display_name` | string | yes | Text shown in the _"Select script"_ drop-down and as the title of the parameters block. |
    | `parameters` | array | yes | Ordered list of parameter definitions. The order here is the order used in the _Scripts_ panel. An empty array is allowed for scripts that take no options. |
-   | `templates` | array of strings | yes | File templates the script applies to (for example `MagNIMBUS`, `MagDrone R3`, `Medusa`). Use `sgy` for SEG-Y files. A script only appears in the drop-down when the opened file matches one of these templates. |
+   | `templates` | array of strings | yes | File templates the script applies to (for example `MagNIMBUS`, `MagDrone R3`, `Medusa`). Use `sgy` for SEG-Y files, or the wildcard `csv` to make the script available for **any CSV file** regardless of its specific template. The wildcard can be combined with template names (e.g. `["csv", "MagNIMBUS"]`). A script only appears in the drop-down when the opened file matches at least one of these entries. |
 
    Each entry in `parameters` is an object with the following fields:
 
@@ -164,9 +186,12 @@ A custom script can be added to GeoHammer without rebuilding the application.
    | --- | --- | --- | --- |
    | `name` | string | yes | Command-line flag name. GeoHammer passes the value as `--<name> <value>` (or just `--<name>` for boolean flags), so this should match the argument name declared in the Python script. |
    | `display_name` | string | yes | Label shown next to the field in the _Scripts_ panel. |
-   | `type` | enum | yes | One of `STRING`, `INTEGER`, `DOUBLE`, `BOOLEAN`, `FILE_PATH`, `FOLDER_PATH`, `COLUMN_NAME`. Controls which UI control is rendered (text field, numeric field, check box, file / folder picker, or column drop-down) and how the value is validated. |
-   | `default_value` | same type as `type` | no | Initial value shown the first time the script is opened. Subsequent runs pre-fill the field with the last value you used instead. |
+   | `type` | enum | yes | One of `STRING`, `INTEGER`, `DOUBLE`, `BOOLEAN`, `FILE_PATH`, `FOLDER_PATH`, `COLUMN_NAME`, `ENUM`. Controls which UI control is rendered (text field, numeric field, check box, file / folder picker, column drop-down, or fixed-list drop-down) and how the value is validated. |
+   | `default_value` | same type as `type` | no | Initial value shown the first time the script is opened. Subsequent runs pre-fill the field with the last value you used instead. For `ENUM` parameters, the value must be one of `enum_values`; if it is missing or unknown, the first entry in `enum_values` is used as the default. |
    | `required` | boolean | no (defaults to `false`) | When `true`, the field label is suffixed with `*` and _"Apply"_ stays disabled until the field has a value. |
+   | `enum_values` | array of strings | required for `ENUM` | List of allowed string options for an `ENUM` parameter. Rendered as a drop-down in the _Scripts_ panel. The selected value is passed to the script as `--<name> <value>`. Ignored for non-`ENUM` types. |
+   | `min` | number | no | Lower bound for `INTEGER` and `DOUBLE` parameters. When set, _"Apply"_ rejects values below this bound with an error message. The allowed range is shown as a hint next to the field. |
+   | `max` | number | no | Upper bound for `INTEGER` and `DOUBLE` parameters. When set, _"Apply"_ rejects values above this bound with an error message. The allowed range is shown as a hint next to the field. |
 
 3. Open a file of the template listed in the metadata — the new script appears in the drop-down and is ready to use. A restart of GeoHammer is not required.
 
