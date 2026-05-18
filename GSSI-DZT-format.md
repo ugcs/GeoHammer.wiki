@@ -16,4 +16,4 @@ Due to very high contrast that _.DZT_ file comes with, we can reduce it, to make
 
 Just with some simple processing steps we have acquired much better looking radargram, that we can also use for further interpretation:
 
-<img width="2560" height="600" alt="image" src="https://github.com/user-attachments/assets/5349bf13-b79e-434c-b0e8-29d0a8b07ee8" />
+<img width="2560" height="500" alt="image" src="https://github.com/user-attachments/assets/5349bf13-b79e-434c-b0e8-29d0a8b07ee8" />
