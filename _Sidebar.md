@@ -29,6 +29,7 @@
 - [[RSS300 Surface Velocity Radar automated data processing]]
 - [[MagNIMBUS Gradiometer Distance Depth Weight Estimation Script]]
 - [[Single‐Sensor Magnetometer Weight And Distance Estimation Script]]
+- [[Data Decimation]]
 
 ## GeoHammer Data Handling and Templates
 - [[Template Format Specification]]
