@@ -8,12 +8,6 @@ The **Data Decimation** script reduces the row count of the opened CSV by a fixe
 
 ## How it works
 
-The script processes **every column in the file automatically** — there is no column selector in the _Scripts_ panel. Each column is classified once at the start of the run and then handled according to its type:
-
-- **All numeric columns** (integers and floats) are aggregated with the chosen algorithm.
-- **Text / categorical columns** (anything pandas does not detect as numeric — names, timestamps written as strings, status codes, etc.) are **not aggregated**. For each output row the value is copied verbatim from the **center sample** of the corresponding input window, so the original string is preserved exactly as it appeared in the file.
-- **Angular columns** are a subset of the numeric columns identified by a heuristic (values stay within `0..360` and contain jumps larger than 180°). They are aggregated like the other numeric columns, but with an unwrap step around them so that 359° and 1° do not average to 180°.
-
 For every group of N consecutive rows (where N is the **Decimation factor**) the script keeps a single representative row. The way that representative is built is controlled by the **Algorithm** parameter:
 
 | Algorithm | Numeric columns | Text / categorical columns | Angular columns (0–360°) |
@@ -47,17 +41,15 @@ A few details worth knowing:
 
 1. Open a CSV file in GeoHammer (_"Open files"_ or drag & drop) and select it in the file list so that its chart is active.
 
-<img width="900" alt="Opened CSV file in GeoHammer" src="REPLACE_WITH_UPLOADED_IMAGE_URL_1" />
+<img width="852" height="611" alt="Opened CSV file in GeoHammer" src="https://github.com/user-attachments/assets/ae379f47-8d3e-43b5-a1d5-fcd6f210b968" />
 
 2. In the right-hand processing panel switch to the _"Scripts"_ tab and pick **Data Decimation** from the drop-down. Since the script declares the wildcard `csv` template, it is available for any CSV file regardless of the sensor.
 
-<img width="350" alt="Selecting Data Decimation in the Scripts panel" src="REPLACE_WITH_UPLOADED_IMAGE_URL_2" />
+<img width="351" height="237" alt="Selecting Data Decimation in the Scripts panel" src="https://github.com/user-attachments/assets/f18258fc-4072-4006-b87f-4cac599975f8" />
 
 3. Enter a **Decimation factor**. A factor of `10` is a safe starting point for most high-rate sensors. More aggressive values (e.g. `100`) are convenient for previewing very large files or for producing lightweight overview maps.
 
-| **Factor 10** | **Factor 100** |
-| --- | --- |
-| <img width="350" alt="Decimation factor 10" src="REPLACE_WITH_UPLOADED_IMAGE_URL_3" /> | <img width="350" alt="Decimation factor 100" src="REPLACE_WITH_UPLOADED_IMAGE_URL_4" /> |
+<img width="352" height="248" alt="Decimation factor 100" src="https://github.com/user-attachments/assets/776c2914-aaa2-4906-a64a-fa2804c55e8d" />
 
 4. Pick an **Algorithm**:
 
@@ -65,7 +57,7 @@ A few details worth knowing:
    - **MEAN** — preserves the overall energy of the signal slightly better than median, but a single spike inside a window will pull the result toward it. Best after the data has already been cleaned.
    - **INTERPOLATED** — fits an Akima spline through the original samples and resamples it at the new, sparser time axis. Produces the smoothest output and yields evenly spaced samples even when the input has small gaps. Use it on already-filtered data, since the spline does not reject outliers on its own.
 
-   <img width="350" alt="Algorithm drop-down" src="REPLACE_WITH_UPLOADED_IMAGE_URL_5" />
+   <img width="353" height="272" alt="Algorithm drop-down" src="https://github.com/user-attachments/assets/787b2196-7031-448a-8052-c69d80a8ab18" />
 
 5. Click _"Apply"_ to run the script on the current file, or _"Apply to All"_ to decimate every opened CSV with the same parameters.
 
@@ -81,6 +73,9 @@ Done
 ```
 
 When it finishes, the chart, map and column list refresh with the decimated dataset. Remember to _Save_ if you want to keep the result on disk.
+
+<img width="851" height="614" alt="Decimation result" src="https://github.com/user-attachments/assets/2b1f5d4f-4ac2-46f7-b214-2fc1678c57ec" />
+
 
 <br>
 
