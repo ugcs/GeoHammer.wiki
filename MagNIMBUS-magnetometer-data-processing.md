@@ -12,7 +12,7 @@ Data used in this tutorial can be downloaded [here](https://app.dronegis.sphengi
 
 1. Use the **“Open files”** toolbar button or drag and drop the required file for processing.
 
-<img width="1187" height="715" alt="image" src="https://github.com/user-attachments/assets/d2853f25-0338-422e-a4b2-9794f01ce35f" />
+<img width="1187" height="700" alt="image" src="https://github.com/user-attachments/assets/d2853f25-0338-422e-a4b2-9794f01ce35f" />
 
 2. Use the **“Select Area”** button to choose desired survey area and click **“Apply Crop”**.
 
@@ -26,7 +26,7 @@ Data used in this tutorial can be downloaded [here](https://app.dronegis.sphengi
 * First, we need to enter _cell size_ for our grid. Choosing a number too little will take a lot of time as it needs to generate very small cells, therefore, depending on the survey size and type it's advisable to start with _cell size_ 1/4th of the spacing between lines and gradually decreasing it. Lower cell size gives higher resolution but take more computing power. For our data set we chose the _cell size_ 0.1.
 * Second, we need to enter _blanking distance_. _Blanking distance_ should be sufficient enough to cover areas between flight paths to make up for no-data zones. As our flights had 1.0 meter spacing between lines, we can enter 1 for complete blanking for our grid and click **"Apply"**.
 
-<img width="1410" height="792" alt="image" src="https://github.com/user-attachments/assets/0f964596-38f6-4b70-8281-34f1924108aa" />
+<img width="1410" height="700" alt="image" src="https://github.com/user-attachments/assets/0f964596-38f6-4b70-8281-34f1924108aa" />
 
 <br>
 <br>
