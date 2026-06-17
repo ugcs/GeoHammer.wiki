@@ -50,7 +50,7 @@ You will see the track on the map, profile in the center and processing menu on 
 |  | 23. Zoom out |  |
 |  | 24. Fit current chart to window |  |
 |  | 25. Crop samples |  |
-|  | 26. Multichannel channel selector _(Only for GPR)_ |  |
+|  | [26. Multichannel channel selector _(Only for GPR)_](https://github.com/ugcs/GeoHammer/wiki/GSSI-DZT-format) |  |
 |  | [27. GeoTagging function](https://github.com/ugcs/GeoHammer/wiki/The-use-of-Geotagging-function) |  |
 
 
