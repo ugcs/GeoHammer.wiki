@@ -25,7 +25,7 @@ That being said, let's start!
 
 You will see the track on the map, profile in the center and processing menu on the right side.
 
-<img width="1595" height="650" alt="image" src="https://github.com/user-attachments/assets/ac2c5dee-7233-45c0-adc0-c71af3280cc3" />
+<img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/c74907f9-53c8-4e63-9633-ef032bec822c" />
 
 <br>
 
@@ -33,23 +33,25 @@ You will see the track on the map, profile in the center and processing menu on 
 
 <br>
 
-| **Survey area tools**  | **Profile editing, saving and marking tools** |
-| :------------- | :------------- |
-| 1. Settings | 11. Open files..   |
-| 2. Select Area | 12. Save |
-| 3. Apply Crop | 13. Save to.. |
-| 4. Split the line | 14. Save all |
-| 5. Undo | 15. Close all |
-| 6. Measure distance | 16. Create mark |
-| 7. Export As.. | 17. Delete selected element |
-| 8. Enable/disable background map layer | 18. Delete all additional elements |
-| 9. Toggle amplitude map layer | 19. Fit previous line to window |
-| 10. Toggle GPS track layer | 20. Fit current line to window |
-|  | 21. Fit next line to window |
-|  | 22. Zoom in |
-|  | 23. Zoom out |
-|  | 24. Fit current chart to window |
-|  | 25. Crop samples |
+| **Survey area navigation and selection tools**  | **Profile processing, saving, and marking tools** | **Profile display, settings and status tools** |
+| :------------- | :------------- | :------------- |
+| 1. Settings | 11. Open files..   | 28. Close opened file |
+| 2. Select Area | 12. Save | 29. Remove selected line |
+| 3. Apply Crop | 13. Save to.. | 30. Y-axis unit |
+| 4. Split the line | 14. Save all | 31. Cropping/gridding slider _(Only for GPR)_ |
+| 5. Undo | 15. Close all | 32. X-axis unit |
+| 6. Measure distance | 16. Create mark | 33. Map zoom controls |
+| 7. Export As.. | 17. Delete selected element | 34. Software version status |
+| 8. Enable/disable background map layer | 18. Delete all additional elements | 35. License information |
+| 9. Toggle amplitude map layer | 19. Fit previous line to window | 36. Feedback button |
+| 10. Toggle GPS track layer | 20. Fit current line to window |  |
+|  | 21. Fit next line to window |  |
+|  | 22. Zoom in |  |
+|  | 23. Zoom out |  |
+|  | 24. Fit current chart to window |  |
+|  | 25. Crop samples |  |
+|  | 26. Multichannel channel selector _(Only for GPR)_ |  |
+|  | [27. GeoTagging function](https://github.com/ugcs/GeoHammer/wiki/The-use-of-Geotagging-function) |  |
 
 
 </div>
@@ -60,25 +62,18 @@ You will see the track on the map, profile in the center and processing menu on 
 
 <div align="center">
 
-<img width="561" height="581" alt="image" src="https://github.com/user-attachments/assets/d2d8d656-c0b5-4310-b677-64e429873d7f" />
+<img width="648" height="597" alt="image" src="https://github.com/user-attachments/assets/a90fb261-7592-4b80-91a9-e489f5658f1b" />
 
 </div>
 
 * You will see that your one continuous profile was split to multiple separate profiles.
-
-<div align="center">
-
-<img width="563" height="714" alt="image" src="https://github.com/user-attachments/assets/84e7ff7b-e871-43f2-989f-e02bc0af48f2" />
-
-</div>
-
-* Let's remove the small leftover trace from one of the profiles at the bottom:
+* Let's remove the perpendicular crossing line, as it was not part of the GPR survey.
 
 5. Using arrows for 'Fit the previous line' or 'Fit the next line' <img width="121" height="38" alt="image" src="https://github.com/user-attachments/assets/f1911fa8-5676-478e-b95b-e6a16d045d8d" /> locate the transversely laid out profile. It will be highlighted yellow in the map on the left side.
-
 <div align="center">
 
-<img width="557" height="690" alt="image" src="https://github.com/user-attachments/assets/438ee807-8163-475b-b386-5e09449609b1" />
+<img width="473" height="503" alt="image" src="https://github.com/user-attachments/assets/6c06cfc6-0a05-47f7-9c2c-551af41fd409" />
+
 
 </div>
 
@@ -86,7 +81,7 @@ You will see the track on the map, profile in the center and processing menu on 
 
 <div align="center">
 
-<img width="729" height="442" alt="image" src="https://github.com/user-attachments/assets/5a859870-2424-41af-831a-bef8af79335b" />
+<img width="507" height="438" alt="image" src="https://github.com/user-attachments/assets/c025c75e-f907-4445-8cc4-4aa49a660818" />
 
 </div>
 
@@ -94,7 +89,7 @@ You will see the track on the map, profile in the center and processing menu on 
 
 <div align="center">
 
-<img width="564" height="663" alt="image" src="https://github.com/user-attachments/assets/82426ce5-7df2-45c8-a493-37e6234f33f5" />
+<img width="489" height="525" alt="image" src="https://github.com/user-attachments/assets/bf9043f5-6336-480c-adbc-5b01ff58c986" />
 
 </div>
 
@@ -122,19 +117,19 @@ You will see the track on the map, profile in the center and processing menu on 
 
 <div align="center">
 
-![image](https://github.com/user-attachments/assets/d40e9f9e-9b43-4643-be79-b365c833ccf3)
+<img width="964" height="370" alt="image" src="https://github.com/user-attachments/assets/c7fc9125-4678-46f3-89ed-e750152ba8eb" />
 
 </div>
 
-7. Now because the penetration depth of our GPR didn`t exceed 125 ns, we can cut all the unnecessary data so that vertical scale increases and we can more easily see hyperbolas. By moving up and down the blue triangles, we can adjust the part, that will remain after cutting has been applied.
+7. Now because the penetration depth of our GPR didn`t exceed 100 ns, we can cut all the unnecessary data so that vertical scale increases and we can more easily see hyperbolas. By moving up and down the blue triangles, we can adjust the part, that will remain after cutting has been applied.
 
-<img width="1720" height="885" alt="image" src="https://github.com/user-attachments/assets/d6b028ae-6bf3-41d4-b7c0-5baa753b8fa9" />
+<img width="1185" height="965" alt="image" src="https://github.com/user-attachments/assets/fbcfbcbd-0d6c-45cb-ae5c-e893d65829e6" />
 
 8. After resizing our profiles, we can  mark locations of burried objects or other structures. Double-click on the point of interest to create a waypoint and click on **"Create mark"** ![image](https://github.com/user-attachments/assets/54f487ce-ae75-4424-b059-16a9c11fccac).
 
 <div align="center">
 
-<img width="1404" height="764" alt="image" src="https://github.com/user-attachments/assets/01120ed2-91fa-4085-b54a-85da895c5ccb" />
+<img width="803" height="759" alt="image" src="https://github.com/user-attachments/assets/08df6992-248f-467c-9d7f-d08dd687bd2e" />
 
 </div>
 
