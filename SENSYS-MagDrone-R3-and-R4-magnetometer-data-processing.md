@@ -15,15 +15,15 @@ Data was gathered using a [MagDrone R3](https://shop.sphengineering.com/products
 
 1. Use the “Open files” toolbar button or drag and drop the required file for processing.
 
-<img width="1274" height="788" alt="image" src="https://github.com/user-attachments/assets/22e60bc2-b2c3-4ba5-a43a-cae1e49b793d" />
+<img width="1274" height="757" alt="image" src="https://github.com/user-attachments/assets/9742b7aa-f3ac-4985-8335-aedc3a454372" />
 
 2. Use the “Select Area” button to choose desired survey area and click “Apply Crop”.
 
-<img width="998" height="326" alt="image" src="https://github.com/user-attachments/assets/1ec55bee-0587-498a-8765-7eba259aafc4" />
+<img width="998" height="297" alt="image" src="https://github.com/user-attachments/assets/d81c57cc-9671-44d4-a8b1-0dd4e51a42df" />
 
 3. Choose “Total field anomaly [nT]” in data processing zone for further data processing.
 
-<img width="344" height="215" alt="image" src="https://github.com/user-attachments/assets/0ecbe637-2539-486c-9aab-63110a84faf3" />
+<img width="342" height="239" alt="image" src="https://github.com/user-attachments/assets/d3dc6fb5-3d33-4746-8610-e96d7112a3fb" />
 
 4. Before applying the filters, we can grid the raw data to check if the data was recording correctly and we aren't missing any lines.
 
@@ -33,7 +33,7 @@ Data was gathered using a [MagDrone R3](https://shop.sphengineering.com/products
 
 | Gridded map with GPS track layer enabled | Parameters used in gridding |
 | ----- | -----|
-| <img width="941" height="183" alt="image" src="https://github.com/user-attachments/assets/b61d4126-7ae1-4ca9-a5d7-02904c838929" /> | <img width="347" height="287" alt="image" src="https://github.com/user-attachments/assets/599c0f2e-fffd-496e-9e79-8ea01ba08a1c" /> |
+| <img width="941" height="183" alt="image" src="https://github.com/user-attachments/assets/b61d4126-7ae1-4ca9-a5d7-02904c838929" /> | <img width="343" height="358" alt="image" src="https://github.com/user-attachments/assets/cc58c528-873c-47f7-bbc4-ebae68fc5f66" /> /> |
 
 5. Let's apply Low-Pass filter. For our dataset we will apply 100 fiducials of cut-off wavelength and click **“Apply"**.
 
@@ -54,7 +54,7 @@ Data was gathered using a [MagDrone R3](https://shop.sphengineering.com/products
 
 After applying our Running Median filter, we need to change our data view to **"Total field anomaly [nT]_LPF_LAG_RM"** as this will be our final result. Click on it and apply Gridding once again.
 
-<img width="349" height="286" alt="image" src="https://github.com/user-attachments/assets/2eb378c0-c402-4465-a2ea-71ef00b5d31f" />
+<img width="347" height="299" alt="image" src="https://github.com/user-attachments/assets/1fae5b5f-9b75-4a63-8be6-ad9487e1f348" />
 
 We have completed SENSYS MagDrone R3 data processing.
 
