@@ -17,3 +17,10 @@ Due to very high contrast that _.DZT_ file comes with, we can reduce it, to make
 Just with some simple processing steps we have acquired much better looking radargram, that we can also use for further interpretation:
 
 <img width="2560" height="500" alt="image" src="https://github.com/user-attachments/assets/5349bf13-b79e-434c-b0e8-29d0a8b07ee8" />
+
+<br>
+<br>
+
+If a MultiChannel GPR file is uploaded, GeoHammer allows you to choose which individual channel you want to display and work with. MultiChannel GPR data usually comes from systems that record several radar channels at the same time, for example when using multi-antenna GPR equipment (SIR-30, SPIDAR, Stream DP, GeoScope, MALÅ MIRA HDR and more), antenna arrays, or survey setups where different antenna frequencies or receiver positions are recorded in one file. Instead of loading each channel as a separate file, all channels are stored together, and the user can then select the required channel for viewing, interpretation, or further processing in GeoHammer.
+
+<img width="1034" height="534" alt="image" src="https://github.com/user-attachments/assets/9ef7e74e-f509-490b-b7a2-fdda9a5af246" />
