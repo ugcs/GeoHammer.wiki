@@ -3,30 +3,34 @@
 
 <br>
 
-'Create Marks' tool is a valuable feature for setting markers in a specified survey area for further analysis, whether in GIS software or our own UgCS software. If needed, you can export these marks as a .kml file for use in GIS applications or for viewing in Google Maps or Google Earth. <br>
+The **Create Marks** tool is a useful feature for placing markers within a selected survey area for further analysis, either in GIS software or in UgCS software. If needed, these marks can be exported as a `.kml` file for use in GIS applications, Google Maps, or Google Earth.
+
+Please note that this option is only available in the licensed version of the software.  
+You can purchase **GeoHammer Pro** [here](https://shop.sphengineering.com/products/geohammer-pro).
+
+In this tutorial, we use a sample dataset containing two parallel gas pipes. You can [download it here.](https://files.ugcs.com/s/ntHRkWLjq3ftJyC)
+
 <br>
-**Please note that this option is only available in the licensed version of the software!** <br>
-You can purchase GeoHammer Pro [here](https://shop.sphengineering.com/products/geohammer-pro).<br>
 <br>
 <br>
-In this tutorial, we use sample dataset with 2 parallel gas pipes - [download here](https://files.ugcs.com/s/ntHRkWLjq3ftJyC)
+
 
 ***
 
 
 1. Use the **“Open files”** toolbar button or Drag & Drop the required file for processing in GeoHammer window:
 
-<img width="1275" height="798" alt="image" src="https://github.com/user-attachments/assets/e80cfaf6-135c-4213-b0d1-675c45efdca2" />
+<img width="696" height="621" alt="image" src="https://github.com/user-attachments/assets/d0127942-935a-4ada-ae4a-cbe1fa561669" />
 
 2. We need to select our survey area, where separate profiles will be made. Use the **“Select Area”** button to choose desired survey area and click **“Apply Crop”**. Disabling "Amplitude map layer"  <img width="35" height="33" alt="image" src="https://github.com/user-attachments/assets/0ffcb041-2328-4fd7-9413-2d8f63356dbf" /> and removing all the existing marks ![image](https://github.com/user-attachments/assets/b8c1bb23-e558-41bd-b50a-f1e5324549e7) can make the task easier.
 
-<img width="535" height="640" alt="image" src="https://github.com/user-attachments/assets/1315fdb4-cf7f-4909-a80a-5db6dd251b3a" />
+<img width="666" height="595" alt="image" src="https://github.com/user-attachments/assets/0f55950d-528b-47bb-a477-be4d7543df52" />
 
 3. Click ![image](https://github.com/user-attachments/assets/8a3e20fa-716f-40bc-8bde-ed1f542442e1) to fit the single profile to the window. For navigation between profiles, you can use buttons with arrows ![image](https://github.com/user-attachments/assets/12886de4-0dda-41d7-905c-69fc82076ce9) and ![image](https://github.com/user-attachments/assets/75f1e628-cf27-45df-a44d-f16cebd5c6c0).
 
-<img width="1145" height="790" alt="image" src="https://github.com/user-attachments/assets/6b20edce-86d7-4bc5-bf78-1c15df608478" />
+<img width="1220" height="505" alt="image" src="https://github.com/user-attachments/assets/8cd0bda1-1fb2-45c7-ab41-81230eab846b" />
 
-4. Let`s adjust gain to our profiles, so we could better see the underlying layers and hyperbolas. In top right corner use the Contrast slider to adjust gain. We can also use function "Remove background" to enhance the visibility of targets and improve data interpretation by reducing unwanted noise and reflections.
+4. Adjust the contrast for the profiles to make the underlying layers and hyperbolas easier to see. In the top-right corner, use the **Contrast** slider to adjust the gain. You can also use the **Remove background** function to improve target visibility and data interpretation by reducing unwanted noise and reflections.
 
 <div align="center">
 
@@ -39,11 +43,11 @@ In this tutorial, we use sample dataset with 2 parallel gas pipes - [download he
 </div>
 
 
-5. Now we will start setting marks where we have located hyperbolas. Double-click to the top of hyperbola, and then click ![image](https://github.com/user-attachments/assets/1d231cb0-ea12-492e-af6f-7c03ff126e42) button - you will see that flag is inserted both in profile and on map:
+5. Now, start placing marks where hyperbolas have been identified. Double-click the top of a hyperbola, then click the **Create mark** button. A flag will be inserted both on the profile and on the map:
 
 <div align="center">
 
-<img width="600" height="763" alt="image" src="https://github.com/user-attachments/assets/c8640efa-3995-4a51-bb6a-be9ba9a32c10" />
+<img width="727" height="503" alt="image" src="https://github.com/user-attachments/assets/edbee0cc-c117-452e-9ba1-661bc250afad" />
 
 </div>
 
@@ -51,15 +55,18 @@ In this tutorial, we use sample dataset with 2 parallel gas pipes - [download he
 
 <div align="center">
 
-**Repeat Step 5 to mark all objects of interest by flags:**
+**Repeat Step 5 to mark all objects of interest with flags:**
 
 </div>
 
 <br>
+
+<div align="center">
+
+<img width="481" height="476" alt="image" src="https://github.com/user-attachments/assets/8edc3f44-1786-487f-b096-65138c1f528a" />
+
+</div>
 <br>
-
-<img width="534" height="659" alt="image" src="https://github.com/user-attachments/assets/b88bb1f8-8131-4608-ab45-4840597eaa37" />
-
 After you have found all of the objects, you can save .sgy file and marks will be saved with it. 
 
 If you need to export these marks to _.KML_ file, follow the link [here.](https://github.com/ugcs/UgCS-GeoHammer/wiki/Export-marks-to-KML-file)
