@@ -26,38 +26,38 @@ Data was gathered using a [MagNIMBUS atomic total-field magnetometer](https://sh
 
 ***
 
-1. Use the “Open files” toolbar button or drag and drop the required file for processing.
+1. Use the **Open files** toolbar button or drag and drop the required file for processing.
 
-<img alt="image" src="https://github.com/user-attachments/assets/1ccaa4bd-e7e4-4ec3-baf3-096333bcdbd3" />
+<img width="942" height="602" alt="image" src="https://github.com/user-attachments/assets/b6700a0c-49cc-4b85-a298-6f8c7336906c" />
 
-2. Use the “Select Area” button to choose desired survey area and click “Apply Crop”.
+2. Use the **Select Area** button to choose the desired survey area, then click **Apply Crop**.
 
-<img alt="image" src="https://github.com/user-attachments/assets/ce627ca4-bbe0-41bc-bc26-b118ec4ef2dc" />
+<img width="536" height="534" alt="image" src="https://github.com/user-attachments/assets/15b7cbdb-413c-45c8-8b74-d524085c22a9" />
 
-3. In the data processing zone, you can select between the TMI (lower sensor) or TMI_S (upper sensor). First we will select TMI and apply Low-Pass filter of 50 fiducials. After you have applied the LP-filter to TMI, do the same process with TMI_S.
+3. In the data processing zone, you can select between the TMI (lower sensor) or TMI_1 (upper sensor). First we will select TMI and apply Low-Pass filter of 50 fiducials. After you have applied the LP-filter to TMI, do the same process with TMI_1.
 
-<img alt="image" src="https://github.com/user-attachments/assets/5319c53d-5770-4b31-b412-35014fbcf98a" />
+<img width="351" height="302" alt="image" src="https://github.com/user-attachments/assets/3db2cf49-011b-4a9b-b83f-ec674e5582bd" />
 
-4. After both of the sensors have been filtered, you will end up with two more data columns - TMI_LPF and TMI_S_LPF.
+4. After both of the sensors have been filtered, you will end up with two more data columns - TMI_LPF and TMI_1_LPF.
 
-<img width="345" height="296" alt="image" src="https://github.com/user-attachments/assets/062dc717-3fbb-484e-b03f-453d0bfd08d3" />
+<img width="314" height="335" alt="image" src="https://github.com/user-attachments/assets/505c2276-1cbe-427c-a367-47a3e236f6f8" />
 
 5. In the scripts menu, choose 'Gradient Calculation'. If your data columns (for lower and upper sensor) are the same as the ones we just made, they should automatically be linked: <br>
-Lower sensor column - TMI_LPF and Upper senor column - TMI_S_LPF.
+Lower sensor column - TMI_LPF and Upper senor column - TMI_1_LPF.
 
-<img width="344" height="222" alt="image" src="https://github.com/user-attachments/assets/ae5e0bea-f4d8-4d3f-be9d-21adc22218ca" />
+<img width="307" height="225" alt="image" src="https://github.com/user-attachments/assets/70a9aaa7-27a8-41c2-a46a-bf1050256002" />
 
 6. When you have chosen the correct columns, click 'Apply'. The script will automatically download all the required dependencies for it to work.
 If everything worked properly, a message in the log will be shown: <br>
 
-[Gradient calculation] Done <br>
-[Gradient calculation] Script executed successfully. <br>
+> [Gradient calculation] Done <br>
+> [Gradient calculation] Script executed successfully.
 
-Now go back to processing area and you will find a new column, called 'Gradient'. Check it and remove everything else. Now let's apply gridding to it. <br> For cell size we'll put **0.1** and for the blanking distance **1m**. For smoother interpolation, check 'Enable smoothing' box and click apply.
+Now go back to processing area and you will find a new column, called **Gradient**. Check it and remove everything else. Now let's apply gridding to it. <br> For cell size we'll put **0.1** and for the blanking distance **1m**. For smoother interpolation, check 'Enable smoothing' box and click apply.
 
-<img width="342" height="310" alt="image" src="https://github.com/user-attachments/assets/41387725-7c83-412e-b302-6d9826024396" />
+<img width="306" height="366" alt="image" src="https://github.com/user-attachments/assets/df5adc03-c2c9-4bf0-8f3e-da80880d8b81" />
  <br>
-<img alt="image" src="https://github.com/user-attachments/assets/5ccb46ce-45a7-4c5f-9ca7-4af9e7601020" />
+<img width="716" height="594" alt="image" src="https://github.com/user-attachments/assets/20268b88-2f90-40ad-9ba6-436c26fe633f" />
 
 <br>
 <br>
