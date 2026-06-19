@@ -51,9 +51,9 @@ As we are doing all the filtering in GeoHammer, we'll leave decimation (samples/
 
 <br>
 
-3. In the **'Position Files'** window we can _Drag&Drop_ our position _.csv_ file (or use the **Add file** button). <br>
-If there are multiple position and data files, you can set the specific folder and Geotagging function will automatically link them, for example, if you have two folders, one with position files, other with data files. In this window, you can also look at the start/end time so that you can be sure, the correct files have been chosen. <br>
-When you have imported your data and position file, click on blue **Process** button at the bottom of the window.
+3. In the **Position Files** window, drag and drop the position `.csv` file, or use the **Add file** button. <br>
+If you have multiple position and data files, you can specify the relevant folders, and the Geotagging function will automatically link the corresponding files. For example, this is useful when one folder contains position files and another folder contains data files. In this window, you can also check the start and end times to make sure the correct files have been selected. <br>
+Once the data file and position file have been imported, click the blue **Process** button at the bottom of the window.
 
 <img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/85a96c69-1a9c-462b-9b98-5091f397d8c7" />
 
