@@ -2,9 +2,9 @@
 <img width="1000" height="290" alt="image" src="https://github.com/user-attachments/assets/29e386f5-01ad-499b-af64-2568989c3766" />
 
 
-Marking anomalies manually can be time-consuming, especially in the field when fast processing is required. With GeoHammer, you can automatically detect and mark anomalies in your magnetic datasets quickly and accurately. Marks can also be exported as _.kml_ files for use in GIS applications or to be viewed in Google Maps, Google Earth or directly in UGcS.
+Manually marking anomalies can be time-consuming, especially in the field when fast data processing is required. GeoHammer allows you to automatically detect and mark anomalies in magnetic datasets quickly and accurately. The created marks can also be exported as `.kml` files for use in GIS applications, viewed in Google Maps or Google Earth, or opened directly in UgCS.
 
-_Note:_ To use the available scripts in GeoHammer, you must first install [Python](https://www.python.org/downloads/) along with the libraries "**Numpy, Pandas, and Scipy**".
+_Note:_ To use the available scripts in GeoHammer, you must first install [Python.](https://www.python.org/downloads/)
 <br>
 You can purchase GeoHammer Pro [here](https://shop.sphengineering.com/products/geohammer-pro).
 
@@ -20,15 +20,15 @@ First, we need to do the standard procedure of processing our data.
 
 1. Use the “Open files” toolbar button or drag & drop the required file for processing.
 
-<img width="831" height="366" alt="image" src="https://github.com/user-attachments/assets/dcd4aa2a-e506-4db2-aadb-0f03e689d94c" />
+<img width="831" height="335" alt="image" src="https://github.com/user-attachments/assets/fb1b2f82-c835-4f0b-a2a1-d58ed31a436d" />
 
-2. Use the “Select Area” button to choose desired survey area and click “Apply Crop”.
+2. Use the **Select Area** button to choose the desired survey area, then click **Apply Crop**.
 
-<img width="536" height="273" alt="image" src="https://github.com/user-attachments/assets/9f0f1b39-6e30-4524-bfba-15886e7647cb" />
+<img width="535" height="244" alt="image" src="https://github.com/user-attachments/assets/62fa294d-aea2-42e3-b4fa-720dc5e81b91" />
 
-3. Choose 'TMI' for further data processing
+3. Select **TMI** for further data processing.
 
-<img width="159" height="279" alt="image" src="https://github.com/user-attachments/assets/07823fc4-afc5-4614-b58c-d87f8e59dc69" />
+<img width="349" height="298" alt="image" src="https://github.com/user-attachments/assets/3f4e56c3-f065-41a9-9319-f9969b169200" />
 
 4. Apply 'Low-pass filter' of 100 fiducials.
 
@@ -38,29 +38,33 @@ First, we need to do the standard procedure of processing our data.
 
 <img width="332" height="112" alt="image" src="https://github.com/user-attachments/assets/604f1837-5dd4-4159-b98b-a794b70a0189" />
 
-6. Now we need to apply 'Running median filter'. Given that our survey area is roughly 70 m long, data sampling rate was 50 Hz, and the velocity of drone was 2 m/s, we can use rolling median of 1800 fiducials.
+6. Now, apply the **Running median filter**. Since the survey area is approximately 70 m long, the data sampling rate was 50 Hz, and the drone velocity was 2 m/s, a rolling median of approximately **1800 fiducials** can be used.
 
 <img width="223" height="102" alt="image" src="https://github.com/user-attachments/assets/e7023309-8e9b-4d08-aa3e-32c5d2a3e293" />
 
 7. Next we need to choose 'TMI_LPF_LAG_RM' in our data processing tab.
 
-<img width="159" height="280" alt="image" src="https://github.com/user-attachments/assets/2e477122-75b5-46e8-8fb2-4bf049de63d8" />
+<img width="352" height="331" alt="image" src="https://github.com/user-attachments/assets/cd65867b-7d7a-4252-9031-1d945053f8f8" />
 
 8. Before we can use our script for automatic target picking, we need to save our file.
 
 <img width="164" height="71" alt="image" src="https://github.com/user-attachments/assets/7d17b5ec-fb1f-45b0-86f5-9cb08fbbf4c7" />
 
-9. On the lower part of processing tab, choose 'Scripts' and select **'uxo_anomaly_marker.py'**
+9. In the lower part of the processing tab, choose **Scripts** and select **UXO Anomaly Marker.py**.
 
-<img width="232" height="226" alt="image" src="https://github.com/user-attachments/assets/106586c6-0665-4ad0-8752-725a2ea9cf87" />
+<img width="323" height="203" alt="image" src="https://github.com/user-attachments/assets/7a9f51ee-bc60-43a0-b16f-0dea56ad06bf" />
 
 10. While observing the main data window, we can make notes of what parameters we should apply in anomaly marking script. By checking the min/max values of our magnetic data, we can estimate what threshold we should use for our data.
 
-<img width="1155" height="694" alt="image" src="https://github.com/user-attachments/assets/172d0dd8-9976-4692-86c4-c2e80848cfca" />
+<img width="739" height="786" alt="image" src="https://github.com/user-attachments/assets/23ef828a-1a78-4337-a7bb-5b02f33d2213" />
 
-11. In script parameters window, we need to choose what values will we use for our data. First step is to set the column name accordingly to our newly acquired LP-filtered, Time-lag corrected data - "TMI_LPF_LAG_RM". In our dataset, we want to get marks of anomalies, that are at least 50 nT, with minimum distance of 1 meter between them and window size of at least 800 measurements (to check measurements of your data, click on middle ruler, to switch between m/km/mi/ft/time/measurements). As we don`t want any other marks on our map, we can check 'Override existing marks' field. When done, click on 'Apply'.
+11. In the script parameters window, select the values to be used for the data. First, set the column name to match the newly created LP-filtered and time-lag corrected data: **TMI_LPF_LAG_RM**.
 
-<img width="281" height="309" alt="image" src="https://github.com/user-attachments/assets/453570d7-2c9a-4d70-96a5-c07c8b626bfa" />
+For this dataset, we want to create marks for anomalies with an amplitude of at least **50 nT**, a minimum distance of **1 m** between marks, and a window size of at least **800 measurements**. To check measurements in your data, click the middle ruler to switch between **m / km / mi / ft / time / measurements**.
+
+Since we do not want any other marks to remain on the map, enable the **Override existing marks** option. When finished, click **Apply**.
+
+<img width="336" height="355" alt="image" src="https://github.com/user-attachments/assets/1a702790-8bf1-492b-b17a-ca70ab76bc08" />
 
 12. After markers have been placed, we can check the map and verify them.
 
@@ -70,6 +74,6 @@ First, we need to do the standard procedure of processing our data.
 
 13. Now that we have our anomalies marked, we can also export them.
 
-<img width="594" height="279" alt="image" src="https://github.com/user-attachments/assets/c4e19932-ba5f-48e4-a3f6-05cda0c4fd1b" />
+<img width="661" height="290" alt="image" src="https://github.com/user-attachments/assets/6ab60c54-a408-42c0-8cfd-2bacac75fe6d" />
 
 For further use of marks please follow link [here](https://github.com/ugcs/GeoHammer/wiki/Export-marks-to-.KML-file).
