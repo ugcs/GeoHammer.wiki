@@ -47,7 +47,7 @@ As we are doing all the filtering in GeoHammer, we'll leave decimation (samples/
 
 2. Now that we have the more easily usable _.csv_ file, we can start GeoHammer and open the Geotagging function.
 
-<img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/ba90f797-e32b-4bfb-8f5e-71be06dd77c2" />
+<img width="1268" height="759" alt="image" src="https://github.com/user-attachments/assets/d431099a-07ec-467e-86bf-d1a85ac15620" />
 
 <br>
 
