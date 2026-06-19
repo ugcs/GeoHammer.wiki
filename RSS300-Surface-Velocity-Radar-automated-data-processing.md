@@ -46,19 +46,15 @@ Let's acquire some data!
 
 1. Use the “Open files” toolbar button or drag and drop the required file for processing.
 
-<img width="1436" height="600" alt="image" src="https://github.com/user-attachments/assets/bc7cd621-69a1-42ff-acc2-61b4731d4fdf" />
+<img width="1194" height="671" alt="image" src="https://github.com/user-attachments/assets/cdf6970e-ca2d-4bed-a20c-09c765396a93" />
 
-2. Usually at the second step, we do area cropping, but we don`t need to do anything else here to limit the flight path. Open up the 'Scripts' part and choose 'RSS data processing'. A small checkbox and text box will be shown:
-* If the checkbox is left unchecked, the script will not save the processed velocity data, but will open it up on the screen.
-* If the checkbox is checked, you'll need to provide the output folder, where the processed data will be saved.
+2. Usually, the second step is to crop the survey area, but in this case, no additional cropping is needed to limit the flight path. Open the **Scripts** section and select **RSS data processing**. A small checkbox and text box will appear, where you need to specify the output folder for the processed data.
 
-For now, let`s leave it unchecked as we just need to see the data and click apply.
-
-<img width="1274" height="560" alt="image" src="https://github.com/user-attachments/assets/b174b2e8-6621-4b04-8b22-4a98006d2945" />
+<img width="1676" height="660" alt="image" src="https://github.com/user-attachments/assets/d172db58-59c8-4ba0-9c5d-f2701a9efcab" />
 
 <br>
 <br>
-After all the necessary dependencies are automatically installed and the script is completed, a CSV (comma-delimited) file will be opened.
+After all required dependencies have been installed automatically and the script has finished running, a **CSV comma-delimited** file will open.
 <br>
 <br>
 
