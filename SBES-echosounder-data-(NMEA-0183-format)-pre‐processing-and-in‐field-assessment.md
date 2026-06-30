@@ -4,7 +4,7 @@ With GeoHammer, you can split the NMEA0183 log file into separate files and remo
 
 1. Add (using file open dialog window or drag & drop) echosounder data file into GeoHammer. Typical survey will look as below - survey grid and check line perpendicular to the direction of survey lines.
 
-<img width="50%" alt="image" src="https://github.com/user-attachments/assets/110a7719-1109-4b74-a635-2cae8c73d99a" />
+<img width="722" alt="image" src="https://github.com/user-attachments/assets/110a7719-1109-4b74-a635-2cae8c73d99a" />
 
 2. Double-click on the map or in plot are to select the point on survey line, and use "Split the line" icon to break the file. Repeat this operation as many times as you need.
 
