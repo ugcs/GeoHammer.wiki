@@ -32,6 +32,7 @@ Main features and functions:
     * SENSYS MagDrone [R4](https://shop.sphengineering.com/products/sensys-magdrone-r4), [R3](https://shop.sphengineering.com/products/sensys-magdrone-r3), [R1](https://shop.sphengineering.com/products/sensys-magdrone-r1) data files (ASC format)
     * SENSYS MagDrone [R1](https://shop.sphengineering.com/products/sensys-magdrone-r1) raw data files
     * [Medusa MS](https://shop.sphengineering.com/collections/gamma-ray-spectrometers) series gamma ray spectrometers CSV files
+    * Echologger [ECT400](https://shop.sphengineering.com/collections/echosounders/products/el-ect-400s), [ECT D24](https://shop.sphengineering.com/collections/echosounders/products/el-ect-d24s), [ECT D052](https://shop.sphengineering.com/collections/echosounders/products/el-ect-d052s)
     * Geometrics MagArrow 
     * GEM Systems GSMP-25/35
     * Marine Magnetics SeaSpy
