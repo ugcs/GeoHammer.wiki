@@ -19,6 +19,9 @@
 - [[Setting marks in the data]]
 - [[Export marks to .KML file]]
 
+## MBES & SBES Data Processing
+- [[SBES echosounder data (NMEA 0183 format) pre‐processing and in‐field assessment]]
+
 ## GeoTagger
 - [[The use of Geotagging function]]
 
