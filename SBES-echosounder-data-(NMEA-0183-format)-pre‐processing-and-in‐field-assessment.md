@@ -14,7 +14,7 @@ The SkyHub records data from single-beam echosounders in NMEA 0183 format. Typic
 
 Hint: use this icon to display just one line in the plot area.
 
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/285bc146-c816-49a3-8080-0ca0a4c1f06c" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/285bc146-c816-49a3-8080-0ca0a4c1f06c" />
 
 4. Finalize the splitting using the area selection tool and the scissors icon.
 
@@ -28,6 +28,9 @@ Hint: use this icon to display just one line in the plot area.
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/ef0b8ca5-9086-4b87-8e80-053fdf728da0" />
 
+Note: If you use the save icon to save changes made to the file, the original file will not be modified. Instead, an additional file with the extension .geohammer will be created. That file stores all the information on how you split and deleted the lines. If you want to reverse these operations and see the original trajectory in GeoHammer, simply delete this additional file.
+
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/19cf64ee-5105-48bb-9323-a7227929768c" />
 
 
 
