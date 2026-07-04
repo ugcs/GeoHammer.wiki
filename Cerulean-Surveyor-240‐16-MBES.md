@@ -4,6 +4,9 @@ Normally, entire survey (drone flight for SPH Engineering's [EchoNIMBUS-MBES](ht
 
 GeoHammer allows quick lines splitting as well data assessment without use of "heavy" software.
 
+Dataset used here can be download by the link https://app.dronegis.sphengineering.com/api/v1/shared_urls/6a1d6a155dc1e175815b5a13, 'Attachments" section.
+
+
 
 
 
