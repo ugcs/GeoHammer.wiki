@@ -1,0 +1,9 @@
+This page is dedicated to Cerulean Surveyor 240-16 MBES data pre-processing and in-field assessment.
+
+Normally, entire survey (drone flight for SPH Engineering's [EchoNIMBUS-MBES](https://shop.sphengineering.com/products/echonimbus-mbes) or USV boat run) is recorded into one file consisting of multiple survey lines, often lines for the Patch Test, and data recorded when vehicle was going to/from survey grid. While Cerulean Sonar provides SonarView application free of charge, splitting of data file using SonarView is extremely not convenient, while all recommended MBES data processing software packages (BeamworX, Hydromagic) require lines in separate files, at least for the Patch Test.
+
+GeoHammer allows quick lines splitting as well data assessment without use of "heavy" software.
+
+
+
+
