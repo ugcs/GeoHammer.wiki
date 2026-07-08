@@ -11,7 +11,7 @@ That being said, let's start!
 ***
 
 
-0. Download the latest build - [**GeoHammer**](https://github.com/ugcs/UgCS-GeoHammer/releases) (select appropriate installer in Assets section).
+0. Download the latest build - [**GeoHammer**](https://github.com/ugcs/GeoHammer/releases/latest) (select appropriate installer in Assets section).
 
 1. Extract files to any folder.
 
