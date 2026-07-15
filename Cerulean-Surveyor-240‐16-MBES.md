@@ -34,7 +34,7 @@ Below is a sequence of steps:
 
 <img width="357" alt="image" src="https://github.com/user-attachments/assets/2ef38372-bb8e-4646-b3fa-543788a8c176" />
 
-In reality, it will not change your data. Instead, it will create file with the same name and extension ".geohemmer" where all your manipulations with lines are stored
+In reality, it will not change your data. Instead, it will create file with the same name and extension ".geohammer" where all your manipulations with lines are stored
 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/975f1e3a-9b9d-43bc-9329-06728cc19781" />
 
