@@ -1,48 +1,48 @@
-This page is dedicated to Cerulean Surveyor 240-16 MBES data pre-processing and in-field assessment.
+This page covers data pre-processing and in-field assessment for the Cerulean Surveyor 240-16 MBES.
 
-Normally, entire survey (drone flight for SPH Engineering's [EchoNIMBUS-MBES](https://shop.sphengineering.com/products/echonimbus-mbes) or USV boat run) is recorded into one file consisting of multiple survey lines, often lines for the Patch Test, and data recorded when vehicle was going to/from survey grid. While Cerulean Sonar provides SonarView application free of charge, splitting of data file using SonarView is extremely not convenient, while all recommended MBES data processing software packages (BeamworX, Hydromagic) require lines in separate files, at least for the Patch Test.
+Normally, an entire survey (a drone flight for SPH Engineering's [EchoNIMBUS-MBES](https://shop.sphengineering.com/products/echonimbus-mbes) or a USV boat run) is recorded as a single file that contains multiple survey lines — often including lines for the Patch Test, as well as data recorded while the vehicle was travelling to and from the survey grid. Although Cerulean Sonar provides the SonarView application free of charge, splitting a data file in SonarView is very inconvenient, and all recommended MBES data processing software packages (BeamworX, Hydromagic) require the lines as separate files, at least for the Patch Test.
 
-GeoHammer allows quick lines splitting as well data assessment in the field without use of "heavy" software. All involved functions are available in free Geohammer version.
+GeoHammer allows quick line splitting as well as in-field data assessment without heavy software. All of these functions are available in the free GeoHammer version.
 
-Below is a sequence of steps:
+The steps are as follows:
 
-0. Download dataset used here by the [link](https://app.dronegis.sphengineering.com/api/v1/shared_urls/6a1d6a155dc1e175815b5a13), 'Attachments" section. You need only "2026-05-15-08-11-27-sonar-0.svlog" file.
+0. Download the dataset used here via [this link](https://app.dronegis.sphengineering.com/api/v1/shared_urls/6a1d6a155dc1e175815b5a13) under the "Attachments" section. You need only the "2026-05-15-08-11-27-sonar-0.svlog" file.
 
-1. Open this file in GeoHammer. Use "Toggle GPS track layer" icon if you don't see survey track after file import. Data series displayed in plot are can be selected in drop-down list using check marks. 
+1. Open this file in GeoHammer. Use the "Toggle GPS track layer" icon if you don't see the survey track after importing the file. The data series displayed in the plot can be selected from a drop-down list using checkmarks. 
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/70458c7f-d946-4c90-a126-4f03aebca257" />
 
-2. Double-click on track and use 'Split the line" icon to break the lines
+2. Double-click on the track and use the "Split the line" icon to split the lines.
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/f2212be1-b484-4468-bf03-a1ca7062667b" />
 
-3. Delete unnecessary lines
+3. Delete the unnecessary lines.
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/4754e35c-741b-4ea9-9845-94d17ae60673" />
 
-4. Use selection tool to select only useful parts of survey lines
+4. Use the selection tool to select only the useful parts of the survey lines.
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/50504581-22e6-432e-99a9-ec443415d807" />
 
-5. Delete unnecessary parts of track. In plot area you will see vertical separators between lines.
+5. Delete the unnecessary parts of the track. In the plot area you will see vertical separators between the lines.
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/fba664bd-3882-49f6-8c49-e47929cf1d46" />
 
-6. Now you can easily estimate regularity of lines and geometrical accuracy. If you have multiple data files, you can open them together to check if you have gaps between survey lines.
+6. You can now easily assess the regularity of the lines and their geometric accuracy. If you have multiple data files, you can open them together to check for gaps between survey lines.
 
-7. Click Save icon.
+7. Click the Save icon.
 
 <img width="357" alt="image" src="https://github.com/user-attachments/assets/2ef38372-bb8e-4646-b3fa-543788a8c176" />
 
-In reality, it will not change your data. Instead, it will create file with the same name and extension ".geohammer" where all your manipulations with lines are stored
+This will not change your original data. Instead, it will create a file with the same name but the extension **.geohammer**, where all your line manipulations are stored.
 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/975f1e3a-9b9d-43bc-9329-06728cc19781" />
 
-8. To save lines as separate files, use "Save to" icon and select "Multiple files with separate lines"
+8. To save the lines as separate files, use the "Save to" icon and select "Multiple files with separate lines".
 
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/035991cd-2eef-4a83-8ba4-0f4f1b014189" />
 
-9. To assess the data, set flag & select Depth field in list of data field, and generate a grid. Using data plot and colored grid you can quickly validate continuity of the data and correlation between expected and gathered values. Please note that GeoHammer is not a full-blown data processing software for MBES. Depth here are values recoded from the most vertical virtual beam of MBES, the same as we would get if we use MBES. 
+9. To assess the data, mark and select the Depth field from the list of data fields, and generate a grid. Using the data plot and the colored grid, you can quickly validate the continuity of the data and the correlation between expected and measured values. Please note that GeoHammer is not full-fledged MBES data processing software. The Depth values here are recorded from the most vertical virtual beam of the MBES — the same values a single-beam echosounder would produce.
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/698e52cf-acb4-4777-8250-9e7c60bda887" />
 
