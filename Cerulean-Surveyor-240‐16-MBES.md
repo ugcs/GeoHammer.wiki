@@ -10,7 +10,7 @@ Below is a sequence of steps:
 
 1. Open this file in GeoHammer. Use "Toggle GPS track layer" icon if you don't see survey track after file import. Data series displayed in plot are can be selected in drop-down list using check marks. 
 
-<img width="1599" height="899" alt="image" src="https://github.com/user-attachments/assets/70458c7f-d946-4c90-a126-4f03aebca257" />
+<img width="1200" alt="image" src="https://github.com/user-attachments/assets/70458c7f-d946-4c90-a126-4f03aebca257" />
 
 
 
