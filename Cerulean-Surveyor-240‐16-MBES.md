@@ -18,11 +18,16 @@ Below is a sequence of steps:
 
 3. Delete unnecessary lines
 
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/4754e35c-741b-4ea9-9845-94d17ae60673" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/4754e35c-741b-4ea9-9845-94d17ae60673" />
 
 4. Use selection tool to select only useful parts of survey lines
 
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/50504581-22e6-432e-99a9-ec443415d807" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/50504581-22e6-432e-99a9-ec443415d807" />
+
+5. Delete unnecessary parts of track. In plot area you will see vertical separators between lines.
+
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/fba664bd-3882-49f6-8c49-e47929cf1d46" />
+
 
 
 
