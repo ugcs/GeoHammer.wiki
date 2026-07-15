@@ -20,6 +20,9 @@ Below is a sequence of steps:
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/4754e35c-741b-4ea9-9845-94d17ae60673" />
 
+4. Use selection tool to select only useful parts of survey lines
+
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/50504581-22e6-432e-99a9-ec443415d807" />
 
 
 
