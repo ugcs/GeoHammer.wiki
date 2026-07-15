@@ -38,6 +38,16 @@ In reality, it will not change your data. Instead, it will create file with the 
 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/975f1e3a-9b9d-43bc-9329-06728cc19781" />
 
+8. To save lines as separate files, use "Save to" icon and select "Multiple files with separate lines"
+
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/035991cd-2eef-4a83-8ba4-0f4f1b014189" />
+
+9. To assess the data, set flag & select Depth field in list of data field, and generate a grid. Using data plot and colored grid you can quickly validate continuity of the data and correlation between expected and gathered values. Please note that GeoHammer is not a full-blown data processing software for MBES. Depth here are values recoded from the most vertical virtual beam of MBES, the same as we would get if we use MBES. 
+
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/698e52cf-acb4-4777-8250-9e7c60bda887" />
+
+
+
 
 
 
