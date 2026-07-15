@@ -28,6 +28,16 @@ Below is a sequence of steps:
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/fba664bd-3882-49f6-8c49-e47929cf1d46" />
 
+6. Now you can easily estimate regularity of lines and geometrical accuracy. If you have multiple data files, you can open them together to check if you have gaps between survey lines.
+
+7. Click Save icon.
+
+<img width="357" alt="image" src="https://github.com/user-attachments/assets/2ef38372-bb8e-4646-b3fa-543788a8c176" />
+
+In reality, it will not change your data. Instead, it will create file with the same name and extension ".geohemmer" where all your manipulations with lines are stored
+
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/975f1e3a-9b9d-43bc-9329-06728cc19781" />
+
 
 
 
