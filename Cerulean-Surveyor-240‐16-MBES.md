@@ -6,12 +6,19 @@ GeoHammer allows quick lines splitting as well data assessment in the field with
 
 Below is a sequence of steps:
 
-0. Download dataset used here by the [link](https://app.dronegis.sphengineering.com/api/v1/shared_urls/6a1d6a155dc1e175815b5a13), 'Attachments" section. You need on "2026-05-15-08-11-27-sonar-0.svlog" file.
+0. Download dataset used here by the [link](https://app.dronegis.sphengineering.com/api/v1/shared_urls/6a1d6a155dc1e175815b5a13), 'Attachments" section. You need only "2026-05-15-08-11-27-sonar-0.svlog" file.
 
 1. Open this file in GeoHammer. Use "Toggle GPS track layer" icon if you don't see survey track after file import. Data series displayed in plot are can be selected in drop-down list using check marks. 
 
 <img width="1200" alt="image" src="https://github.com/user-attachments/assets/70458c7f-d946-4c90-a126-4f03aebca257" />
 
+2. Double-click on track and use 'Split the line" icon to break the lines
+
+<img width="589" height="495" alt="image" src="https://github.com/user-attachments/assets/f2212be1-b484-4468-bf03-a1ca7062667b" />
+
+3. Delete unnecessary lines
+
+<img width="901" height="742" alt="image" src="https://github.com/user-attachments/assets/4754e35c-741b-4ea9-9845-94d17ae60673" />
 
 
 
