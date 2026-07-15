@@ -1,5 +1,13 @@
 The SkyHub records data from single-beam echosounders (Echologger [ECT400](https://shop.sphengineering.com/collections/echosounders/products/el-ect-400s), [ECT D24](https://shop.sphengineering.com/collections/echosounders/products/el-ect-d24s), [ECT D052](https://shop.sphengineering.com/collections/echosounders/products/el-ect-d052s)) in NMEA 0183 format. Typically, the entire survey (flight) is recorded in a single file, which is inconvenient in many cases. For example, the recommended data processing software (Eye4Software Hydromagic) requires that check line data be stored in a separate file. With GeoHammer, you can split the NMEA 0183 log file into separate files and remove unnecessary portions of the data using the area selection tool or a simple line trimming tool.
 
+Below are simple sequence of steps.
+
+0. Download the data for this exercise.
+
+Link: [EchoLogger D024S demo data](https://app.dronegis.sphengineering.com/api/v1/shared_urls/6a56a9a8d2bde00111bbc93e)
+
+Navigate to "Attachments" section and download file "2026-06-19-08-52-07-echologger-0-NMEA.log".
+
 1. Add an echosounder data file to GeoHammer (using the file open dialog or drag & drop). A typical survey will look like the example below — a survey grid with a check line perpendicular to the direction of the survey lines.
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/110a7719-1109-4b74-a635-2cae8c73d99a" />
