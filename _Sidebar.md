@@ -1,6 +1,7 @@
 ## Overview
 - [[Home]]
 - [[Quick Start]]
+- [[AI Integration]]
 
 ## Gamma-ray Spectrometer
 - [[Medusa Radiometrics MS gamma‐ray spectrometers data processing]]
