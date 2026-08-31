@@ -1,5 +1,3 @@
-# AI Integration
-
 GeoHammer can hand the data you are working on to an AI assistant. It does this through the MCP
 server built into the application, which assistants connect to as a tool provider.
 
