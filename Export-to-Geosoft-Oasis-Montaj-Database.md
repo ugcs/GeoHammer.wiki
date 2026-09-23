@@ -21,7 +21,7 @@ The script uses the opened CSV file and turns it into a Geosoft data line:
 
 1. Use the "Open files" toolbar button or drag & drop the CSV file you want to hand off to Oasis Montaj.
 
-<img width="1400" height="751" alt="export-01-opened-file" src="https://github.com/user-attachments/assets/cb80b881-8824-4807-a268-97d9911e2dcd" />
+<img width="1919" height="1030" alt="image" src="https://github.com/user-attachments/assets/47d6559f-856a-4bdf-a9f9-5944559fe991" />
 
 2. Do whatever cropping, filtering or column processing you need in GeoHammer first — the export is meant to be the last step before leaving GeoHammer, not a replacement for it.
 
