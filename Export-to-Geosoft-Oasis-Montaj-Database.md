@@ -35,12 +35,6 @@ The script uses the opened CSV file and turns it into a Geosoft data line:
 
 5. Click _"Apply"_. The script will automatically download all required dependencies the first time it runs.
 
-If everything worked properly, a message in the log will be shown: <br>
-
-[Reading ...] <br>
-[Projecting X/Y to UTM zone 35N (EPSG:32635) from center (...)] <br>
-[Geosoft database saved to ...] <br>
-
 Since the script only produces the external `.gdb` file and does not touch the opened CSV, there is nothing to reload in the chart — the database simply appears in the folder you chose, ready to be opened in Oasis Montaj.
 
 <br>
