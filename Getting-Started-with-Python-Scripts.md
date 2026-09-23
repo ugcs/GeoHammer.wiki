@@ -33,9 +33,10 @@ Each script defines its own parameters, but the fields always come from a short 
 - **Text fields** — for names and free text.
 - **Numeric fields** — for whole numbers or decimals (e.g. a threshold in nT). May enforce a `min`/`max` range — values outside the range are rejected when _"Apply"_ is pressed.
 - **Check boxes** — for on/off options such as _"Override existing marks"_.
-- **Folder pickers** — open a folder dialog with the _"Select"_ button. When left empty, most scripts save their output next to the input file.
+- **File and folder pickers** — a text field paired with a _"Select"_ button that opens a file or folder dialog. When a folder field is left empty, most scripts save their output next to the input file. _"Apply"_ rejects a file or folder path that does not exist (or is not a file / not a folder, respectively) with an error message, so a path can't be mistyped and silently ignored.
 - **Column selectors** — drop-downs populated with the columns currently available in the opened CSV. They refresh automatically when you filter or process the data, so new columns like `TMI_LPF` appear as soon as they are created.
 - **Enum drop-downs** — a fixed list of allowed string options defined in the script's metadata. The first option is selected by default; on subsequent runs the previously chosen value is restored.
+- **Line selectors** — a numeric spinner for picking one of the lines in the opened file, with a _"Use selected"_ button that fills in whichever line is currently selected on the chart or the map. A freshly opened file that has not been split is a single line, index `0`; splitting it into more lines (for example with the map's _"Split Line"_ tool) makes further indices available. The valid range for the opened file is shown next to the field's label, e.g. `Survey line (0-5)`. GeoHammer passes only that line's data to the script — the rest of the file is cropped out of the temporary copy before the script runs — and scripts with this parameter do not write their result back into the opened file, since they act on one line at a time rather than the whole dataset.
 
 <br>
 
@@ -186,8 +187,8 @@ A custom script can be added to GeoHammer without rebuilding the application.
    | --- | --- | --- | --- |
    | `name` | string | yes | Command-line flag name. GeoHammer passes the value as `--<name> <value>` (or just `--<name>` for boolean flags), so this should match the argument name declared in the Python script. |
    | `display_name` | string | yes | Label shown next to the field in the _Scripts_ panel. |
-   | `type` | enum | yes | One of `STRING`, `INTEGER`, `DOUBLE`, `BOOLEAN`, `FILE_PATH`, `FOLDER_PATH`, `COLUMN_NAME`, `ENUM`. Controls which UI control is rendered (text field, numeric field, check box, file / folder picker, column drop-down, or fixed-list drop-down) and how the value is validated. |
-   | `default_value` | same type as `type` | no | Initial value shown the first time the script is opened. Subsequent runs pre-fill the field with the last value you used instead. For `ENUM` parameters, the value must be one of `enum_values`; if it is missing or unknown, the first entry in `enum_values` is used as the default. |
+   | `type` | enum | yes | One of `STRING`, `INTEGER`, `DOUBLE`, `BOOLEAN`, `FILE_PATH`, `FOLDER_PATH`, `COLUMN_NAME`, `ENUM`, `LINE_INDEX`. Controls which UI control is rendered (text field, numeric field, check box, file / folder picker, column drop-down, fixed-list drop-down, or line spinner) and how the value is validated. |
+   | `default_value` | same type as `type` | no | Initial value shown the first time the script is opened. Subsequent runs pre-fill the field with the last value you used instead. For `ENUM` parameters, the value must be one of `enum_values`; if it is missing or unknown, the first entry in `enum_values` is used as the default. Ignored for `LINE_INDEX`, whose value always comes from the spinner. |
    | `required` | boolean | no (defaults to `false`) | When `true`, the field label is suffixed with `*` and _"Apply"_ stays disabled until the field has a value. |
    | `enum_values` | array of strings | required for `ENUM` | List of allowed string options for an `ENUM` parameter. Rendered as a drop-down in the _Scripts_ panel. The selected value is passed to the script as `--<name> <value>`. Ignored for non-`ENUM` types. |
    | `min` | number | no | Lower bound for `INTEGER` and `DOUBLE` parameters. When set, _"Apply"_ rejects values below this bound with an error message. The allowed range is shown as a hint next to the field. |
