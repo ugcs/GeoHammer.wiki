@@ -35,6 +35,7 @@
 - [[MagNIMBUS Gradiometer Distance Depth Weight Estimation Script]]
 - [[Single‐Sensor Magnetometer Weight And Distance Estimation Script]]
 - [[Data Decimation]]
+- [[Export to Geosoft Oasis Montaj Database]]
 
 ## GeoHammer Data Handling and Templates
 - [[Template Format Specification]]
