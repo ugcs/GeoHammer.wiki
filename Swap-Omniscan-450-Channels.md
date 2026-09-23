@@ -26,7 +26,7 @@ Only that one field is touched per ping — the raw sample data is never modifie
 
 <div align="center">
 
-<img width="973" height="1008" alt="chart" src="https://github.com/user-attachments/assets/3966d8bc-d09a-41b4-8b34-55ab5b4e6c3e" />
+<img width="600" alt="chart" src="https://github.com/user-attachments/assets/3966d8bc-d09a-41b4-8b34-55ab5b4e6c3e" />
 
 </div>
 
