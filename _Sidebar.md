@@ -36,6 +36,7 @@
 - [[Single‐Sensor Magnetometer Weight And Distance Estimation Script]]
 - [[Data Decimation]]
 - [[Export to Geosoft Oasis Montaj Database]]
+- [[Swap Omniscan 450 Channels]]
 
 ## GeoHammer Data Handling and Templates
 - [[Template Format Specification]]
