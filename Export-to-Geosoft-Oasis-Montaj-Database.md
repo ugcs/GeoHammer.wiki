@@ -21,17 +21,17 @@ The script uses the opened CSV file and turns it into a Geosoft data line:
 
 1. Use the "Open files" toolbar button or drag & drop the CSV file you want to hand off to Oasis Montaj.
 
-<img width="1919" height="1030" alt="image" src="https://github.com/user-attachments/assets/47d6559f-856a-4bdf-a9f9-5944559fe991" />
+<div align="center"><img width="1000" alt="image" src="https://github.com/user-attachments/assets/47d6559f-856a-4bdf-a9f9-5944559fe991" /></div>
 
 2. Do whatever cropping, filtering or column processing you need in GeoHammer first — the export is meant to be the last step before leaving GeoHammer, not a replacement for it.
 
 3. In the _Scripts_ panel, choose **Export as Geosoft (Oasis montaj) database**. Since the script declares the wildcard `csv` template, it is available for any CSV file.
 
-<img width="351" height="666" alt="export-02-select-script" src="https://github.com/user-attachments/assets/752a0ffb-34fa-4f8c-a784-d60c7902a3d3" />
+<div align="center"><img width="351" height="666" alt="export-02-select-script" src="https://github.com/user-attachments/assets/752a0ffb-34fa-4f8c-a784-d60c7902a3d3" /></div>
 
 4. Click the _"Select"_ button next to **Output folder** and pick where the `.gdb` should be written. This field is required — the script will not run without it.
 
-<img width="351" height="174" alt="export-03-output-folder" src="https://github.com/user-attachments/assets/57189b34-b7be-459d-8a58-22784adf3261" />
+<div align="center"><img width="351" height="174" alt="export-03-output-folder" src="https://github.com/user-attachments/assets/57189b34-b7be-459d-8a58-22784adf3261" /></div>
 
 5. Click _"Apply"_. The script will automatically download all required dependencies the first time it runs.
 
