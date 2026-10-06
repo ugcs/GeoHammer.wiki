@@ -28,15 +28,27 @@ _Always save your file before running a script that adds new columns, so you can
 
 ## Script parameters
 
-Each script defines its own parameters, but the fields always come from a short list of types:
+Each script defines its own parameters, and every parameter has one of the types below. The type is the value of the `type` field in the script's [metadata](#adding-a-new-script); it decides which field is shown in the _Scripts_ panel and how the value is checked when _"Apply"_ is pressed.
 
-- **Text fields** — for names and free text.
-- **Numeric fields** — for whole numbers or decimals (e.g. a threshold in nT). May enforce a `min`/`max` range — values outside the range are rejected when _"Apply"_ is pressed.
-- **Check boxes** — for on/off options such as _"Override existing marks"_.
-- **File and folder pickers** — a text field paired with a _"Select"_ button that opens a file or folder dialog. When a folder field is left empty, most scripts save their output next to the input file. _"Apply"_ rejects a file or folder path that does not exist (or is not a file / not a folder, respectively) with an error message, so a path can't be mistyped and silently ignored.
-- **Column selectors** — drop-downs populated with the columns currently available in the opened CSV. They refresh automatically when you filter or process the data, so new columns like `TMI_LPF` appear as soon as they are created.
-- **Enum drop-downs** — a fixed list of allowed string options defined in the script's metadata. The first option is selected by default; on subsequent runs the previously chosen value is restored.
-- **Line selectors** — a numeric spinner for picking one of the lines in the opened file, with a _"Use selected"_ button that fills in whichever line is currently selected on the chart or the map. A freshly opened file that has not been split is a single line, index `0`; splitting it into more lines (for example with the map's _"Split Line"_ tool) makes further indices available. The valid range for the opened file is shown next to the field's label, e.g. `Survey line (0-5)`. GeoHammer passes only that line's data to the script — the rest of the file is cropped out of the temporary copy before the script runs — and scripts with this parameter do not write their result back into the opened file, since they act on one line at a time rather than the whole dataset.
+| `type` | Field in the _Scripts_ panel | Passed to the script | Checked on _"Apply"_ |
+| --- | --- | --- | --- |
+| `STRING` | Text field, for names and free text. | `--<name> <text>` | — |
+| `INTEGER` | Numeric field for whole numbers. | `--<name> <number>` | Must be a whole number within `min`/`max`, if set. |
+| `DOUBLE` | Numeric field for decimals, e.g. a threshold in nT. | `--<name> <number>` | Must be a number within `min`/`max`, if set. |
+| `BOOLEAN` | Check box, for on/off options such as _"Override existing marks"_. | `--<name>` when checked, nothing when unchecked | — |
+| `FILE_PATH` | Text field with a _"Select"_ button that opens a file dialog. | `--<name> <path>` | The file must exist. |
+| `FOLDER_PATH` | Text field with a _"Select"_ button that opens a folder dialog. When left empty, most scripts save their output next to the input file. | `--<name> <path>` | The folder must exist. |
+| `COLUMN_NAME` | Drop-down of the columns of the opened file. | `--<name> <column header>` | — |
+| `ENUM` | Drop-down with the fixed list of options from `enum_values`. | `--<name> <option>` | Must be one of `enum_values`. |
+| `LINE_INDEX` | Spinner for picking a line of the opened file, with a _"Use selected"_ button. | `--<name> <line index>` | Must be a line of the opened file. |
+
+A field marked with `*` is required: _"Apply"_ stays disabled until it has a value. An optional field that is left empty is still passed to the script, as an empty string (`--<name> ""`).
+
+**Column selectors** (`COLUMN_NAME`) refresh automatically when you filter or process the data, so new columns like `TMI_LPF` appear as soon as they are created.
+
+**Enum drop-downs** (`ENUM`) select the first option by default; on subsequent runs the previously chosen value is restored.
+
+**Line selectors** (`LINE_INDEX`) fill in whichever line is currently selected on the chart or the map when you press _"Use selected"_. A freshly opened file that has not been split is a single line, index `0`; splitting it into more lines (for example with the map's _"Split Line"_ tool) makes further indices available. The valid range for the opened file is shown next to the field's label, e.g. `Survey line (0-5)`. GeoHammer passes only that line's data to the script — the rest of the file is cropped out of the temporary copy before the script runs — and scripts with this parameter do not write their result back into the opened file, since they act on one line at a time rather than the whole dataset.
 
 <br>
 
@@ -79,7 +91,7 @@ Scripts never modify your original file directly. When _"Apply"_ is pressed, Geo
 Under the hood, every run follows the same pipeline:
 
 1. **Dependency check.** GeoHammer scans the script's `import` statements and makes sure every required package is available in the configured Python environment. Missing packages are installed with `pip`; broken environments trigger the force-reinstall flow described in _Dependencies_.
-2. **Temporary copy.** The currently opened file is saved to a fresh temporary file in the system temp directory, keeping the original name and extension. This copy — not the original — is the one the script will see.
+2. **Temporary copy.** The currently opened file is saved to a fresh temporary file in the system temp directory. The file keeps the original extension, but a random number is appended to its name (for example, `data.sgy` becomes `data5512567481075673675.sgy`), so a script cannot rely on the name of the file it receives. This copy — not the original — is the one the script will see.
 3. **Command build.** GeoHammer assembles a command line of the form `<python> <scripts/script.py> <temp file> [--key value | --flag]`, where each parameter value from the _Scripts_ panel is appended as `--name value`, and each boolean option is appended as a bare `--flag` only when it is checked.
 4. **Process launch.** The command is executed as a separate Python process. Its standard output is streamed to the bottom status bar, and the _Scripts_ panel stays locked until the process exits. Cancelling the run interrupts the process and aborts the pipeline.
 5. **Reload on success.** When the process exits with code 0, GeoHammer reads the temporary file back and replaces the in-memory copy of the opened file with its contents, refreshing the chart, map and column list. If the exit code is non-zero, the temporary file is discarded and an error dialog with the last lines of output is shown.
@@ -92,6 +104,34 @@ As a result:
 - The changes that appear in the chart after a successful run are **not saved to disk automatically** — use _"Save"_ or _"Save to..."_ as usual to keep them.
 
 Some scripts (for example the distance / depth / weight estimation scripts) additionally write a separate _targets_ CSV into the folder selected in the _"Output folder"_ parameter. That file is written directly and appears in the chosen folder as soon as the script completes.
+
+### Column names
+
+Different templates name the same data differently: latitude may be `Latitude` in one CSV and `lat` in another. To let a script find the right columns in any CSV, GeoHammer passes the actual header of each known column to the script process as an environment variable:
+
+| Environment variable | Column |
+| --- | --- |
+| `GEOHAMMER_COLUMN_LATITUDE` | Latitude |
+| `GEOHAMMER_COLUMN_LONGITUDE` | Longitude |
+| `GEOHAMMER_COLUMN_ALTITUDE` | Altitude |
+| `GEOHAMMER_COLUMN_ALTITUDE_AGL` | Altitude above ground level |
+| `GEOHAMMER_COLUMN_TMI` | Total magnetic intensity |
+| `GEOHAMMER_COLUMN_LINE` | Survey line number |
+| `GEOHAMMER_COLUMN_MARK` | Marks |
+
+`GEOHAMMER_COLUMN_LINE` and `GEOHAMMER_COLUMN_MARK` are set for every CSV file, since GeoHammer adds these columns to every CSV template. The other variables are set only when the template of the opened file defines that column. None of them are set for GPR files (SEG-Y, DZT).
+
+The `semantic_column` helper in `scripts/script_utils.py` reads these variables and falls back to the default header when a variable is not set, so the same script also works when run from the command line:
+
+```python
+import pandas as pd
+from script_utils import semantic_column, LATITUDE, LONGITUDE
+
+lat_column = semantic_column(LATITUDE)    # e.g. "lat" for a template that names it so
+lon_column = semantic_column(LONGITUDE)
+df = pd.read_csv(input_path)
+latitudes = df[lat_column]
+```
 
 <br>
 
@@ -180,6 +220,7 @@ A custom script can be added to GeoHammer without rebuilding the application.
    | `display_name` | string | yes | Text shown in the _"Select script"_ drop-down and as the title of the parameters block. |
    | `parameters` | array | yes | Ordered list of parameter definitions. The order here is the order used in the _Scripts_ panel. An empty array is allowed for scripts that take no options. |
    | `templates` | array of strings | yes | File templates the script applies to (for example `MagNIMBUS`, `MagDrone R3`, `Medusa`). Use `sgy` for SEG-Y files, or the wildcard `csv` to make the script available for **any CSV file** regardless of its specific template. The wildcard can be combined with template names (e.g. `["csv", "MagNIMBUS"]`). A script only appears in the drop-down when the opened file matches at least one of these entries. |
+   | `operating_systems` | array of strings | no | Operating systems the script runs on: any of `win`, `mac`, `linux`. On other systems the script is hidden from the drop-down. When omitted or empty, the script is available on all systems. |
 
    Each entry in `parameters` is an object with the following fields:
 
