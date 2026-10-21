@@ -47,6 +47,10 @@ Only that one field is touched per ping — the raw sample data is never modifie
 
 One small technical note!
 
-This script rewrites the SVLOG file **in place** as soon as it finishes reading it — unlike most GeoHammer scripts, it does not work on a private copy that only gets written back on success. Always keep a backup of the original file before running it, and keep in mind that running it a second time by mistake simply swaps the channels back.
+Like all GeoHammer scripts, this script works on a temporary copy of the opened file, and the SVLOG file on disk is not changed. The swapped channels are shown in GeoHammer right away, but they are **not saved by _"Save"_**: for SVLOG files _"Save"_ stores only marks and line structure. Use _"Save to..."_ to write a new SVLOG file with the swapped channels (see [Saving the results](https://github.com/ugcs/GeoHammer/wiki/Getting-Started-with-Python-Scripts#saving-the-results)).
+
+There is no _Undo_ for SVLOG files. Running the script a second time simply swaps the channels back.
+
+If the file is damaged, the script stops with _"Sync lost at packet N"_ and the data in GeoHammer stays unchanged.
 
 </div>
