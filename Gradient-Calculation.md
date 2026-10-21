@@ -43,7 +43,7 @@ Data was gathered using a [MagNIMBUS atomic total-field magnetometer](https://sh
 <img width="314" height="335" alt="image" src="https://github.com/user-attachments/assets/505c2276-1cbe-427c-a367-47a3e236f6f8" />
 
 5. In the scripts menu, choose 'Gradient Calculation'. If your data columns (for lower and upper sensor) are the same as the ones we just made, they should automatically be linked: <br>
-Lower sensor column - TMI_LPF and Upper senor column - TMI_1_LPF.
+Lower sensor column - TMI_LPF and Upper sensor column - TMI_1_LPF.
 
 <img width="307" height="225" alt="image" src="https://github.com/user-attachments/assets/70a9aaa7-27a8-41c2-a46a-bf1050256002" />
 
