@@ -15,7 +15,7 @@ Data was gathered using a [MagDrone R3](https://shop.sphengineering.com/products
 
 1. Use the “Open files” toolbar button or drag and drop the required file for processing.
 
-<img width="1274" height="757" alt="image" src="https://github.com/user-attachments/assets/9742b7aa-f3ac-4985-8335-aedc3a454372" />
+<img width="1274" height="600" alt="image" src="https://github.com/user-attachments/assets/9742b7aa-f3ac-4985-8335-aedc3a454372" />
 
 2. Use the “Select Area” button to choose desired survey area and click “Apply Crop”.
 
@@ -33,7 +33,7 @@ Data was gathered using a [MagDrone R3](https://shop.sphengineering.com/products
 
 | Gridded map with GPS track layer enabled | Parameters used in gridding |
 | ----- | -----|
-| <img width="941" height="183" alt="image" src="https://github.com/user-attachments/assets/b61d4126-7ae1-4ca9-a5d7-02904c838929" /> | <img width="343" height="358" alt="image" src="https://github.com/user-attachments/assets/cc58c528-873c-47f7-bbc4-ebae68fc5f66" /> /> |
+| <img width="941" height="183" alt="image" src="https://github.com/user-attachments/assets/b61d4126-7ae1-4ca9-a5d7-02904c838929" /> | <img width="343" height="320" alt="image" src="https://github.com/user-attachments/assets/cc58c528-873c-47f7-bbc4-ebae68fc5f66" /> /> |
 
 5. Let's apply Low-Pass filter. For our dataset we will apply 100 fiducials of cut-off wavelength and click **“Apply"**.
 
