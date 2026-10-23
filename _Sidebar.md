@@ -38,6 +38,7 @@
 - [[Export to Geosoft Oasis Montaj Database]]
 - [[Swap Omniscan 450 Channels]]
 - [[MBES Patch Test route]]
+- [[Auto Time Lag Correction]]
 
 ## GeoHammer Data Handling and Templates
 - [[Template Format Specification]]
