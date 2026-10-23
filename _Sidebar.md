@@ -31,6 +31,7 @@
 - [[Getting Started with Python Scripts]]
 - [[Automated Magnetic Anomaly Marking]]
 - [[Gradient Calculation]]
+- [[MagNIMBUS Data Correction]]
 - [[RSS300 Surface Velocity Radar automated data processing]]
 - [[MagNIMBUS Gradiometer Distance Depth Weight Estimation Script]]
 - [[Single‐Sensor Magnetometer Weight And Distance Estimation Script]]
@@ -39,6 +40,7 @@
 - [[Swap Omniscan 450 Channels]]
 - [[MBES Patch Test route]]
 - [[Auto Time Lag Correction]]
+- [[EchoNIMBUS Sonar Position Correction]]
 
 ## GeoHammer Data Handling and Templates
 - [[Template Format Specification]]
