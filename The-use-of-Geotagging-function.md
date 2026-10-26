@@ -2,7 +2,7 @@ Geotagging is a post-processing procedure that embeds precise geospatial coordin
 Geotagging is typically necessary when:
 * Position and sensor data are logged by separate systems
 * RTK/PPK processing is performed after acquisition
-* Timestamps do not align perfectly and require time-offset correction
+* Position and sensor records are not taken at the same moments and must be matched by timestamp
 * The acquisition rate differs between the positioning stream and the sensor stream, requiring interpolation.
 
 ## Main functions
@@ -10,13 +10,14 @@ Geotagging is typically necessary when:
 * Extracts coordinates and altitude from **Position Solution Files** and injects them into data files to update using timestamp-based synchronization
 * Interpolates coordinates when observations are not available at the exact acquisition time
 * Supports **SEG-Y** files (commonly used for **GPR** data)
-* Supports **all GeoHammer templates**
+* Supports **GeoHammer CSV templates** whose data has a timestamp
+* Does not support GSSI **.DZT** files and **NMEA** logs
 
 ## Templates
 
 | Data files | Position solution files |
 | ----- | ----- |
-| Echo sounder NMEA log | RTKLib `.pos` files |
+| Echo sounder logs (_.svlog_) | RTKLib `.pos` files |
 | SENSYS MagDrone R1 and R3 data (_.CSV_) | KlauPPK `.pos` files |
 | Geometrics MagArrow data (_.CSV_) | UgCS SkyHub `position.csv` logs |
 | SEG-Y files with GPR data
@@ -36,7 +37,7 @@ Comprehensive analysis of this survey **"UAV-based magnetometer comparison: util
 
 <div align="center">
 
-**0. Prior any work is done to the existing files, make a backup for both position and data files, as they will be overwritten!**
+**0. Before processing, make a backup of the data files, as they will be overwritten in place! Position files are only read and never changed.**
 
 </div>
 
@@ -57,7 +58,9 @@ Once the data file and position file have been imported, click the blue **Proces
 
 <img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/85a96c69-1a9c-462b-9b98-5091f397d8c7" />
 
-When the Geotagging function has been completed, we can open the newly-acquired, GNSS precise data file in Geohammer and do the rest of processing.
+When the Geotagging function has been completed, the data files have new, GNSS precise coordinates:
+* Data files that were **not open** in GeoHammer are overwritten in place. Open them in GeoHammer and do the rest of processing.
+* Data files that were **already open** in GeoHammer are updated only in GeoHammer, and their undo history is cleared. **Save** them to write the new coordinates to disk.
 For comparison, we'll show an unmodified flight, where the RTK wasn`t properly working and the newly made file, with precise coordinates.
 
 <img width="1000" height="750" alt="image" src="https://github.com/user-attachments/assets/4405f972-daa0-4d48-b791-074f29937451" />
