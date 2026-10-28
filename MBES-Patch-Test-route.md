@@ -1,5 +1,3 @@
-<!-- TBD: embed the video walkthrough here when it is ready -->
-
 <div align="center">
 
 <img width="200" height="450" alt="Patch test route: six lines over the surveyed stretch" src="https://github.com/user-attachments/assets/61a2c75e-e50f-4948-ab52-b313ffe1a53e" />
@@ -21,11 +19,9 @@ A multibeam echosounder needs to be calibrated for the small misalignments betwe
 **2. Install Python and connect it to GeoHammer.** The route is built by a Python script that ships with GeoHammer.
 
 * Install Python 3.8 or newer from [python.org](https://www.python.org/downloads/).
-  > **TBD:** recommended Python version and any installer options (e.g. _"Add python.exe to PATH"_ on Windows) — check with Semin.
 * In GeoHammer open _Settings_ and set _Python Executor Path_ to the Python interpreter (for example `C:\Users\<you>\AppData\Local\Programs\Python\Python312\python.exe` on Windows or `/usr/local/bin/python3` on macOS).
 * The script needs the `scipy` and `Shapely` packages. GeoHammer installs them automatically on the first run, so the first run needs an internet connection. Without internet, install them by hand: `python -m pip install scipy shapely`.
 * To check that scripts are connected, open any SVLOG file and look at the _Scripts_ tab of the right-hand panel: the _Select script_ drop-down should list the scripts available for this file.
-  > **TBD:** any other setup steps Semin had to do on a clean machine.
 
 More details: [Getting Started with Python Scripts](https://github.com/ugcs/GeoHammer/wiki/Getting-Started-with-Python-Scripts).
 
@@ -35,10 +31,7 @@ More details: [Getting Started with Python Scripts](https://github.com/ugcs/GeoH
 * At least **one straight line** over a slope or a distinct seabed feature.
 * The **depth change** along the line should be at least **2×** (the deepest point is at least twice as deep as the shallowest). With a flatter bottom the route is still built, but the patch test may not resolve roll and pitch well.
 
-**4. Record the source line.** If you plan the patch test before going to the site, record the source line during a preliminary flight:
-
-* choose a straight line across a slope or over a distinct feature (a channel edge, a mound, a pier footing);
-* > **TBD:** recommended line length, flight altitude above water and speed — check with the MBES team.
+**4. Record the source line.** If you plan the patch test before going to the site, record the source line during a preliminary flight: a straight line across a slope or over a distinct feature (a channel edge, a mound, a pier footing).
 
 <br>
 
@@ -79,7 +72,6 @@ More details: [Getting Started with Python Scripts](https://github.com/ugcs/GeoH
 5. Click _"Apply"_.
 
    While the script runs, the status bar at the bottom shows its output and the _Scripts_ panel is locked.
-   > **TBD:** typical run time for a line of a few hundred metres.
 
    On success the status bar ends with:
 
@@ -105,8 +97,6 @@ More details: [Getting Started with Python Scripts](https://github.com/ugcs/GeoH
 
 **1. Check the result.** The KML is saved in the output folder as `<file name>_line<N>_patchtest.kml`, for example `2026-05-15-08-11-27-sonar-0_line2_patchtest.kml`. Open it in Google Earth or in UgCS to have a look.
 
-> **TBD:** can the KML be shown in GeoHammer itself?
-
 A normal result is three lines side by side: the surveyed centerline and one offset line on each side, each in the KML twice (once in each direction). Over a flat bottom the offset lines are parallel to the centerline; over a sloping bottom they curve slightly, moving further out where the water is deeper — see [How it works](#how-it-works).
 
 <div align="center">
@@ -115,15 +105,11 @@ A normal result is three lines side by side: the surveyed centerline and one off
 
 </div>
 
-**2. Import into UgCS.**
-
-> **TBD:** step by step — how to import the KML, turn the lines into a route, and which flight parameters to set (altitude, speed, turns). Check with Semin where he got stuck.
+**2. Import into mission planning.** Import the KML into your mission-planning software, such as UgCS, and build the flight route from its lines.
 
 The KML lines are named `L1`–`L6` and stored in the order `L1, L4, L5, L2, L3, L6`. Fly them in this order and don't rearrange them: each line starts right where the previous one ended, so the drone flies back and forth across the site without long transits, and every line is flown once in each direction.
 
 **3. Fly and process.** After the flight, process the patch test lines in BeamworX or other MBES software to compute the roll, pitch, yaw and latency offsets.
-
-> **TBD:** link to the patch test course in SPH Academy.
 
 <br>
 
@@ -141,8 +127,6 @@ The KML lines are named `L1`–`L6` and stored in the order `L1, L4, L5, L2, L3,
 | _"Output folder does not exist"_ | Select an existing folder in **Output folder**. |
 | _"WARNING: depth change is below 2x"_ | The bottom is too flat along the line. Pick a stretch with a steeper slope, or record a new source line. |
 | The KML is empty or the lines look wrong | Check that the source line is straight and that the depth chart has no gaps or spikes along it. |
-
-> **TBD:** add problems found while testing on a clean machine.
 
 <br>
 
